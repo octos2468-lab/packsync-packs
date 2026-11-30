@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-11-25T01:58:25.014Z",
+  "updatedAt": "2026-11-30T03:16:22.421Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -32,16 +32,16 @@
     {
       "id": "last-load",
       "name": "Last Load",
-      "version": "1.0.13",
+      "version": "1.0.14",
       "description": "Co-op horror for 1-4. Haul a dead stranger's things, sell them at the pawn shop, make rent in 3 nights.",
       "notes": "One person clicks Host game and shares the lobby code (Copy button). Everyone else pastes it and clicks Join. Use voice chat, but don't trust every voice you hear.",
-      "changelog": "Casino update: table room laid out against the walls with the round under/over table in the middle; feet and dropped items no longer sink into the casino carpet; slot machines fade small details at distance and drop unseen shadows (smoother casino).",
-      "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-last-load-1.0.13/last-load-1.0.13.zip",
-      "sha512": "9bbc3192e889ca0d3bc21b67ebf03069d1d122900d767d2fb307dd74bf82f2e0a8cf5cc1f07781f1e9b7cb3f19f46caf9a10afbcfd05ac72306263c90ff02474",
-      "size": 232620682,
+      "changelog": "Grav beam: hold to beam, much stronger RMB fling, flung items ragdoll Tenants and players and break fragile loot. Ragdolls keep their momentum (wipe-outs fly, shotgun and grav hits throw you back). Casino: every game and seat audited, under/over seats fixed, error spam fixed, optional crosshair dot (Settings). Goggles: hands out of view, turn off when you switch item. Batteries moved to the bottom-left.",
+      "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-last-load-1.0.14/last-load-1.0.14.zip",
+      "sha512": "676b3cb05183a85e6b9c343271ef03a379500b0904428d0a79deb1204ec72b1a96379243872391f732522647634ee546f3a504baf2f9a92ef0ac70256b3b6901",
+      "size": 232723545,
       "launch": "LastLoad.exe",
-      "updatedAt": "2026-11-25T01:57:16.319Z"
+      "updatedAt": "2026-11-30T03:15:19.297Z"
     }
   ],
-  "signature": "iSSTX1YDU0rCpvO0K_FGTVIUeT85RmOglleNGzWSBpxyF56Noek6mH8qm5nUCnGcwX6_szMgirCyz3dMHijYCQ"
+  "signature": "DY9F3vHLujFpuHu1ZLitM8wVea8K5onzd1vyVxKmhtdK_z8LUtkJNCsHGueUKZ1S0GY2RyXk3tcWykHy4V_BCg"
 }
