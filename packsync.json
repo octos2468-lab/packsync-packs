@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-11-30T03:16:22.421Z",
+  "updatedAt": "2026-11-30T05:22:49.070Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -32,16 +32,16 @@
     {
       "id": "last-load",
       "name": "Last Load",
-      "version": "1.0.14",
+      "version": "1.0.15",
       "description": "Co-op horror for 1-4. Haul a dead stranger's things, sell them at the pawn shop, make rent in 3 nights.",
       "notes": "One person clicks Host game and shares the lobby code (Copy button). Everyone else pastes it and clicks Join. Use voice chat, but don't trust every voice you hear.",
-      "changelog": "Grav beam: hold to beam, much stronger RMB fling, flung items ragdoll Tenants and players and break fragile loot. Ragdolls keep their momentum (wipe-outs fly, shotgun and grav hits throw you back). Casino: every game and seat audited, under/over seats fixed, error spam fixed, optional crosshair dot (Settings). Goggles: hands out of view, turn off when you switch item. Batteries moved to the bottom-left.",
-      "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-last-load-1.0.14/last-load-1.0.14.zip",
-      "sha512": "676b3cb05183a85e6b9c343271ef03a379500b0904428d0a79deb1204ec72b1a96379243872391f732522647634ee546f3a504baf2f9a92ef0ac70256b3b6901",
-      "size": 232723545,
+      "changelog": "New death replays: the Ambush kill for every Tenant, with real grabs (hands and fingers wrap around you instead of passing through), its own camera and sound. The Crawler rides on top of you instead of sinking in.",
+      "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-last-load-1.0.15/last-load-1.0.15.zip",
+      "sha512": "89d78fde095ac8125d8f9f85048868b8cebe2eaf50ae247a8b57368abc07d45ed4cefbc9afce9c200bd075f7c9794da9496a6b8f30e2d603e5feff6daead6227",
+      "size": 232725565,
       "launch": "LastLoad.exe",
-      "updatedAt": "2026-11-30T03:15:19.297Z"
+      "updatedAt": "2026-11-30T05:21:46.045Z"
     }
   ],
-  "signature": "DY9F3vHLujFpuHu1ZLitM8wVea8K5onzd1vyVxKmhtdK_z8LUtkJNCsHGueUKZ1S0GY2RyXk3tcWykHy4V_BCg"
+  "signature": "Unzkt0bxNyXnttXfk8a3bTDGpfzLxqoNWLrP-JoFdyZ2fcPgmccGM7EGsnNV_YT8eS_sOb4fpUJG_QQWAHjlCA"
 }
