@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-03T03:01:48.573Z",
+  "updatedAt": "2026-12-03T04:08:29.730Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -45,26 +45,26 @@
     {
       "id": "dark-souls-remastered",
       "name": "DARK SOULS™: REMASTERED",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "Modded DARK SOULS™: REMASTERED",
       "notes": "Seamless Co-op (password: otto), DS Mod Loader, In-Game Respec (talk to Oswald), Journey Map minimap (F6 fullscreen, F10/F11 zoom), Free Upgrades (no souls, materials/boss souls checked but not used up).",
-      "changelog": "Respec is now free and works at any bonfire: rest, choose Level Up, press RB (F7 on keyboard) to reset your attributes to your class's starting values, spend the points again and Accept. Cancel keeps your old build. Oswald's option is free too.",
+      "changelog": "Bonfire menu now has Reallocate attributes (free respec, right under Level Up), Rematch <boss> / Cancel rematch for each defeated boss in the area, and Reset foes that never return. The old world prompts for rematch and reset are gone. A rematched boss or reset area comes back the next time the area loads (quit and continue, warp, or die). Sif and the Moonlight Butterfly can now be rematched too.",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "03e0c260416e5a546c198a0ba12360b22bfd898f3163360b3c5aadd425e8b16a9ddfb765d677978d9002310d0480c0a65574487f9ba81b2bfdaa4456157c3926",
-        "size": 114977400,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.3/dark-souls-remastered-1.0.3.psg"
+        "sha512": "ddcaf2cc151082d3e744839082bdb5ef0762637b674618de29015eba6f88e89cc8548604d5baf86e29c0b6cb4e586a0c820fb85704923f38b904575b0817d191",
+        "size": 114411668,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.4/dark-souls-remastered-1.0.4.psg"
       },
-      "sha512": "6d70197e8aa49c70202abce67cc24168517a64e8cc34e1b132a778a642961c9aaf54751319374ed1e92a2677e860d44ea79c859fb73b48a3596a3a56800a5107",
-      "size": 114976936,
+      "sha512": "6736cae18463d45e17b0dece9030380a0c7c19603c544e483312f43686efb97f035f4fd96a121a863e097ed2d79a7562770c62356d5717dc97a40fc7d182dcf3",
+      "size": 114411204,
       "steam": {
         "appId": 570940,
         "buildId": "10943698",
         "launch": "ds1sc_launcher.exe"
       },
-      "updatedAt": "2026-12-03T03:01:18.407Z"
+      "updatedAt": "2026-12-03T04:07:59.294Z"
     }
   ],
-  "signature": "M8ZYFGDzjpFtv3VGH6v8cooHHrOsxSiwGSqqdr6TMLmW224EDZq_1jzoPEVLohz0B0lp7c32f-EL8PYv8spZAg"
+  "signature": "nCef9odm8coNLEePtqT_7w4aKElUE45QzLmHXLLW36Ob5s5F8C1wej9-xy893q_XHBWgVI2BTQum7PiIDJPXDQ"
 }
