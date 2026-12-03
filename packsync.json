@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-03T04:08:29.730Z",
+  "updatedAt": "2026-12-03T04:52:40.540Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -45,26 +45,26 @@
     {
       "id": "dark-souls-remastered",
       "name": "DARK SOULS™: REMASTERED",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "description": "Modded DARK SOULS™: REMASTERED",
       "notes": "Seamless Co-op (password: otto), DS Mod Loader, In-Game Respec (talk to Oswald), Journey Map minimap (F6 fullscreen, F10/F11 zoom), Free Upgrades (no souls, materials/boss souls checked but not used up).",
-      "changelog": "Bonfire menu now has Reallocate attributes (free respec, right under Level Up), Rematch <boss> / Cancel rematch for each defeated boss in the area, and Reset foes that never return. The old world prompts for rematch and reset are gone. A rematched boss or reset area comes back the next time the area loads (quit and continue, warp, or die). Sif and the Moonlight Butterfly can now be rematched too.",
+      "changelog": "Choosing Rematch <boss> or Reset foes at a bonfire now reloads the area right away: you're put back beside the same bonfire and the boss (or the foes) are back. No more quitting or dying to bring them back.",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "ddcaf2cc151082d3e744839082bdb5ef0762637b674618de29015eba6f88e89cc8548604d5baf86e29c0b6cb4e586a0c820fb85704923f38b904575b0817d191",
-        "size": 114411668,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.4/dark-souls-remastered-1.0.4.psg"
+        "sha512": "4e5d137b64f775ee1d8603755732d6c72adaf7f49c0729a34a8ec9f8f5f5c092c39e5f89a8349c43fb8cade3c7e0502502f1df4afbbd49fdd7dfb093d08b29eb",
+        "size": 115720063,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.5/dark-souls-remastered-1.0.5.psg"
       },
-      "sha512": "6736cae18463d45e17b0dece9030380a0c7c19603c544e483312f43686efb97f035f4fd96a121a863e097ed2d79a7562770c62356d5717dc97a40fc7d182dcf3",
-      "size": 114411204,
+      "sha512": "499457904983a0fb13816f3c30e90c02fe15a2806d69fd0d1d43ebccb6d6ff675f07056c15c8b776d46cbbf13c3b667dac7bdc6d880aca8bd68b73e14e492f84",
+      "size": 115719599,
       "steam": {
         "appId": 570940,
         "buildId": "10943698",
         "launch": "ds1sc_launcher.exe"
       },
-      "updatedAt": "2026-12-03T04:07:59.294Z"
+      "updatedAt": "2026-12-03T04:52:10.027Z"
     }
   ],
-  "signature": "nCef9odm8coNLEePtqT_7w4aKElUE45QzLmHXLLW36Ob5s5F8C1wej9-xy893q_XHBWgVI2BTQum7PiIDJPXDQ"
+  "signature": "9-h-UmifGwfPt5y8k-EnahdzKHV5kFx9GUpdSY-FXBa3BM_NwhzsKu8Y1vQNSUYRh4j9qjuexGBPeGBfyXqwAg"
 }
