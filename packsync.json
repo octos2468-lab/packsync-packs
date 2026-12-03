@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-03T02:41:00.686Z",
+  "updatedAt": "2026-12-03T03:01:48.573Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -45,26 +45,26 @@
     {
       "id": "dark-souls-remastered",
       "name": "DARK SOULS™: REMASTERED",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "description": "Modded DARK SOULS™: REMASTERED",
       "notes": "Seamless Co-op (password: otto), DS Mod Loader, In-Game Respec (talk to Oswald), Journey Map minimap (F6 fullscreen, F10/F11 zoom), Free Upgrades (no souls, materials/boss souls checked but not used up).",
-      "changelog": "Bonfire Rematch fixed: the Asylum Demon rematch, rematch rewards and the reset prompt now work (tested in game). Tip: set Display mode to Borderless in the game's settings so the minimap shows.",
+      "changelog": "Respec is now free and works at any bonfire: rest, choose Level Up, press RB (F7 on keyboard) to reset your attributes to your class's starting values, spend the points again and Accept. Cancel keeps your old build. Oswald's option is free too.",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "101170f5489c617788c2b4ffa69b6662816a22c11b8b02c82cc491c75c64b05f70367460650d39152874362b293f8503f361149d0a4ed327bc677af8c67ccec2",
-        "size": 114953680,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.2/dark-souls-remastered-1.0.2.psg"
+        "sha512": "03e0c260416e5a546c198a0ba12360b22bfd898f3163360b3c5aadd425e8b16a9ddfb765d677978d9002310d0480c0a65574487f9ba81b2bfdaa4456157c3926",
+        "size": 114977400,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.3/dark-souls-remastered-1.0.3.psg"
       },
-      "sha512": "515ea36eed74cf006088d8fcb720372fc4fdc76248fd59c7200153c5996c87ee2dff8ccf6417828939e6165d6320397e084d83d20ce64ddbac7c8a25a7bffdc3",
-      "size": 114953216,
+      "sha512": "6d70197e8aa49c70202abce67cc24168517a64e8cc34e1b132a778a642961c9aaf54751319374ed1e92a2677e860d44ea79c859fb73b48a3596a3a56800a5107",
+      "size": 114976936,
       "steam": {
         "appId": 570940,
         "buildId": "10943698",
         "launch": "ds1sc_launcher.exe"
       },
-      "updatedAt": "2026-12-03T02:40:28.609Z"
+      "updatedAt": "2026-12-03T03:01:18.407Z"
     }
   ],
-  "signature": "XvflKG8c1o5AJwKhcAt-OP0gCUyLmlA4REivXQ7nStY5a-LQgEGu1S0Q_D243bKSJnr_YG6PqZJ_HvQESPlyBQ"
+  "signature": "M8ZYFGDzjpFtv3VGH6v8cooHHrOsxSiwGSqqdr6TMLmW224EDZq_1jzoPEVLohz0B0lp7c32f-EL8PYv8spZAg"
 }
