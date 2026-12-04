@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-04T05:47:11.942Z",
+  "updatedAt": "2026-12-04T06:01:59.330Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -45,25 +45,25 @@
     {
       "id": "dark-souls-remastered",
       "name": "DARK SOULS™: REMASTERED",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "description": "Modded DARK SOULS™: REMASTERED",
-      "notes": "Minimap is back, smaller and in the top-right corner. Change it in game: Start, System, Options, then press X on the controller. You can turn it on or off and change its size, position and opacity; your settings stay on your PC.",
+      "notes": "Minimap settings now preview live: while the panel (Options, then X) is open you see the map move, resize and fade as you change it, and the panel steps aside so it never covers the map. Switching it Off hides it right away.",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "3984c24ff1d4671ff95584edb1ecf2325370fb8093473e8003e8c052463fb457324a3fb03eeab8e01f1223cd3e608bcddbe10e29a761c40730ac2319fc727a93",
-        "size": 115813078,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.8/dark-souls-remastered-1.0.8.psg"
+        "sha512": "30088606fbe5ad1a099c6051a58f469786c19e47e24db403f495da356d1edcc7c01c698aef58246a8dd0bfa60aa4d7295ba9e43d3a635c97e777fece5b8072c5",
+        "size": 115813590,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.9/dark-souls-remastered-1.0.9.psg"
       },
-      "sha512": "610157f3d197c6b4efca7ccb4002ba65a83bba8867a45f9193729be78eeb07d2f7b367e071499f976b019d411305383c61aa606c17a065aa9b183699ede0dd4a",
-      "size": 115812614,
+      "sha512": "31f711f3965d100079b5cc79a041fd3752f9ce13d1a034c8807431dab85f6191d0f8d7fbdac2fcbbb089898f5bc76ccea47c3f1e7ce058a53552f60624f8449e",
+      "size": 115813126,
       "steam": {
         "appId": 570940,
         "buildId": "10943698",
         "launch": "ds1sc_launcher.exe"
       },
-      "updatedAt": "2026-12-04T05:46:40.678Z"
+      "updatedAt": "2026-12-04T06:01:29.111Z"
     }
   ],
-  "signature": "0azm8TW_7kcBB7vvU86zowOgEbujjNFg8LfQBzubMIZtA30OuDuUM3DChTpwXsdmtnPOyDmRssfChPdzqyxiBA"
+  "signature": "afmqAvjGvkDPzNEFPoJxgS_hfpe05s6QOfMN0L8HCDbd_GSOT5SMs8xmF49ULM0917d9-PTIyNbqc4yGZ0pUAw"
 }
