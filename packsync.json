@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-05T20:49:40.368Z",
+  "updatedAt": "2026-12-05T22:28:22.809Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -63,7 +63,29 @@
         "launch": "ds1sc_launcher.exe"
       },
       "updatedAt": "2026-12-05T20:49:08.070Z"
+    },
+    {
+      "id": "dark-souls-iii-seamless-co-op-mods",
+      "name": "Dark Souls III (Seamless Co-op + mods)",
+      "version": "1.0.0",
+      "description": "Modded DARK SOULS™ III",
+      "notes": "Seamless Co-op v0.1.1 (password otto, no invasions, no Rot Essence) with free weapon upgrades (titanite required, not used up), Reallocate attributes and Reset one-time foes in bonfire menus. Play starts the Seamless launcher. You need DS3 on Steam.",
+      "sealed": {
+        "scheme": "psg1",
+        "keyId": "a453227f49887447",
+        "sha512": "66e5428cdffd9924bfc2fd769c56b02b837db3279201b408253e1f9009c5dc86478e5ce9e6acb57134ef7cfcb493b65ac9ebdc249f1aad9cc57396adfa62d0a1",
+        "size": 16652018,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-iii-seamless-co-op-mods-1.0.0/dark-souls-iii-seamless-co-op-mods-1.0.0.psg"
+      },
+      "sha512": "fbda827c870b2d7acc57559e1f9f4c38a5fd66fe4f83cd75e79a08e67ae885d699b7330ffa79610b773a2180d6b6c77e8379240202a25cf6b7311b1559f34fb0",
+      "size": 16651938,
+      "steam": {
+        "appId": 374320,
+        "buildId": "10167187",
+        "launch": "Game/ds3sc_launcher.exe"
+      },
+      "updatedAt": "2026-12-05T22:28:14.854Z"
     }
   ],
-  "signature": "lJbORC1VK2BxyuYZt1R_YZMJOB_DyR-kd5-ABPbon-B1MK2aK4OBtgWahCN2Vz11QUF7PAo6PmZJKSDgyu3YAg"
+  "signature": "aPED2m7BL8EzwYlia5fRX_NVkqPKfEWD4zNAPyCeIRcn2sBM9iEiQWRzATy02Lur3ktdcKL2Fjimh_unOpb6AQ"
 }
