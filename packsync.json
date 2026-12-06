@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-06T03:59:01.467Z",
+  "updatedAt": "2026-12-06T04:40:35.518Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -43,28 +43,6 @@
       "updatedAt": "2026-11-30T05:21:46.045Z"
     },
     {
-      "id": "dark-souls-iii-seamless-co-op-mods",
-      "name": "Dark Souls III (Seamless Co-op + mods)",
-      "version": "1.0.1",
-      "description": "Modded DARK SOULS™ III",
-      "notes": "Minimap: a small map in the top-right corner of every area, both DLCs included, with bonfires, items you haven't picked up and your trail. X on System > Options opens its settings; F6 opens a large map. Reset one-time foes now really brings them back: pick it at a bonfire, then rest there again. Before, some of these enemies stayed dead.",
-      "sealed": {
-        "scheme": "psg1",
-        "keyId": "a453227f49887447",
-        "sha512": "e5eeb6e2c9ff153f57a55d664eb2168e5804d17bf756ce9d9e2a80a4a7ab00979793f89b1c11f4c17d7166f0730a2ecd0d7a5b6ff65c704b1b490cf4e8e192d6",
-        "size": 70568319,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-iii-seamless-co-op-mods-1.0.1/dark-souls-iii-seamless-co-op-mods-1.0.1.psg"
-      },
-      "sha512": "2cd1a4f5467de1ba9538a5bc421f123bc66098274b7a129b73abb88870cd78f8a5995412dc585e45e34ffc0583812ffbd943f49e5ca829c160ed6e31a7f5de3e",
-      "size": 70568031,
-      "steam": {
-        "appId": 374320,
-        "buildId": "10167187",
-        "launch": "Game/ds3sc_launcher.exe"
-      },
-      "updatedAt": "2026-12-06T03:05:34.238Z"
-    },
-    {
       "id": "dark-souls-remastered",
       "name": "DARK SOULS™: REMASTERED",
       "version": "1.0.12",
@@ -85,7 +63,29 @@
         "launch": "ds1sc_launcher.exe"
       },
       "updatedAt": "2026-12-06T03:58:30.419Z"
+    },
+    {
+      "id": "dark-souls-iii-seamless-co-op-mods",
+      "name": "Dark Souls III (Seamless Co-op + mods)",
+      "version": "1.0.2",
+      "description": "Modded DARK SOULS™ III",
+      "notes": "New: boss rematch. Pick a defeated boss at a bonfire to fight it again and earn its soul again, so you can still transpose souls at Ludleth (transposing uses the soul up). Checked: weapon upgrades cost no souls and don't use up your titanite; infusions cost as before.",
+      "sealed": {
+        "scheme": "psg1",
+        "keyId": "a453227f49887447",
+        "sha512": "cd41bdc1c4e6c09b86a940b1f949b6e881fb6a545cd340e7bafa444897ac6a75498f231b82de915fc5ac6d255423e48d7dee3a79ededd87cedb7798814c06418",
+        "size": 70580037,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-iii-seamless-co-op-mods-1.0.2/dark-souls-iii-seamless-co-op-mods-1.0.2.psg"
+      },
+      "sha512": "72529a240f977caf27c53757aaf5231981045f2565fcb025a8eeca9eeecdb3f8060283d661174886cbe486b963f795a3bd975819bbfe2a514386c04de7a3f2a4",
+      "size": 70579749,
+      "steam": {
+        "appId": 374320,
+        "buildId": "10167187",
+        "launch": "Game/ds3sc_launcher.exe"
+      },
+      "updatedAt": "2026-12-06T04:40:12.758Z"
     }
   ],
-  "signature": "VExVJi_2Es6OL9IENsMM6aO14MNl-IX7fiuChpMaOQirxMmXvJB0xVNHYSTRJW72soEMFRMi471v3bClolZiBA"
+  "signature": "oHe1rtBjIVjhJx_GOZVl-qfACWZJpomb-M1QAQsaUnLDxmV9BjGsIYCkWrcnfMrC0cSvYI70d9V5acrc8pMMBA"
 }
