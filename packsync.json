@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-05T22:28:22.809Z",
+  "updatedAt": "2026-12-06T03:05:54.299Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -67,25 +67,25 @@
     {
       "id": "dark-souls-iii-seamless-co-op-mods",
       "name": "Dark Souls III (Seamless Co-op + mods)",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Modded DARK SOULS™ III",
-      "notes": "Seamless Co-op v0.1.1 (password otto, no invasions, no Rot Essence) with free weapon upgrades (titanite required, not used up), Reallocate attributes and Reset one-time foes in bonfire menus. Play starts the Seamless launcher. You need DS3 on Steam.",
+      "notes": "Minimap: a small map in the top-right corner of every area, both DLCs included, with bonfires, items you haven't picked up and your trail. X on System > Options opens its settings; F6 opens a large map. Reset one-time foes now really brings them back: pick it at a bonfire, then rest there again. Before, some of these enemies stayed dead.",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "66e5428cdffd9924bfc2fd769c56b02b837db3279201b408253e1f9009c5dc86478e5ce9e6acb57134ef7cfcb493b65ac9ebdc249f1aad9cc57396adfa62d0a1",
-        "size": 16652018,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-iii-seamless-co-op-mods-1.0.0/dark-souls-iii-seamless-co-op-mods-1.0.0.psg"
+        "sha512": "e5eeb6e2c9ff153f57a55d664eb2168e5804d17bf756ce9d9e2a80a4a7ab00979793f89b1c11f4c17d7166f0730a2ecd0d7a5b6ff65c704b1b490cf4e8e192d6",
+        "size": 70568319,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-iii-seamless-co-op-mods-1.0.1/dark-souls-iii-seamless-co-op-mods-1.0.1.psg"
       },
-      "sha512": "fbda827c870b2d7acc57559e1f9f4c38a5fd66fe4f83cd75e79a08e67ae885d699b7330ffa79610b773a2180d6b6c77e8379240202a25cf6b7311b1559f34fb0",
-      "size": 16651938,
+      "sha512": "2cd1a4f5467de1ba9538a5bc421f123bc66098274b7a129b73abb88870cd78f8a5995412dc585e45e34ffc0583812ffbd943f49e5ca829c160ed6e31a7f5de3e",
+      "size": 70568031,
       "steam": {
         "appId": 374320,
         "buildId": "10167187",
         "launch": "Game/ds3sc_launcher.exe"
       },
-      "updatedAt": "2026-12-05T22:28:14.854Z"
+      "updatedAt": "2026-12-06T03:05:34.238Z"
     }
   ],
-  "signature": "aPED2m7BL8EzwYlia5fRX_NVkqPKfEWD4zNAPyCeIRcn2sBM9iEiQWRzATy02Lur3ktdcKL2Fjimh_unOpb6AQ"
+  "signature": "7PJPsP3MBA7PjJC9Tcjw9g0cV7-13jfcEXz5DIR1pSNT-ALrM2i8i_4k8mpo_sRVarFtbcT0uo7J9yRdsfNxCA"
 }
