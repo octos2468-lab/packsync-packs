@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-06T05:33:12.689Z",
+  "updatedAt": "2026-12-06T05:51:56.305Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -67,25 +67,25 @@
     {
       "id": "dark-souls-iii-seamless-co-op-mods",
       "name": "Dark Souls III (Seamless Co-op + mods)",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "Modded DARK SOULS™ III",
-      "notes": "Free infusion: infusing a weapon at the blacksmith now costs 0 souls and doesn't use up the gem (you still need to own the gem). Upgrades stay free and keep your titanite; transposition still uses up the boss soul. Minimap: areas you can't reach are now shaded dark with diagonal lines and walkable ground has a light edge, so it's clear where you can go. Fixed: the minimap could vanish for a whole area after the third area load in a session.",
+      "notes": "Fixed: the minimap no longer covers the souls and price numbers in the blacksmith's reinforce, infuse and repair screens and other item menus. It hides while those menus are open and comes back when you leave.",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "2d39e49dcffad53f8fec8939bfbc7d7bf77649eae86f6ef5f852cc07d6166b320a8361073e140d8ca9e6f437525116e4b19147c25cae73cec67691c42822db65",
+        "sha512": "5792e9bd0a32b0a8420835dd68c06a784d8fd488b56450afcca21f7d0dc726e93574f9b9a1913c40e2fe066cda741cc50ef2851a0b2847f5c433afa9880c2378",
         "size": 70200989,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-iii-seamless-co-op-mods-1.0.3/dark-souls-iii-seamless-co-op-mods-1.0.3.psg"
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-iii-seamless-co-op-mods-1.0.4/dark-souls-iii-seamless-co-op-mods-1.0.4.psg"
       },
-      "sha512": "a37cb64fc2c50e2f8959fa2e8109b2cf11d164b9eb160919fbd9db1f206fe7d5d294bbf1d2d2b2fe481167c4f221e89c3b96d6459cfdc33b45363d5d97c92ee6",
+      "sha512": "b07420372ca719626d81ae4aa421b27301c495ca4e92a95c882289ee7615b934c67633f7352554b16aed85d1bddbeb6c7d806a9e09d782fccc354e263f6a87b0",
       "size": 70200701,
       "steam": {
         "appId": 374320,
         "buildId": "10167187",
         "launch": "Game/ds3sc_launcher.exe"
       },
-      "updatedAt": "2026-12-06T05:32:47.341Z"
+      "updatedAt": "2026-12-06T05:51:30.972Z"
     }
   ],
-  "signature": "RAkZZlenne85Bd8VOD5d-eAvxRSFogqcHMB8Tp7ffeRyvtS9y4ZC3h6fSDtVc6Dj4Kjdxf2UZdqJ7M2VRAuACQ"
+  "signature": "ur6EePftrTRrPiVtIsj5cqXD7vsacrbWpZY-pY5JabYJUPZkyEymmb-EaJtPdrHMlGHIHucll2lBdaPpzS-nDQ"
 }
