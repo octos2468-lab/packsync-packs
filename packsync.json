@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-06T03:05:54.299Z",
+  "updatedAt": "2026-12-06T03:59:01.467Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -43,28 +43,6 @@
       "updatedAt": "2026-11-30T05:21:46.045Z"
     },
     {
-      "id": "dark-souls-remastered",
-      "name": "DARK SOULS™: REMASTERED",
-      "version": "1.0.11",
-      "description": "Modded DARK SOULS™: REMASTERED",
-      "notes": "Fixed: Reset foes now really brings back Black Knights and other foes that never return. Pick Reset foes, leave the bonfire and rest again. A cleared foe no longer drops its loot without a fight.",
-      "sealed": {
-        "scheme": "psg1",
-        "keyId": "a453227f49887447",
-        "sha512": "59b79903c409485a04fdccbd902e0fdfde79b2dfd92f40b4b8131086561991af292e738e9b7a11feedb97e94bfa06996521da996ebd40931c73d7bbd53deed41",
-        "size": 116365557,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.11/dark-souls-remastered-1.0.11.psg"
-      },
-      "sha512": "1f6b5f3982a59c77c2f5aee6fd33a060eb4543a6727d24af42df71dec1aa5bfad6882e7e0659a33274dc64c2f26bf27e72ee0c4fa6f9e8df75536646759dd162",
-      "size": 116365093,
-      "steam": {
-        "appId": 570940,
-        "buildId": "10943698",
-        "launch": "ds1sc_launcher.exe"
-      },
-      "updatedAt": "2026-12-05T20:49:08.070Z"
-    },
-    {
       "id": "dark-souls-iii-seamless-co-op-mods",
       "name": "Dark Souls III (Seamless Co-op + mods)",
       "version": "1.0.1",
@@ -85,7 +63,29 @@
         "launch": "Game/ds3sc_launcher.exe"
       },
       "updatedAt": "2026-12-06T03:05:34.238Z"
+    },
+    {
+      "id": "dark-souls-remastered",
+      "name": "DARK SOULS™: REMASTERED",
+      "version": "1.0.12",
+      "description": "Modded DARK SOULS™: REMASTERED",
+      "notes": "Fixed: the new bonfires the mod adds by boss fog gates (before the Taurus Demon, the Capra Demon and 8 more) could not be lit or used. They now light, let you rest, and open the bonfire menu.",
+      "sealed": {
+        "scheme": "psg1",
+        "keyId": "a453227f49887447",
+        "sha512": "ae463a2d3d950bda1baca35da93eb78fa0888cf9a0351e9b3391c96bfdd0c25f1ceb5a0cea5b79bfa2838482766a0550b7c5acffb4ff58e8fae00c04056133c4",
+        "size": 116394112,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.12/dark-souls-remastered-1.0.12.psg"
+      },
+      "sha512": "d90af3346ef079dda2a89660b69bada90e5963d06f6c3e7ab27548ac78c84eb539b07ca5e4e2ce918c1122f098755464e4445287178f7875fa46a684c7daec8a",
+      "size": 116393648,
+      "steam": {
+        "appId": 570940,
+        "buildId": "10943698",
+        "launch": "ds1sc_launcher.exe"
+      },
+      "updatedAt": "2026-12-06T03:58:30.419Z"
     }
   ],
-  "signature": "7PJPsP3MBA7PjJC9Tcjw9g0cV7-13jfcEXz5DIR1pSNT-ALrM2i8i_4k8mpo_sRVarFtbcT0uo7J9yRdsfNxCA"
+  "signature": "VExVJi_2Es6OL9IENsMM6aO14MNl-IX7fiuChpMaOQirxMmXvJB0xVNHYSTRJW72soEMFRMi471v3bClolZiBA"
 }
