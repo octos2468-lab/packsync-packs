@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-06T05:51:56.305Z",
+  "updatedAt": "2026-12-07T22:31:14.216Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -43,28 +43,6 @@
       "updatedAt": "2026-11-30T05:21:46.045Z"
     },
     {
-      "id": "dark-souls-remastered",
-      "name": "DARK SOULS™: REMASTERED",
-      "version": "1.0.12",
-      "description": "Modded DARK SOULS™: REMASTERED",
-      "notes": "Fixed: the new bonfires the mod adds by boss fog gates (before the Taurus Demon, the Capra Demon and 8 more) could not be lit or used. They now light, let you rest, and open the bonfire menu.",
-      "sealed": {
-        "scheme": "psg1",
-        "keyId": "a453227f49887447",
-        "sha512": "ae463a2d3d950bda1baca35da93eb78fa0888cf9a0351e9b3391c96bfdd0c25f1ceb5a0cea5b79bfa2838482766a0550b7c5acffb4ff58e8fae00c04056133c4",
-        "size": 116394112,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.12/dark-souls-remastered-1.0.12.psg"
-      },
-      "sha512": "d90af3346ef079dda2a89660b69bada90e5963d06f6c3e7ab27548ac78c84eb539b07ca5e4e2ce918c1122f098755464e4445287178f7875fa46a684c7daec8a",
-      "size": 116393648,
-      "steam": {
-        "appId": 570940,
-        "buildId": "10943698",
-        "launch": "ds1sc_launcher.exe"
-      },
-      "updatedAt": "2026-12-06T03:58:30.419Z"
-    },
-    {
       "id": "dark-souls-iii-seamless-co-op-mods",
       "name": "Dark Souls III (Seamless Co-op + mods)",
       "version": "1.0.4",
@@ -85,7 +63,29 @@
         "launch": "Game/ds3sc_launcher.exe"
       },
       "updatedAt": "2026-12-06T05:51:30.972Z"
+    },
+    {
+      "id": "dark-souls-remastered",
+      "name": "DARK SOULS™: REMASTERED",
+      "version": "1.0.13",
+      "description": "Modded DARK SOULS™: REMASTERED",
+      "notes": "Possession mode (play as the enemies): in-game toggle, Overseer catch-up on souls and items; normal co-op unchanged",
+      "sealed": {
+        "scheme": "psg1",
+        "keyId": "a453227f49887447",
+        "sha512": "a66e12fa553ba91938f7d46fb54f48b9489003779d00aefe2fc171e746d86a01999958884a17008e113eae7a258cb7ccff8cc403c6564d79a22b075e91902989",
+        "size": 116958696,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.13/dark-souls-remastered-1.0.13.psg"
+      },
+      "sha512": "eaa2f5a488260cc79e720628fa7d5432f229dbca623161085db858a3d2daf56580527afd91d8d2743de768f3c82b32729d4b5f54a49eb5c9910ed4a4374c1a8c",
+      "size": 116958232,
+      "steam": {
+        "appId": 570940,
+        "buildId": "10943698",
+        "launch": "ds1sc_launcher.exe"
+      },
+      "updatedAt": "2026-12-07T22:30:43.635Z"
     }
   ],
-  "signature": "ur6EePftrTRrPiVtIsj5cqXD7vsacrbWpZY-pY5JabYJUPZkyEymmb-EaJtPdrHMlGHIHucll2lBdaPpzS-nDQ"
+  "signature": "zaS1bsechcW06wgdW9F4A8TYYSsnwWpHso4CpwHBFvECsp6NorexMa7K07UMJUqCg-e9WG5eTCsMvNFmvEpFAg"
 }
