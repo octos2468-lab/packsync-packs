@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-10T00:11:47.351Z",
+  "updatedAt": "2026-12-10T01:17:52.236Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -67,25 +67,25 @@
     {
       "id": "dark-souls-remastered",
       "name": "DARK SOULS™: REMASTERED",
-      "version": "1.0.15",
+      "version": "1.0.16",
       "description": "Modded DARK SOULS™: REMASTERED",
-      "notes": "Possession: Hero buttons use your partner, pause menu works as a spirit or in a body, up to 16 attacks per body (taps, D-pad, held shoulder buttons), attack slots, health bar and kill counter drawn from the game's own textures, Spirit Eye Orb item, overlay and minimap drawn inside the game, hidden body kept safe.",
+      "notes": "Possession 1.0.16: fixes the launch crash with Steam's overlay on. The co-op link now connects when Steam starts late, so your partner's game hides your body and stops running possessed enemies. Spirit buttons: A possess the selected enemy, X fly to your partner, Y possess the enemy nearest your partner, Back return to your body, D-pad down return to your body next to your partner, hold Back for the menu. Your partner is marked when walls hide them. Attack crosses mirrored left/right, kill counters top right, mod HUD only in gameplay and only while out of your body, no status text, moves that hit nothing removed.",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "6554dad4e971703b9838c9e525d90e51c509420535aa48138463cf05b539ab147afaa1a2979db40b9e5500703fc3b9c3e8f74fb99bebc2ba4aca347be28609f5",
-        "size": 127454094,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.15/dark-souls-remastered-1.0.15.psg"
+        "sha512": "dd14d22b4d7f2f810f93d201541c3a41aef0048a327be8022703f20f4fc2eefe806956bd93cc8104a0911e9b27a8731ec66257b3b5326cbb5535f93281ca12da",
+        "size": 127458702,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.16/dark-souls-remastered-1.0.16.psg"
       },
-      "sha512": "419adffa7ac546425e0909900bcec1016bb57222477159018ed5c9366a49454adf7b68a60481b5280f5350f8de2c7075e1f3d8adcb86b24d566fb5e1b9c522e1",
-      "size": 127453582,
+      "sha512": "fc89ebb8f62fbf8b7390b9e268a224322b20ce1d49739e890edebb143d717a9b51627cae3a82e6b7079fe1eb309d82d8cd5a03b1869939a45acaf97b813e485c",
+      "size": 127458190,
       "steam": {
         "appId": 570940,
         "buildId": "10943698",
         "launch": "ds1sc_launcher.exe"
       },
-      "updatedAt": "2026-12-10T00:11:14.144Z"
+      "updatedAt": "2026-12-10T01:17:18.679Z"
     }
   ],
-  "signature": "Enr2yEbGPx2E841mYXVjr_jYty4c0tHklE1hj0_xtpdJ9bGh3Ph_jigAM2Xp3aOkPG-2rp43DxS0WTEc33vZCw"
+  "signature": "daTwoPZH2Q5L8H3LjzPhmCAv64zD70-eijk6BgcZGLK-GwYsBr8kJ-x-7VE3qf8DYolO9zfyApvWJLTBpVUnDg"
 }
