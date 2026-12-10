@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-08T03:03:40.531Z",
+  "updatedAt": "2026-12-10T00:11:47.351Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -67,25 +67,25 @@
     {
       "id": "dark-souls-remastered",
       "name": "DARK SOULS™: REMASTERED",
-      "version": "1.0.14",
+      "version": "1.0.15",
       "description": "Modded DARK SOULS™: REMASTERED",
-      "notes": "Possession: controls are now single presses and always on screen (two slot crosses: actions on the left, attacks on the right). Attacks are RB, LB, RT, LT from lightest to heaviest; D-pad up swaps to the second set. Hold Back to leave your body or open the Possession menu; B hides the controls. New overlay art, glow mark on the targeted enemy, game HUD hidden while out of body.",
+      "notes": "Possession: Hero buttons use your partner, pause menu works as a spirit or in a body, up to 16 attacks per body (taps, D-pad, held shoulder buttons), attack slots, health bar and kill counter drawn from the game's own textures, Spirit Eye Orb item, overlay and minimap drawn inside the game, hidden body kept safe.",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "659099c196105998b564a88e865e9dfd18b331894a75bd896d797ad06340d247ce93b0dffde7c0bbcc1fd0e27fe4e3bc5aeb1a4aae40f8c97c16cc9821c9c409",
-        "size": 117020136,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.14/dark-souls-remastered-1.0.14.psg"
+        "sha512": "6554dad4e971703b9838c9e525d90e51c509420535aa48138463cf05b539ab147afaa1a2979db40b9e5500703fc3b9c3e8f74fb99bebc2ba4aca347be28609f5",
+        "size": 127454094,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.15/dark-souls-remastered-1.0.15.psg"
       },
-      "sha512": "b678a8d912fbbfd2bdcda52caef7b57733c40ee0d2ff9ef1502c8c61e188434ab32b19508991945ee17ee123a3465f96614f1e8d1c2a2593d41e548ff6fb6384",
-      "size": 117019672,
+      "sha512": "419adffa7ac546425e0909900bcec1016bb57222477159018ed5c9366a49454adf7b68a60481b5280f5350f8de2c7075e1f3d8adcb86b24d566fb5e1b9c522e1",
+      "size": 127453582,
       "steam": {
         "appId": 570940,
         "buildId": "10943698",
         "launch": "ds1sc_launcher.exe"
       },
-      "updatedAt": "2026-12-08T03:03:10.402Z"
+      "updatedAt": "2026-12-10T00:11:14.144Z"
     }
   ],
-  "signature": "RdRyKsnlFhFyMaudQECJKGpcZf66v7mpoG8qGOUY1I7UmObc7CzyW7Ko_ghfg7EPYwzJ8p6qNiREbxX-fdViDQ"
+  "signature": "Enr2yEbGPx2E841mYXVjr_jYty4c0tHklE1hj0_xtpdJ9bGh3Ph_jigAM2Xp3aOkPG-2rp43DxS0WTEc33vZCw"
 }
