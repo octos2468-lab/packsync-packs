@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-11T04:45:04.248Z",
+  "updatedAt": "2026-12-18T22:21:52.790Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -43,28 +43,6 @@
       "updatedAt": "2026-11-30T05:21:46.045Z"
     },
     {
-      "id": "dark-souls-iii-seamless-co-op-mods",
-      "name": "Dark Souls III (Seamless Co-op + mods)",
-      "version": "1.0.4",
-      "description": "Modded DARK SOULS™ III",
-      "notes": "Fixed: the minimap no longer covers the souls and price numbers in the blacksmith's reinforce, infuse and repair screens and other item menus. It hides while those menus are open and comes back when you leave.",
-      "sealed": {
-        "scheme": "psg1",
-        "keyId": "a453227f49887447",
-        "sha512": "5792e9bd0a32b0a8420835dd68c06a784d8fd488b56450afcca21f7d0dc726e93574f9b9a1913c40e2fe066cda741cc50ef2851a0b2847f5c433afa9880c2378",
-        "size": 70200989,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-iii-seamless-co-op-mods-1.0.4/dark-souls-iii-seamless-co-op-mods-1.0.4.psg"
-      },
-      "sha512": "b07420372ca719626d81ae4aa421b27301c495ca4e92a95c882289ee7615b934c67633f7352554b16aed85d1bddbeb6c7d806a9e09d782fccc354e263f6a87b0",
-      "size": 70200701,
-      "steam": {
-        "appId": 374320,
-        "buildId": "10167187",
-        "launch": "Game/ds3sc_launcher.exe"
-      },
-      "updatedAt": "2026-12-06T05:51:30.972Z"
-    },
-    {
       "id": "dark-souls-remastered",
       "name": "DARK SOULS™: REMASTERED",
       "version": "1.0.18",
@@ -85,7 +63,30 @@
         "launch": "ds1sc_launcher.exe"
       },
       "updatedAt": "2026-12-11T04:44:30.435Z"
+    },
+    {
+      "id": "dark-souls-iii-seamless-co-op-mods",
+      "name": "Dark Souls III (Seamless Co-op + mods)",
+      "version": "1.0.5",
+      "description": "Modded DARK SOULS™ III",
+      "notes": "Fixed: the minimap no longer covers the souls and price numbers in the blacksmith's reinforce, infuse and repair screens and other item menus. It hides while those menus are open and comes back when you leave.",
+      "changelog": "Boss rematch fixes (all bosses, both DLCs; Iudex has no rematch because the game can't refight him), new minimap, Revive NPCs, more one-time foes reset, audit fixes.",
+      "sealed": {
+        "scheme": "psg1",
+        "keyId": "a453227f49887447",
+        "sha512": "d90931c8f950538cf77fa547beadf6a459a2d92a0c71107b15a0e93f310aaa1ac22f123d7bd3d7472d774022f7ce03211f953a235ed3e2eac7ec87caa620ff5c",
+        "size": 91933233,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-iii-seamless-co-op-mods-1.0.5/dark-souls-iii-seamless-co-op-mods-1.0.5.psg"
+      },
+      "sha512": "22050415415b7e971a4967bdd1c5634492c704fea33b80c4c9d468af874127c6afba0d8e9c35b97d0d3e76eedb3a47e9f4c82df46cae8adfeb094a9b9b531fb8",
+      "size": 91932865,
+      "steam": {
+        "appId": 374320,
+        "buildId": "10167187",
+        "launch": "Game/ds3sc_launcher.exe"
+      },
+      "updatedAt": "2026-12-18T22:21:11.327Z"
     }
   ],
-  "signature": "eUuEPYlPpi5UvP-ml8BOQ1efCCZtbX3oD3vUVHW1HOqi4sFeY88dEUkgsX3Vh6uQkdSwRJsJ4BMCd35FUt32Cw"
+  "signature": "wbuWzA34gfKBJQRhIySbSf7q4xNEc6AQo9JpY7DDUeG-AnAsR0I1FnRR1Yy2KEo5tOEPleX_ne53wRucZCT9Cw"
 }
