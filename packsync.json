@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-18T22:21:52.790Z",
+  "updatedAt": "2026-12-18T22:49:09.271Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -43,28 +43,6 @@
       "updatedAt": "2026-11-30T05:21:46.045Z"
     },
     {
-      "id": "dark-souls-remastered",
-      "name": "DARK SOULS™: REMASTERED",
-      "version": "1.0.18",
-      "description": "Modded DARK SOULS™: REMASTERED",
-      "notes": "Possession 1.0.18: fixed buttons in an enemy (hold LB block, LT parry, tap B dodge, hold B run, where the enemy can), the game's own font and lock-on ring, unique attack names, the hidden body kept out of the Hero's way; enemy name and HP now top left, Hero and Kills at the top next to the minimap.",
-      "sealed": {
-        "scheme": "psg1",
-        "keyId": "a453227f49887447",
-        "sha512": "f1b8a5bb6adcf5c58fbd459441dc31329c82a32783fc1892335477eb631b58b154018e0d9fbe7b379c749b83d4046e1020b7907726bb16c8bb91d350c46bc103",
-        "size": 127476105,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.18/dark-souls-remastered-1.0.18.psg"
-      },
-      "sha512": "516981842da96973b9073212a3a4397b99f7e3cefb3aeb9990584d61ff3e47fc90fa25c122b71f1b58a4fe26b443f9c26cc561e85555d37d7afa01fafc117c21",
-      "size": 127475593,
-      "steam": {
-        "appId": 570940,
-        "buildId": "10943698",
-        "launch": "ds1sc_launcher.exe"
-      },
-      "updatedAt": "2026-12-11T04:44:30.435Z"
-    },
-    {
       "id": "dark-souls-iii-seamless-co-op-mods",
       "name": "Dark Souls III (Seamless Co-op + mods)",
       "version": "1.0.5",
@@ -86,7 +64,30 @@
         "launch": "Game/ds3sc_launcher.exe"
       },
       "updatedAt": "2026-12-18T22:21:11.327Z"
+    },
+    {
+      "id": "dark-souls-remastered",
+      "name": "DARK SOULS™: REMASTERED",
+      "version": "1.0.19",
+      "description": "Modded DARK SOULS™: REMASTERED",
+      "notes": "Possession 1.0.18: fixed buttons in an enemy (hold LB block, LT parry, tap B dodge, hold B run, where the enemy can), the game's own font and lock-on ring, unique attack names, the hidden body kept out of the Hero's way; enemy name and HP now top left, Hero and Kills at the top next to the minimap.",
+      "changelog": "1.0.19: fixes the Seamless Co-op settings 1.0.18 sent (co-op saves and scaling back to normal); every boss rematch at bonfires, Gwyndolin and Kalameet fixes; a second Kiln bonfire on the path down to Gwyn; Bed of Chaos bonfire removed (it sat in lava); minimap and map updates.",
+      "sealed": {
+        "scheme": "psg1",
+        "keyId": "a453227f49887447",
+        "sha512": "33e5449463b56f5fc8e2e821bb76181fda4486f4fe9038672f41c51255f86da331fed2e269665445dedd7fdd0d390d02342f0836d14cfec4bfb56e6c7474843a",
+        "size": 213390686,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.19/dark-souls-remastered-1.0.19.psg"
+      },
+      "sha512": "011e2c3ab99f0b231f3144fedaf779116dd1bd429c9e081f205427a9e9b070f2adf59a4afb86aa048af037bf3e2515e5bfc168ebb04c36483e2925ec723d31b4",
+      "size": 213389854,
+      "steam": {
+        "appId": 570940,
+        "buildId": "10943698",
+        "launch": "ds1sc_launcher.exe"
+      },
+      "updatedAt": "2026-12-18T22:48:01.194Z"
     }
   ],
-  "signature": "wbuWzA34gfKBJQRhIySbSf7q4xNEc6AQo9JpY7DDUeG-AnAsR0I1FnRR1Yy2KEo5tOEPleX_ne53wRucZCT9Cw"
+  "signature": "p4SLwhI8T7QJWHPAqgYa9J_Sbz9m7ix0DJxQ6TIE4Xy_T6lan0ML8L4kD5f3eBM0oRMbBLRo01UBaAw8ngBsBw"
 }
