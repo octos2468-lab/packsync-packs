@@ -8,77 +8,75 @@
      talk to anywhere except GitHub's public list of releases, which is asked without the code. -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="Get your friends' games and mods in one click, and stay on the same version. Free, for Windows.">
+<meta name="description" content="Installs the games and mods your friends share, and keeps everyone on the same version. Free, for Windows.">
 <title>PackSync</title>
 <link rel="icon" href="icon.png">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f4f5f7,#14161a);--panel:light-dark(#fff,#1c1f24);--line:light-dark(#dfe3e8,#2d3239);--ink:light-dark(#16181d,#e9ebef);--soft:light-dark(#565d6a,#a9b0bc);--go:light-dark(#187a50,#2ea36d);--on:light-dark(#fff,#07170f);--field:light-dark(#146140,#123324)}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Segoe UI Variable Text','Segoe UI',system-ui,sans-serif}
-header{background:var(--field);color:#fff;padding:clamp(32px,7vw,72px) 20px clamp(72px,10vw,110px)}
-header>div,main{max-width:680px;margin:auto}
-.brand{display:flex;align-items:center;gap:12px;font-weight:600;font-size:18px}
-.brand img{width:36px;height:36px}
-h1{font-size:clamp(32px,6vw,50px);line-height:1.08;margin:28px 0 12px;text-wrap:balance;overflow-wrap:anywhere}
-header p{margin:0;font-size:18px;color:#d6eee2;max-width:34em}
-main{padding:0 20px 56px;margin-top:-52px}
-section{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px;margin-bottom:16px}
-h2{font-size:21px;line-height:1.25;margin:0 0 6px}
-section p{margin:0 0 16px;color:var(--soft)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border-radius:9px;border:1px solid var(--line);background:none;color:var(--ink);font:600 17px/1.2 inherit;font-family:inherit;text-decoration:none;cursor:pointer}
-.btn.go{background:var(--go);border-color:var(--go);color:var(--on)}
-.btn:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--go);outline-offset:3px}
-.row{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
-.row small{color:var(--soft);font-size:14px}
-details{margin-top:16px;color:var(--soft)}
-summary{cursor:pointer;color:var(--ink)}
-details p{margin:8px 0 0}
-main a:not(.btn){color:inherit}
-footer{color:var(--soft);font-size:14px}
+:root{color-scheme:light dark;--sheet:light-dark(#fbfbfb,#1f2022);--line:light-dark(#e0e1e4,#36383c);--ink:light-dark(#1b1c1e,#f0f1f2);--soft:light-dark(#55585e,#b4b7bd);--green:light-dark(#1d7a50,#3fae7a);--green-over:light-dark(#176a44,#52bd8b);--on:light-dark(#fff,#06180f);--link:light-dark(#17663f,#74cfa1)}
+*{box-sizing:border-box;min-width:0;margin:0}
+body{min-height:100vh;display:flex;flex-direction:column;background:var(--sheet);color:var(--ink);font:16px/1.5 'Segoe UI Variable Text','Segoe UI',system-ui,sans-serif}
+header,main,footer{width:min(640px,100% - 40px);margin-inline:auto}
+header{display:flex;align-items:center;gap:10px;padding:28px 0;font-weight:600}
+header img{width:28px;height:28px}
+main{flex:1;padding:clamp(24px,8vh,88px) 0 64px}
+h1{font:600 clamp(32px,6vw,46px)/1.12 'Segoe UI Variable Display','Segoe UI',system-ui,sans-serif;letter-spacing:-.02em;text-wrap:balance;overflow-wrap:anywhere}
+.lead{margin-top:16px;max-width:36em;color:var(--soft);font-size:18px;text-wrap:pretty}
+section{margin-top:36px}
+.step+.step{border-top:1px solid var(--line);padding-top:28px;margin-top:28px}
+h2{font-size:18px;line-height:1.35;font-weight:600}
+section p{margin-top:4px;color:var(--soft)}
+.row{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center;margin-top:16px}
+.row span{color:var(--soft);font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 20px;border:1px solid var(--line);border-radius:4px;background:none;color:var(--ink);font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.btn:hover{background:color-mix(in srgb,var(--ink) 6%,transparent)}
+.btn.go{background:var(--green);border-color:transparent;color:var(--on)}
+.btn.go:hover{background:var(--green-over)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+details{margin-top:16px;font-size:14px;color:var(--soft)}
+summary{width:fit-content;cursor:pointer}
+summary:hover{color:var(--ink)}
+footer{padding:20px 0 28px;border-top:1px solid var(--line);color:var(--soft);font-size:14px}
 [hidden]{display:none!important}
 </style>
 </head>
 <body>
-<header><div>
-  <div class="brand"><img src="icon.png" alt="">PackSync</div>
-  <h1 id="title">Play your friends' games and mods, on the same version</h1>
-  <p id="lead">A friend shares a game or modpack. You click once to get it, and PackSync keeps you both up to date.</p>
-</div></header>
+<header><img src="icon.png" alt="">PackSync</header>
 <main>
+  <h1 id="title">Play the same version as your friends</h1>
+  <p class="lead" id="lead">PackSync installs the games and mods your friends share, and updates yours whenever they change something.</p>
   <section id="phone" hidden>
     <h2>Open this on your PC</h2>
-    <p style="margin:0">PackSync is a Windows app. Send this link to yourself and open it there.</p>
-  </section>
-  <section>
-    <h2 id="get">Get PackSync</h2>
-    <p>Free, for Windows 10 and 11. It installs in a few seconds and keeps itself up to date.</p>
-    <div class="row">
-      <a class="btn go" id="download" href="https://github.com/octos2468-lab/packsync-packs/releases/latest">Download for Windows</a>
-      <small id="about"></small>
-    </div>
-    <details>
-      <summary>Windows says "Windows protected your PC"?</summary>
-      <p>PackSync comes from a small project without a paid Windows certificate, so Windows warns about it the first time. Click <b>More info</b>, then <b>Run anyway</b>.</p>
-    </details>
-  </section>
-  <section id="invite" hidden>
-    <h2>Then add your friend</h2>
-    <p>Once PackSync is installed, press this. PackSync asks you to confirm, then shows what they share.</p>
-    <div class="row">
-      <a class="btn" id="open">Open in PackSync</a>
-      <button class="btn" id="copy" type="button">Copy the code instead</button>
-    </div>
-    <details>
-      <summary>Nothing happens when you press it?</summary>
-      <p>Open PackSync yourself, press <b>Copy the code instead</b>, and paste it into PackSync's Library.</p>
-    </details>
+    <p>PackSync runs on Windows. Send yourself this link and open it there.</p>
   </section>
   <section id="broken" hidden>
-    <h2>This invite link is incomplete</h2>
-    <p style="margin:0">Part of it got cut off. Ask your friend to send it again. You can install PackSync in the meantime.</p>
+    <h2>This invite was cut short</h2>
+    <p>Ask your friend to send the link again. You can install PackSync while you wait.</p>
   </section>
-  <footer>Only add people you know. PackSync checks that everything you get was signed by the friend who shared it.</footer>
+  <section class="step">
+    <h2 id="get" hidden>1. Install PackSync</h2>
+    <div class="row">
+      <a class="btn go" id="download" href="https://github.com/octos2468-lab/packsync-packs/releases/latest">Download for Windows</a>
+      <span id="about">Free, for Windows 10 and 11</span>
+    </div>
+    <details>
+      <summary>Windows warns me about it</summary>
+      <p>PackSync isn't signed with a paid Windows certificate, so Windows asks the first time. Choose <b>More info</b>, then <b>Run anyway</b>.</p>
+    </details>
+  </section>
+  <section class="step" id="invite" hidden>
+    <h2>2. Add your friend</h2>
+    <p>PackSync opens and asks you to confirm.</p>
+    <div class="row">
+      <a class="btn" id="open">Open PackSync</a>
+      <button class="btn" id="copy" type="button">Copy code</button>
+    </div>
+    <details>
+      <summary>PackSync doesn't open</summary>
+      <p>Start it yourself, choose <b>Add a friend</b>, and paste the code.</p>
+    </details>
+  </section>
 </main>
+<footer>Only add people you know. PackSync checks that everything you install really came from the friend who shared it.</footer>
 <script>
 {
   const $ = (id) => document.getElementById(id)
@@ -91,11 +89,11 @@ footer{color:var(--soft);font-size:14px}
     if (typeof data.name === 'string' && data.publicKey) who = { name: data.name.slice(0, 80), friend: data.kind === 'friend' }
   } catch {}
   if (who) {
-    $('title').textContent = who.friend ? `${who.name} invited you to play` : `You're invited to play ${who.name}`
-    $('lead').textContent = 'Two steps: install PackSync, then add them. Already have it? Skip to the second.'
+    $('title').textContent = who.friend ? `${who.name} wants to play with you` : `Get ${who.name}`
+    $('lead').textContent = 'You need PackSync, which installs what your friends share and keeps it up to date. If you have it already, go to step 2.'
     document.title = $('title').textContent
     $('open').href = `packsync://add/${code}`
-    $('invite').hidden = false
+    $('invite').hidden = $('get').hidden = false
     $('copy').onclick = async () => {
       try {
         await navigator.clipboard.writeText(code)
@@ -114,7 +112,7 @@ footer{color:var(--soft);font-size:14px}
       const exe = rel?.assets?.find((a) => /^PackSync-Setup-[\d.]+\.exe$/.test(a.name))
       if (!exe?.browser_download_url.startsWith('https://github.com/octos2468-lab/packsync-packs/')) return
       $('download').href = exe.browser_download_url
-      $('about').textContent = `Version ${rel.tag_name.replace(/^v/, '')}, ${Math.round(exe.size / 1048576)} MB`
+      $('about').textContent = `Free, for Windows 10 and 11. ${Math.round(exe.size / 1048576)} MB`
     })
     .catch(() => {})
 }
