@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-18T22:49:09.271Z",
+  "updatedAt": "2026-12-23T00:20:51.970Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -68,26 +68,31 @@
     {
       "id": "dark-souls-remastered",
       "name": "DARK SOULS™: REMASTERED",
-      "version": "1.0.19",
+      "version": "1.0.20",
       "description": "Modded DARK SOULS™: REMASTERED",
-      "notes": "Possession 1.0.18: fixed buttons in an enemy (hold LB block, LT parry, tap B dodge, hold B run, where the enemy can), the game's own font and lock-on ring, unique attack names, the hidden body kept out of the Hero's way; enemy name and HP now top left, Hero and Kills at the top next to the minimap.",
-      "changelog": "1.0.19: fixes the Seamless Co-op settings 1.0.18 sent (co-op saves and scaling back to normal); every boss rematch at bonfires, Gwyndolin and Kalameet fixes; a second Kiln bonfire on the path down to Gwyn; Bed of Chaos bonfire removed (it sat in lava); minimap and map updates.",
+      "notes": "Dark Souls Remastered with Seamless Co-op, a full map, a minimap, boss rematches and Possession. You need to own the game on Steam. The co-op password is already set.\n\nMap: click the left stick (L3) or press F8. The left stick moves the map and the D-pad jumps between items. Press A on an item for details, and A again to set a waypoint you can see through walls. It goes away when you get there. B closes the map.\n\nMinimap: open System, Options and press X to change its size and place.\n\nBonfires: rest at the bonfire near a boss you have beaten and choose Face to fight it again. In co-op, choose it before your friends join so everyone shares the fight. Boss souls drop again, most one-of-a-kind rewards don't. Spare sends the boss away. Every bonfire can also revive fallen foes, and fallen allies while nobody else is connected.\n\nRespec: talk to Oswald in the Bell Tower, or press RB (F7 on a keyboard) on the Level Up screen.\n\nPossession, for two players with controllers: both pick possession_launcher.exe under Start with. One of you uses the Spirit Eye Orb to leave your body, then aims at an enemy and presses A to become it. Outside your own body, tap View (Back) for a menu that lists the spirit's buttons. Hold View to leave the enemy, and hold it again to return to your body. The launcher uses its own save and turns enemy scaling off, then puts your settings back when you quit.\n\nIf no mods load at all, install Microsoft's Visual C++ 2015-2022 x64 runtime and start again.",
+      "changelog": "New full-screen map: clean floor plans, floors you can step through, an item list, and waypoints you can see through walls. Search and Builds now work like the inventory. New look for the minimap, Possession and every menu, made from the game's own art. Extra bonfire before Gwyn, and you can rest at both Kiln bonfires. Fixed: \"Revive NPCs\" could reset NPC stories for connected friends. It is now \"Revive Fallen Allies\" and hidden while someone is connected. Many crash and stuck-button fixes.",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "33e5449463b56f5fc8e2e821bb76181fda4486f4fe9038672f41c51255f86da331fed2e269665445dedd7fdd0d390d02342f0836d14cfec4bfb56e6c7474843a",
-        "size": 213390686,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.19/dark-souls-remastered-1.0.19.psg"
+        "sha512": "ca2c93bc9f1e3cca9e059b6a767068cd0200cbb704cc99da8bff6eea8c6acc9ca18cb82faa9387e40834a9204f9a448e8949875816c4ba8f51fbdb7523c1f175",
+        "size": 126090670,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.20/dark-souls-remastered-1.0.20.psg"
       },
-      "sha512": "011e2c3ab99f0b231f3144fedaf779116dd1bd429c9e081f205427a9e9b070f2adf59a4afb86aa048af037bf3e2515e5bfc168ebb04c36483e2925ec723d31b4",
-      "size": 213389854,
+      "index": {
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.20/dark-souls-remastered-1.0.20.psg.index",
+        "sha512": "bb9d64d50188a4cc21f8a3a161d4b7a8a3b3fcf1714d78809c5f83447a9910f2dda11f2bb421a825735b9ddaca0c183462ca97e37ef38074c7a68b7c3994b834",
+        "size": 34061
+      },
+      "sha512": "15adc6398ae413e402ac99c6081b21ee06d0094b777a72051c6d37023384378de40c274f0f4248615dcb19f5957b301f79b98d83d904269572cd190ef4864032",
+      "size": 126082958,
       "steam": {
         "appId": 570940,
         "buildId": "10943698",
         "launch": "ds1sc_launcher.exe"
       },
-      "updatedAt": "2026-12-18T22:48:01.194Z"
+      "updatedAt": "2026-12-23T00:20:02.629Z"
     }
   ],
-  "signature": "p4SLwhI8T7QJWHPAqgYa9J_Sbz9m7ix0DJxQ6TIE4Xy_T6lan0ML8L4kD5f3eBM0oRMbBLRo01UBaAw8ngBsBw"
+  "signature": "NQe7qN1xv2b6FjRi1yGNdKUJ37Q0XxC12MHVv7c-gLvIbLdblV4_n4z4537E696qlQfCc9QYN8GY_lEJnviSDA"
 }
