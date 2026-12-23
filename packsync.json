@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-23T11:43:22.989Z",
+  "updatedAt": "2026-12-23T16:14:32.476Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -58,34 +58,6 @@
       "updatedAt": "2026-12-23T00:20:02.629Z"
     },
     {
-      "id": "dark-souls-iii-seamless-co-op-mods",
-      "name": "Dark Souls III (Seamless Co-op + mods)",
-      "version": "1.0.6",
-      "description": "Modded DARK SOULS™ III",
-      "notes": "Fixed: the minimap no longer covers the souls and price numbers in the blacksmith's reinforce, infuse and repair screens and other item menus. It hides while those menus are open and comes back when you leave.",
-      "changelog": "Everyone should update before you play together again: 1.0.5 can break a friend's save in a co-op rematch. Fixed here.\n\nNew\n- Waypoints: press Y on any marker in the full map, and Y again to remove it. A flame marks the spot in the world, on the minimap and on the map, even through walls.\n- Full map: new look from the game's own menus, D-pad up / down steps through what you haven't picked up, nearest first. Back shows it as a list.\n- Gear you own is now really marked in Search and Builds (it never worked in 1.0.5).\n- The minimap hides in full-screen menus, in cutscenes, when you die and when the HUD is off.\n- Item locations, drops and prices were checked again, and so were all 175 boss builds.\n\nControls that changed\n- Right stick up / down changes floor (was Y). Y sets a waypoint.\n- LT / RT zooms (the right stick no longer does).\n- On an item page, X shows all places (was Y).\n\nBonfire menu\n- Reset One-Time Foes and Revive NPCs only show when there is something to do.\n- In co-op, a pick by any player counts for everyone.\n\nFixed\n- A friend who hasn't beaten a boss can join your rematch without it counting as beaten in their save.\n- Saves where a cancelled rematch blocked Nameless King, High Lord Wolnir or Soul of Cinder are repaired when you enter their area.\n- Your character moves at once when you close the map, even if you're already pushing the stick.\n- A possible crash while the game unloads an area.\n- Key items already missed as a guest in a rematch are not repaired.",
-      "sealed": {
-        "scheme": "psg1",
-        "keyId": "a453227f49887447",
-        "sha512": "f69bdece17814d540712fcccb56cfccf6acff1694be34edb0812c17311c4fed41ce01acb3ba667983126fd3f427c2467a71dd069f7ecf59dac89f33e5b23b133",
-        "size": 70775419,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-iii-seamless-co-op-mods-1.0.6/dark-souls-iii-seamless-co-op-mods-1.0.6.psg"
-      },
-      "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-iii-seamless-co-op-mods-1.0.6/dark-souls-iii-seamless-co-op-mods-1.0.6.psg.index",
-        "sha512": "e7e55523b1f3e2500d6e768c7db59cd913580af4685e07fd481faf379f672333fc7c1dc299d44fd138c83afbd1350cf4d80c094de011c27fe7caf59e418a5e98",
-        "size": 27083
-      },
-      "sha512": "792c43518c3ffb12f557c585926754baa9bb81b3b17c6506bf936bfcb89c82ad99d68c8311c39b2890a8745cecd653d2f13c27f24d512fbcd0d2468b8983b59a",
-      "size": 70771083,
-      "steam": {
-        "appId": 374320,
-        "buildId": "10167187",
-        "launch": "Game/ds3sc_launcher.exe"
-      },
-      "updatedAt": "2026-12-23T03:59:53.079Z"
-    },
-    {
       "id": "last-load",
       "name": "Last Load",
       "version": "1.0.16",
@@ -102,7 +74,35 @@
       "size": 262334487,
       "launch": "LastLoad.exe",
       "updatedAt": "2026-12-23T11:41:12.547Z"
+    },
+    {
+      "id": "dark-souls-iii-seamless-co-op-mods",
+      "name": "Dark Souls III (Seamless Co-op + mods)",
+      "version": "1.0.7",
+      "description": "Modded DARK SOULS™ III",
+      "notes": "Fixed: the minimap no longer covers the souls and price numbers in the blacksmith's reinforce, infuse and repair screens and other item menus. It hides while those menus are open and comes back when you leave.",
+      "changelog": "Fixed\r\n- The minimap and the waypoint flame now hide when you turn the game's HUD off (System, Sound and display). In 1.0.6 they stayed on screen. With HUD set to Auto they stay, so you can still find your way.\r\n- Reset One-Time Foes: now and then, a slow game start could leave some of those foes dead after a reset. The mod now waits until the game has finished loading them.\r\n\r\nEverything else is the same as 1.0.6, and 1.0.6 and 1.0.7 can play co-op together. If you're still on 1.0.5, update before you play together: it can break a friend's save in a co-op rematch.",
+      "sealed": {
+        "scheme": "psg1",
+        "keyId": "a453227f49887447",
+        "sha512": "9352fec568a603388d63ec82471da9c3c01c50cc29781921b4d1f0bf3159608155bd3458801f26e45562a4cd58a9b0243973d1dd900eab7d33606788342d63a6",
+        "size": 70774622,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-iii-seamless-co-op-mods-1.0.7/dark-souls-iii-seamless-co-op-mods-1.0.7.psg"
+      },
+      "index": {
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-iii-seamless-co-op-mods-1.0.7/dark-souls-iii-seamless-co-op-mods-1.0.7.psg.index",
+        "sha512": "a8056cf19456a50d59c08ca1f41d385603347853b8626c6a70bdd50fa657644fe6ffec0bc3eb1bb7e941c5f3dbd9cbf0aca00c5323a4f8a251fbb43bc5d011fc",
+        "size": 27041
+      },
+      "sha512": "c04cede2c18b605f5ebb02fcd7560637fcf6e65500375681d7cf0c549b5497f5927116436755c20d9d1579b5d46c77f4d74cb356dc0574387a52e56efc18a703",
+      "size": 70770286,
+      "steam": {
+        "appId": 374320,
+        "buildId": "10167187",
+        "launch": "Game/ds3sc_launcher.exe"
+      },
+      "updatedAt": "2026-12-23T16:14:08.273Z"
     }
   ],
-  "signature": "c-ZpjQ3asVZ3XTirLfbFWRfOriy1GBBjsRnMgj9aa4543zG_jWOsn1zdRD77_o5hi3hmxHqXfr6xAeHAGUkdBA"
+  "signature": "5OlP4IMQ1z-CHF29IXblng3vFMSAfEuGN6FcDWMqRPgPxLH7qCWKm3ThI3uNlrVGqlB6U71ankfYGDrXVbYmCA"
 }
