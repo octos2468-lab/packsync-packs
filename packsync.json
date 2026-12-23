@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-23T16:14:32.476Z",
+  "updatedAt": "2026-12-23T21:38:07.167Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -58,24 +58,6 @@
       "updatedAt": "2026-12-23T00:20:02.629Z"
     },
     {
-      "id": "last-load",
-      "name": "Last Load",
-      "version": "1.0.16",
-      "description": "Co-op horror for 1-4. Haul a dead stranger's things, sell them at the pawn shop, make rent in 3 nights.",
-      "notes": "One person clicks Host game and shares the lobby code (Copy button). Everyone else pastes it and clicks Join. Use voice chat, but don't trust every voice you hear.",
-      "changelog": "The whole game got a quality pass.\n- Casino: real signs, printed table felts, a new deck of cards and new slot machine art.\n- Houses: more furniture and detail, better colors, curtains and lamps, and far fewer things clipping or floating.\n- Kill scenes redone so they fit every character.\n- Loot: front rooms hold less, and the good stuff is deeper in the house. Electronic gear now runs down its batteries.\n- Auto Sell: the crew works faster and picks every item up by hand. New SKIP button that sells everything at once for the same money.\n- Players no longer get dropped from the crew while a house loads.\n- The crawling Tenant can climb every staircase now.\n- Cleaner menus, prompts and signs, and new sounds.",
-      "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-last-load-1.0.16/last-load-1.0.16.zip",
-      "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-last-load-1.0.16/last-load-1.0.16.zip.index",
-        "sha512": "326e17131950ae42eb1ec0587eeb812b269219d7396ce1ac344d623a60fc8c4025e3d4cff4ad011a381ef0de6e354dabd6a9f8b27c99e8a3df043cc01985bb12",
-        "size": 58331
-      },
-      "sha512": "a43eda3246179ab2e9bf660f49a7f4d1c43ca1ccba3737a3dd1d4934f368ebe1b0b5cc8b9d2a431fe643d17e82133759aa26ec2524fbff749317625df50e267a",
-      "size": 262334487,
-      "launch": "LastLoad.exe",
-      "updatedAt": "2026-12-23T11:41:12.547Z"
-    },
-    {
       "id": "dark-souls-iii-seamless-co-op-mods",
       "name": "Dark Souls III (Seamless Co-op + mods)",
       "version": "1.0.7",
@@ -102,7 +84,25 @@
         "launch": "Game/ds3sc_launcher.exe"
       },
       "updatedAt": "2026-12-23T16:14:08.273Z"
+    },
+    {
+      "id": "last-load",
+      "name": "Last Load",
+      "version": "1.0.17",
+      "description": "Co-op horror for 1-4. Haul a dead stranger's things, sell them at the pawn shop, make rent in 3 nights.",
+      "notes": "One person clicks Host game and shares the lobby code (Copy button). Everyone else pastes it and clicks Join. Use voice chat, but don't trust every voice you hear.",
+      "changelog": "Every Tenant now kills you in its own way: twelve new death scenes, one for each of them, and they are gory. With gore turned off, each has a clean version. Your hands are new: they grip every tool, carry the loot, turn doorknobs, get heavy when you're out of breath and shake when something is close.",
+      "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-last-load-1.0.17/last-load-1.0.17.zip",
+      "index": {
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-last-load-1.0.17/last-load-1.0.17.zip.index",
+        "sha512": "de9f098fc54b8a5a5452bdff32aea0eb2d10e14f24049a2dba1cfbf1ddfcc5a14f451ffbb7dc5f4ff75d21352d7c40906689ef891796ad894187613a34b357f9",
+        "size": 58288
+      },
+      "sha512": "eb30ed462a696416421e37f44d94d54ebca71d498a543046531f31992bd7d46ae7b1d9d7cb09149619cc2e125f52502a4606a15fc53bd0bf6b7633bfe313476d",
+      "size": 263216591,
+      "launch": "LastLoad.exe",
+      "updatedAt": "2026-12-23T21:36:53.265Z"
     }
   ],
-  "signature": "5OlP4IMQ1z-CHF29IXblng3vFMSAfEuGN6FcDWMqRPgPxLH7qCWKm3ThI3uNlrVGqlB6U71ankfYGDrXVbYmCA"
+  "signature": "iNa5g6mqsnqtmtit4NF_wuf6ZDGKW26J3sehQhu8xvKs-QReMesfJ1Zd7JdHnV2pkBdlZ62bxz4tIyk2wqIXAw"
 }
