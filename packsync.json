@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-23T04:00:15.518Z",
+  "updatedAt": "2026-12-23T11:43:22.989Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -28,19 +28,6 @@
       "size": 36239491,
       "launch": "Terraria3D.exe",
       "updatedAt": "2026-11-05T23:28:36.432Z"
-    },
-    {
-      "id": "last-load",
-      "name": "Last Load",
-      "version": "1.0.15",
-      "description": "Co-op horror for 1-4. Haul a dead stranger's things, sell them at the pawn shop, make rent in 3 nights.",
-      "notes": "One person clicks Host game and shares the lobby code (Copy button). Everyone else pastes it and clicks Join. Use voice chat, but don't trust every voice you hear.",
-      "changelog": "New death replays: the Ambush kill for every Tenant, with real grabs (hands and fingers wrap around you instead of passing through), its own camera and sound. The Crawler rides on top of you instead of sinking in.",
-      "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-last-load-1.0.15/last-load-1.0.15.zip",
-      "sha512": "89d78fde095ac8125d8f9f85048868b8cebe2eaf50ae247a8b57368abc07d45ed4cefbc9afce9c200bd075f7c9794da9496a6b8f30e2d603e5feff6daead6227",
-      "size": 232725565,
-      "launch": "LastLoad.exe",
-      "updatedAt": "2026-11-30T05:21:46.045Z"
     },
     {
       "id": "dark-souls-remastered",
@@ -97,7 +84,25 @@
         "launch": "Game/ds3sc_launcher.exe"
       },
       "updatedAt": "2026-12-23T03:59:53.079Z"
+    },
+    {
+      "id": "last-load",
+      "name": "Last Load",
+      "version": "1.0.16",
+      "description": "Co-op horror for 1-4. Haul a dead stranger's things, sell them at the pawn shop, make rent in 3 nights.",
+      "notes": "One person clicks Host game and shares the lobby code (Copy button). Everyone else pastes it and clicks Join. Use voice chat, but don't trust every voice you hear.",
+      "changelog": "The whole game got a quality pass.\n- Casino: real signs, printed table felts, a new deck of cards and new slot machine art.\n- Houses: more furniture and detail, better colors, curtains and lamps, and far fewer things clipping or floating.\n- Kill scenes redone so they fit every character.\n- Loot: front rooms hold less, and the good stuff is deeper in the house. Electronic gear now runs down its batteries.\n- Auto Sell: the crew works faster and picks every item up by hand. New SKIP button that sells everything at once for the same money.\n- Players no longer get dropped from the crew while a house loads.\n- The crawling Tenant can climb every staircase now.\n- Cleaner menus, prompts and signs, and new sounds.",
+      "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-last-load-1.0.16/last-load-1.0.16.zip",
+      "index": {
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-last-load-1.0.16/last-load-1.0.16.zip.index",
+        "sha512": "326e17131950ae42eb1ec0587eeb812b269219d7396ce1ac344d623a60fc8c4025e3d4cff4ad011a381ef0de6e354dabd6a9f8b27c99e8a3df043cc01985bb12",
+        "size": 58331
+      },
+      "sha512": "a43eda3246179ab2e9bf660f49a7f4d1c43ca1ccba3737a3dd1d4934f368ebe1b0b5cc8b9d2a431fe643d17e82133759aa26ec2524fbff749317625df50e267a",
+      "size": 262334487,
+      "launch": "LastLoad.exe",
+      "updatedAt": "2026-12-23T11:41:12.547Z"
     }
   ],
-  "signature": "BBOtJgt469uXOqeRkPJStwpTcvG0EYGM4l8XOzxBMi4eVar_9gaTr0n32l_p0oOXwmhdazxNgACPJXnpDMSSAw"
+  "signature": "c-ZpjQ3asVZ3XTirLfbFWRfOriy1GBBjsRnMgj9aa4543zG_jWOsn1zdRD77_o5hi3hmxHqXfr6xAeHAGUkdBA"
 }
