@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-24T01:53:33.753Z",
+  "updatedAt": "2026-12-24T02:30:27.253Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -102,7 +102,29 @@
       "size": 263236353,
       "launch": "LastLoad.exe",
       "updatedAt": "2026-12-24T01:52:22.680Z"
+    },
+    {
+      "id": "mythic-war",
+      "name": "Mythic War",
+      "version": "1.0.0",
+      "description": "Test build of a fantasy castle battle game. Train soldiers, cast skills and break the enemy castle.",
+      "sealed": {
+        "scheme": "psg1",
+        "keyId": "a453227f49887447",
+        "sha512": "86f4ffae3517b9d400a7fd97c7ed7c6c5fb20b30a4a1e681ea28495f539621af7d060d4874dea94f42195729f7de2093857f2689ce725b75c50f549576909b86",
+        "size": 216157784,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.0/mythic-war-1.0.0.psg"
+      },
+      "index": {
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.0/mythic-war-1.0.0.psg.index",
+        "sha512": "d635201d5b76765f94da78aa6c083de4841ccd49a52ac1040d4bcc23287b5f5aecd110e254e80006859b7db919225dc619c99872dd756dc7fdfc6ab0aeb40bf9",
+        "size": 102575
+      },
+      "sha512": "b60c169ffdd80d50c426bee561c0f3f7cbdbb2b6882404ef3ff9eb66d563b49c1b977760a26efabcb9e33c0cf3fab05644323f64f2c7e3b4bd68662f0d67c097",
+      "size": 216144568,
+      "launch": "Mythic War.exe",
+      "updatedAt": "2026-12-24T02:29:28.384Z"
     }
   ],
-  "signature": "6H-WfuuGOREBqpOT9mxr5ABFMN2ggCbcnZOKp9HN4GQBZhpwh2tfzlIBneoh_f1kvYmZgBH6nIp6S2lwSuipBQ"
+  "signature": "NFIseDLk8gBZqLCCCZAeqPYjcwdr4FQS8BuIC2WjTJ3s-cTpBdcBP59Dzr8oHLCQLS91Nlf0xweTxIp9CHn-CA"
 }
