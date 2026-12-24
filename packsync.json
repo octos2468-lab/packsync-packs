@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-24T03:54:17.536Z",
+  "updatedAt": "2026-12-24T04:39:44.237Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -129,26 +129,26 @@
     {
       "id": "when-worlds-collide",
       "name": "When Worlds Collide",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "Storm a castle with swords, guns and magic. Walls, wood and enemies all break apart. Early test version, tell me what feels off.",
-      "changelog": "The first update since you got the game. Wood now splits along its grain and leaves long splinters standing. Bullets leave real holes in stone. Stacked crates no longer jump when you break the top one. Lots of new parry finishers for staffs and guns, and every weapon that can parry has better ones to come. Big wrecks run a little smoother, and stones that have come to rest no longer shimmer.",
+      "changelog": "Old timber looks like old timber: grey where the rain gets at it, brown underneath, with cracks, nails and mud. Crates of ammunition can be broken open, and what falls out can be picked up by walking over it. A shotgun tears barrels apart at close range. Bodies, coins and loot lie in a fresh crater instead of over it. Reworked finishers for the sword and the axe. If the game ever stops, it now starts again by itself.",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "a6b1102587fe67562d9764d1d1ff78fddd6e86ffab790b7251f2692572f10657e6ba71b7abfda66f10f1d7bcd228a44dad97f466332fc898485ce825fc81c26a",
-        "size": 432361547,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.1/when-worlds-collide-0.1.1.psg"
+        "sha512": "0b3a71ac23362e3a01d8decdc07ce2ce2d7a9018bbc04522dd74d3addf7eb329f46d2bba4907966161ed643979eb532cf5b75bc97b7a245173ba04257483a28f",
+        "size": 432519256,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.2/when-worlds-collide-0.1.2.psg"
       },
       "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.1/when-worlds-collide-0.1.1.psg.index",
-        "sha512": "92bab5ee1e3642305622ccf8f204aaae399709295e5bbd3dfb60704fbcc686538f616bbc009b6a83c7c7a980afa26f771aab7363a7b838c33422a83283e08312",
-        "size": 227726
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.2/when-worlds-collide-0.1.2.psg.index",
+        "sha512": "5f59b70376acff7ff9a8813a658640cc19cebb913c3628895c35eb5c59bc3de49b62f4b85e2cfba5f04582b2d5b472ffef33e2ef5967f0f6c77e3db3437d2e99",
+        "size": 228118
       },
-      "sha512": "d85f558571d78f3a58727dd9b5732887938915b2beadd76f6b45d00fde4066d069bca306810275b3295d4703f7d56ec4a64357af3db8f2cce7f4fed6e90ae366",
-      "size": 432335131,
+      "sha512": "87cf6da8e91d6fc90873b039d4f0795dc84c91f43a64dce50053bbe0980101181ef4e4efb9d3c061b1dac07d9f05bc15aecdda8d11276846a35224c6936ab8cc",
+      "size": 432492840,
       "launch": "When Worlds Collide.exe",
-      "updatedAt": "2026-12-24T03:52:09.820Z"
+      "updatedAt": "2026-12-24T04:37:34.346Z"
     }
   ],
-  "signature": "CjSqA4CrD2hBNBm1keMdvcU2v5avsiu88mtxooWib9or43oDU7u8HGLyeMNwanG2P8IOuUHVDEvXJegGaxPADQ"
+  "signature": "a8lVS3WU-2m24Emps7dP-MUeTFQIDjvEZEa2oAWiUBxSV1vQO9RE3n4UxADQrCV8pk2Ad_IotR6f1UtznKy9Bw"
 }
