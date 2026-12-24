@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-23T21:38:07.167Z",
+  "updatedAt": "2026-12-24T01:53:33.753Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -88,21 +88,21 @@
     {
       "id": "last-load",
       "name": "Last Load",
-      "version": "1.0.17",
+      "version": "1.0.18",
       "description": "Co-op horror for 1-4. Haul a dead stranger's things, sell them at the pawn shop, make rent in 3 nights.",
       "notes": "One person clicks Host game and shares the lobby code (Copy button). Everyone else pastes it and clicks Join. Use voice chat, but don't trust every voice you hear.",
-      "changelog": "Every Tenant now kills you in its own way: twelve new death scenes, one for each of them, and they are gory. With gore turned off, each has a clean version. Your hands are new: they grip every tool, carry the loot, turn doorknobs, get heavy when you're out of breath and shake when something is close.",
-      "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-last-load-1.0.17/last-load-1.0.17.zip",
+      "changelog": "Kill scenes move and look more real: you grab at whatever has hold of you, the Embalmer opens you up slowly, the Crawler tackles you to the floor, the Stretched Man's victim sags before the pull, and Mrs. Albee's pillow wraps round your face.",
+      "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-last-load-1.0.18/last-load-1.0.18.zip",
       "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-last-load-1.0.17/last-load-1.0.17.zip.index",
-        "sha512": "de9f098fc54b8a5a5452bdff32aea0eb2d10e14f24049a2dba1cfbf1ddfcc5a14f451ffbb7dc5f4ff75d21352d7c40906689ef891796ad894187613a34b357f9",
-        "size": 58288
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-last-load-1.0.18/last-load-1.0.18.zip.index",
+        "sha512": "bb1239b5d847c9bf8c3b2f4994c49ce4a70387726fcae5fcf6b8c3ffe83d55bdf876a6414a1c179e54ce96059c45f41397efd5cd302fe162e0921331ae5a91e6",
+        "size": 58309
       },
-      "sha512": "eb30ed462a696416421e37f44d94d54ebca71d498a543046531f31992bd7d46ae7b1d9d7cb09149619cc2e125f52502a4606a15fc53bd0bf6b7633bfe313476d",
-      "size": 263216591,
+      "sha512": "80949163e581d5f8987026e4c6a48a3445a4cca6b4d9804d015ab86c768a85ccd358e8354e56e20ed74b3ea6457100ddb80ce289b7958f9fa2ca3fb7c8f4eb7f",
+      "size": 263236353,
       "launch": "LastLoad.exe",
-      "updatedAt": "2026-12-23T21:36:53.265Z"
+      "updatedAt": "2026-12-24T01:52:22.680Z"
     }
   ],
-  "signature": "iNa5g6mqsnqtmtit4NF_wuf6ZDGKW26J3sehQhu8xvKs-QReMesfJ1Zd7JdHnV2pkBdlZ62bxz4tIyk2wqIXAw"
+  "signature": "6H-WfuuGOREBqpOT9mxr5ABFMN2ggCbcnZOKp9HN4GQBZhpwh2tfzlIBneoh_f1kvYmZgBH6nIp6S2lwSuipBQ"
 }
