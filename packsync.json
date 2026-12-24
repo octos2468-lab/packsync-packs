@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-24T14:14:58.543Z",
+  "updatedAt": "2026-12-24T17:38:24.131Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -104,29 +104,6 @@
       "updatedAt": "2026-12-24T01:52:22.680Z"
     },
     {
-      "id": "mythic-war",
-      "name": "Mythic War",
-      "version": "1.0.1",
-      "description": "Test build of a fantasy castle battle game. Train soldiers, cast skills and break the enemy castle.",
-      "changelog": "The same game as the new phone version, with the same version number. A smaller download, and sounds are ready sooner after the start. Your progress is kept.",
-      "sealed": {
-        "scheme": "psg1",
-        "keyId": "a453227f49887447",
-        "sha512": "cccd75c1706cd571bcab71ef2b64a8b64c08974c096ad63ad0ae0c4e8569844c0f4530b1e97a6dbdae333dde127a9faaa66a696fe086a324519a7a5b5e38f1ee",
-        "size": 210433428,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.1/mythic-war-1.0.1.psg"
-      },
-      "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.1/mythic-war-1.0.1.psg.index",
-        "sha512": "80b8144fd5e1a959bddb93cf45140a250a977cdc1d90966b8935336f49daf9638bed878625c417a57f7f1f2a9d62d1381107da5f3d83566797f814b573edb3a9",
-        "size": 88620
-      },
-      "sha512": "20ecd4c34b9b4cf38e4b41d85b5082db70daacf0e092903cc6593caaf9c3f8b02af7fc1085febe5e3f3f6bf8ab1905636d4adf854c66569e373e80904080cac4",
-      "size": 210420564,
-      "launch": "Mythic War.exe",
-      "updatedAt": "2026-12-24T03:36:56.900Z"
-    },
-    {
       "id": "when-worlds-collide",
       "name": "When Worlds Collide",
       "version": "0.1.5",
@@ -148,7 +125,30 @@
       "size": 433065738,
       "launch": "When Worlds Collide.exe",
       "updatedAt": "2026-12-24T14:12:33.582Z"
+    },
+    {
+      "id": "mythic-war",
+      "name": "Mythic War",
+      "version": "1.0.2",
+      "description": "Test build of a fantasy castle battle game. Train soldiers, cast skills and break the enemy castle.",
+      "changelog": "All menus are new: title, story, war map, armory, pause and results. Sixteen levels for five enemy armies, with new castles, places and bosses. New music for every army, and new sounds for hits, voices and magic. Your saved progress stays.",
+      "sealed": {
+        "scheme": "psg1",
+        "keyId": "a453227f49887447",
+        "sha512": "3a073b893ead182f470831f514781f1b0771f0608123f7ddca305768610fa5d2adabe229e3ab0e8a2bc05e848efdaf9235a6bfb9a2191ff1ce3eabb355b18561",
+        "size": 376338310,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.2/mythic-war-1.0.2.psg"
+      },
+      "index": {
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.2/mythic-war-1.0.2.psg.index",
+        "sha512": "51d60a1b9f3911dbbf3ac81f3b6950714e91299006ae98b2b3dd376ed004989467e9d52d85da4d7dfdc690182ccc577e1af0b5921202c7e34f45693e24dbd25e",
+        "size": 139814
+      },
+      "sha512": "5587e7de88d83e4eed726d82feeb340d34d34994413811c61c0076c2102bff02053ca3d6d57df9e251f77dbf1d1764ab86017348943c5389c981a3d83cb1495b",
+      "size": 376315318,
+      "launch": "Mythic War.exe",
+      "updatedAt": "2026-12-24T17:35:48.442Z"
     }
   ],
-  "signature": "dqpdRh_B61qADMlQMmx1km2QsJXhOyZJ53GOH4eWJ5pE595eGe585bCCJIVB0k269jz4mE6KWoaKB1MWuw20Bw"
+  "signature": "Wz37F-4NMs0UHJvoEXP0KhNRU7BmDlhKv07f6YVl1oQbjBBsQcshaao5lZdPGvbgjdYDNMGbJBa35VluLgFdCw"
 }
