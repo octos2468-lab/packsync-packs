@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-24T02:30:27.253Z",
+  "updatedAt": "2026-12-24T02:36:12.556Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -124,7 +124,29 @@
       "size": 216144568,
       "launch": "Mythic War.exe",
       "updatedAt": "2026-12-24T02:29:28.384Z"
+    },
+    {
+      "id": "when-worlds-collide",
+      "name": "When Worlds Collide",
+      "version": "0.1.0",
+      "description": "Storm a castle with swords, guns and magic. Walls, wood and enemies all break apart. Early test version, tell me what feels off.",
+      "sealed": {
+        "scheme": "psg1",
+        "keyId": "a453227f49887447",
+        "sha512": "37c371d3b729ace32b467759758e03b77fac1f5ce48a6b9ba63ca36498add39864e5e02da3b50f27dea8d8f22fe28c9ced2efe667f6253e9b078b076a7c44437",
+        "size": 432323910,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.0/when-worlds-collide-0.1.0.psg"
+      },
+      "index": {
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.0/when-worlds-collide-0.1.0.psg.index",
+        "sha512": "7e3dcd0a83a85d9ce4659b767a0395f0249c5a52dfc82644d3ecaa27713055b8fefea222e675fcd624412b957f1f07483c6bb986371054290b8b8498bdac1c9c",
+        "size": 227574
+      },
+      "sha512": "6a3a0bb48ce79b44b3c305457f3e7633f6e9b84367efe4c5fb887bd663b4c69d5dba1611fac927771ee79a332fa56dd3c0827cd0b4252bc50ad24020cc7293ab",
+      "size": 432297494,
+      "launch": "When Worlds Collide.exe",
+      "updatedAt": "2026-12-24T02:34:18.873Z"
     }
   ],
-  "signature": "NFIseDLk8gBZqLCCCZAeqPYjcwdr4FQS8BuIC2WjTJ3s-cTpBdcBP59Dzr8oHLCQLS91Nlf0xweTxIp9CHn-CA"
+  "signature": "0Tofk5l3zaAkZY1MZDaYTCiUoa6MNLl6XpRW_2wL4JBeAQb5rz7KgWqXRRDRwIUAT3BbWE-NSmevZAy8gaz2Aw"
 }
