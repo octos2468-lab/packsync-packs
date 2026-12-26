@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-25T08:11:49.455Z",
+  "updatedAt": "2026-12-26T18:10:08.178Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -129,26 +129,26 @@
     {
       "id": "mythic-war",
       "name": "Mythic War",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "Test build of a fantasy castle battle game. Train soldiers, cast skills and break the enemy castle.",
-      "changelog": "New in 1.0.3: all 32 levels are in, with new bosses, the new Valkyrie and Frost dive, the Countess and the Widow. Some levels still use stand-in scenery.",
+      "changelog": "New in 1.0.4: play against a friend in Versus (computer only, both need 1.0.4). Prince Zephyr is in, the Widow and the Countess have new looks, bosses have new entrances, and there are new castles and skies. The text notes that popped up in fights are gone.",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "5bb4a91acf96b6c4a7bce48255a2446b5f86699129e7e4532c571e95a0eadaa310413bdab887d48a21b296be71998377c73c22e45372620c2ae3f6330d30b2cb",
-        "size": 703603561,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.3/mythic-war-1.0.3.psg"
+        "sha512": "a1fbcdd7c556c453750490d9c71d3c5e09bc78ecda648c518d958d0f7eb5ca41d4b5db5fd1e6fe6a5594b79bbe3b222d86db1497ecc827522736ffbd9e432f0f",
+        "size": 718479771,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.4/mythic-war-1.0.4.psg"
       },
       "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.3/mythic-war-1.0.3.psg.index",
-        "sha512": "c0aac5567b7b79d22bef58b627adce37b2365887bad047e3142801e4f05e74d95f374ebe773bcd62c3d96df6cc6e10b18a3ee8e498ed4290a9416d624ef85756",
-        "size": 229849
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.4/mythic-war-1.0.4.psg.index",
+        "sha512": "d4f05e1dbe5b15f975296d575e0dffd7c224417c6527207d24a1aafd0a9e43988ee2df696e673bb165f170ffe408dbc34c832e5529dcdaba1397c6f355c3ac34",
+        "size": 236123
       },
-      "sha512": "3c534db744233e5939c0f6ba44b81a7ec2c2b1c47753516102c4865940a62e7f223f52f11ddad58f21bf953f36c0237645350e655d9c4928c7d7fee9a966dd83",
-      "size": 703560601,
+      "sha512": "7a218523bd9dab18761fee691d5caea6e43e004223de0431e0be042265392e19b42f88d7a4c896045be2f0170845eeafc3fd6938e1192b588e68e0e32d621817",
+      "size": 718435899,
       "launch": "Mythic War.exe",
-      "updatedAt": "2026-12-25T08:07:37.696Z"
+      "updatedAt": "2026-12-26T18:05:41.594Z"
     }
   ],
-  "signature": "oquBUgypTbaYeMVWBc9N6wOdDuWPxANpM5umZuc_pXR0KREM6xk72VdwVay5ajKjA2X6GdPa7AYSNwwBbvvhBg"
+  "signature": "k0riZcP0UAUzHM7eEpQG5KMU5FR-UhuE5Jucjy-G4op76GPcCQYqCR6DbKHscvxVBaaXmEY4DlvfDIriD2RNAg"
 }
