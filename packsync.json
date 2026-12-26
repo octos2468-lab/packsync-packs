@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-26T18:10:08.178Z",
+  "updatedAt": "2026-12-26T21:58:15.211Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -129,26 +129,26 @@
     {
       "id": "mythic-war",
       "name": "Mythic War",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "description": "Test build of a fantasy castle battle game. Train soldiers, cast skills and break the enemy castle.",
-      "changelog": "New in 1.0.4: play against a friend in Versus (computer only, both need 1.0.4). Prince Zephyr is in, the Widow and the Countess have new looks, bosses have new entrances, and there are new castles and skies. The text notes that popped up in fights are gone.",
+      "changelog": "- Every level now has one, two or three stars of difficulty. Pick them above March.\n- Orders: right-click a soldier's button to tell that kind to march to a spot, attack or defend.\n- Clicking a soldier while he is still getting ready puts him in line.\n- Bosses are stronger and have new wide attacks. Bosses you have not met stay secret until you face them.\n- The enemy fights harder when he is losing.\n- New story and reworked levels.\n- The armory is one page now, with your army in it.\n- New looks for the Seraph, new attacks for the Huntmaster and the Countess, new entrances for the Seraph and the Widow, a new leap for Gorrak.\n- Move the pointer to the edge of the screen to look along the battlefield.\n- Soldiers move better around big bosses, and no longer turn invisible against the Maw.",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "a1fbcdd7c556c453750490d9c71d3c5e09bc78ecda648c518d958d0f7eb5ca41d4b5db5fd1e6fe6a5594b79bbe3b222d86db1497ecc827522736ffbd9e432f0f",
-        "size": 718479771,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.4/mythic-war-1.0.4.psg"
+        "sha512": "88dc3023e4fff1fc4f128e229197228362f28d9c2329e69995cd77d33f4e6707c9e92b7a6eb3e2150b5cd3ae6db5244ad4234db6b592ec57bc83466e71f3089a",
+        "size": 727655366,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.5/mythic-war-1.0.5.psg"
       },
       "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.4/mythic-war-1.0.4.psg.index",
-        "sha512": "d4f05e1dbe5b15f975296d575e0dffd7c224417c6527207d24a1aafd0a9e43988ee2df696e673bb165f170ffe408dbc34c832e5529dcdaba1397c6f355c3ac34",
-        "size": 236123
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.5/mythic-war-1.0.5.psg.index",
+        "sha512": "de14b257324c1538283a620a6efdf702b01f4a428ef6e9066ff9707eec7749e624e1f753ea3c18589ef29dd472bd9cac2c0b4ce109aca821c3724d15e4d9fc56",
+        "size": 239766
       },
-      "sha512": "7a218523bd9dab18761fee691d5caea6e43e004223de0431e0be042265392e19b42f88d7a4c896045be2f0170845eeafc3fd6938e1192b588e68e0e32d621817",
-      "size": 718435899,
+      "sha512": "e5b83daf8f84af885ef9ba8591c96b8a6d2a5e44cf035ab0b32e844a50bc5ad02cf89a327c6060adb0f8f6b3cc2f3051d7c8b4bad1c7bede6343939bbd95e193",
+      "size": 727610934,
       "launch": "Mythic War.exe",
-      "updatedAt": "2026-12-26T18:05:41.594Z"
+      "updatedAt": "2026-12-26T21:53:45.048Z"
     }
   ],
-  "signature": "k0riZcP0UAUzHM7eEpQG5KMU5FR-UhuE5Jucjy-G4op76GPcCQYqCR6DbKHscvxVBaaXmEY4DlvfDIriD2RNAg"
+  "signature": "v9OxYfJb6vkhoBULg3DvR9Wrrx-cc_6HQp5ygmaQYktS14V8Ji1Kc38nl2OoGjEJH0pp54IKK2DsI3juzWPqBA"
 }
