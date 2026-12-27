@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-27T00:27:12.802Z",
+  "updatedAt": "2026-12-27T01:23:50.364Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -28,34 +28,6 @@
       "size": 36239491,
       "launch": "Terraria3D.exe",
       "updatedAt": "2026-11-05T23:28:36.432Z"
-    },
-    {
-      "id": "dark-souls-iii-seamless-co-op-mods",
-      "name": "Dark Souls III (Seamless Co-op + mods)",
-      "version": "1.0.7",
-      "description": "Modded DARK SOULS™ III",
-      "notes": "Fixed: the minimap no longer covers the souls and price numbers in the blacksmith's reinforce, infuse and repair screens and other item menus. It hides while those menus are open and comes back when you leave.",
-      "changelog": "Fixed\r\n- The minimap and the waypoint flame now hide when you turn the game's HUD off (System, Sound and display). In 1.0.6 they stayed on screen. With HUD set to Auto they stay, so you can still find your way.\r\n- Reset One-Time Foes: now and then, a slow game start could leave some of those foes dead after a reset. The mod now waits until the game has finished loading them.\r\n\r\nEverything else is the same as 1.0.6, and 1.0.6 and 1.0.7 can play co-op together. If you're still on 1.0.5, update before you play together: it can break a friend's save in a co-op rematch.",
-      "sealed": {
-        "scheme": "psg1",
-        "keyId": "a453227f49887447",
-        "sha512": "9352fec568a603388d63ec82471da9c3c01c50cc29781921b4d1f0bf3159608155bd3458801f26e45562a4cd58a9b0243973d1dd900eab7d33606788342d63a6",
-        "size": 70774622,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-iii-seamless-co-op-mods-1.0.7/dark-souls-iii-seamless-co-op-mods-1.0.7.psg"
-      },
-      "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-iii-seamless-co-op-mods-1.0.7/dark-souls-iii-seamless-co-op-mods-1.0.7.psg.index",
-        "sha512": "a8056cf19456a50d59c08ca1f41d385603347853b8626c6a70bdd50fa657644fe6ffec0bc3eb1bb7e941c5f3dbd9cbf0aca00c5323a4f8a251fbb43bc5d011fc",
-        "size": 27041
-      },
-      "sha512": "c04cede2c18b605f5ebb02fcd7560637fcf6e65500375681d7cf0c549b5497f5927116436755c20d9d1579b5d46c77f4d74cb356dc0574387a52e56efc18a703",
-      "size": 70770286,
-      "steam": {
-        "appId": 374320,
-        "buildId": "10167187",
-        "launch": "Game/ds3sc_launcher.exe"
-      },
-      "updatedAt": "2026-12-23T16:14:08.273Z"
     },
     {
       "id": "last-load",
@@ -148,7 +120,35 @@
         "launch": "ds1sc_launcher.exe"
       },
       "updatedAt": "2026-12-27T00:26:21.253Z"
+    },
+    {
+      "id": "dark-souls-iii-seamless-co-op-mods",
+      "name": "Dark Souls III (Seamless Co-op + mods)",
+      "version": "1.0.8",
+      "description": "Modded DARK SOULS™ III",
+      "notes": "Fixed: the minimap no longer covers the souls and price numbers in the blacksmith's reinforce, infuse and repair screens and other item menus. It hides while those menus are open and comes back when you leave.",
+      "changelog": "Fixed\n- Revive NPCs in co-op could bring back NPCs in a friend's save after their story had ended, standing in the wrong place with nothing to say.\n- Saves this already happened to are repaired when you enter an area where that NPC appears.\n\nEveryone should update before you play together again. In co-op, a revived NPC takes the quest stage it has in the host's world, for every player.",
+      "sealed": {
+        "scheme": "psg1",
+        "keyId": "a453227f49887447",
+        "sha512": "9122ef7fcd990566713c90aed696ac7d09e3f1147332881d1f92ea7188b16de1cc4bd0b19ad60d084eccf5ecf0904d828fa3884e204ab7f58e45862d76d2a7ef",
+        "size": 70849528,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-iii-seamless-co-op-mods-1.0.8/dark-souls-iii-seamless-co-op-mods-1.0.8.psg"
+      },
+      "index": {
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-iii-seamless-co-op-mods-1.0.8/dark-souls-iii-seamless-co-op-mods-1.0.8.psg.index",
+        "sha512": "1d5f883af35ec076a1de0096adf3798e996b256dfc92dacce571c4c900a8ad81812f0d61be90a89236ce9460a3f02800eb978eeaff5f6f1b5657f44ed65bfd90",
+        "size": 27043
+      },
+      "sha512": "323662ea124e0c6314e857c41129cecaf102b367c857c4d4eb4fd41d7dcf6b0921e147892132976a5da6bfd78375f7afd353aee5ee4c234c1b0a5e84db45f633",
+      "size": 70845176,
+      "steam": {
+        "appId": 374320,
+        "buildId": "10167187",
+        "launch": "Game/ds3sc_launcher.exe"
+      },
+      "updatedAt": "2026-12-27T01:23:19.131Z"
     }
   ],
-  "signature": "GztXg8Gnq5wEEagqVPrPtd_XIFM0JwGwRXjPe_hSQpWlL9A-tu033W1ifsvv4NKvwoupUSx11fy8xZRLGmV9Bg"
+  "signature": "r6sfcJtsDl15dB88ni6soaIT5rbMEnN7i5VDYlpdkBnJlsIn5iI0sD5tvpw6szbjcbDIrN0sKP3Fu4IV02-7AA"
 }
