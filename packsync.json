@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-27T16:08:53.318Z",
+  "updatedAt": "2026-12-27T18:56:33.024Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -129,26 +129,26 @@
     {
       "id": "mythic-war",
       "name": "Mythic War",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "description": "Test build of a fantasy castle battle game. Train soldiers, cast skills and break the enemy castle.",
-      "changelog": "Full screen: switch it on in Settings or with F11. The game remembers it.\nThe war map now shows hell and the New Heaven, with a new level card and pause menu.\nNew entrances for the Delver, the Huntmaster, the Black Wyrm, Cinderwing and the Anointed. New attacks for the Thorn Queen, the Pit Lord, the Hunger and the Countess.\nA short story scene before every level.\nNew soldier prices, and new life and damage for every boss. The enemy pushes back according to the size of both armies.\nTip: to feel the new difficulty from the beginning, choose \"Start over\" in Settings on the title screen.",
+      "changelog": "Four save files, 48 achievements and a new title screen. Your progress from before is in Save 1.\nTo start over, choose an empty slot in Saves, or erase one there. \"Start over\" is no longer in Settings.\nA level with a boss is won only when both the castle and the boss have fallen.\nCountess: wing spears in three waves, a great scythe and two blood golems.\nGorrak: a new run and dash, and a death roll across the whole field.\nThe Anointed: a smoother, wider beam. Cinderwing: a new landing at The Roost.\nArrows and other shots hit the middle of the body, however tall the enemy is.\nSigns of stone and iron instead of paper. Bosses you haven't met are dark shapes in the armory.\nStill to come in the next update: new difficulty for the levels, and two new attacks for Cinderwing.",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "e16b97b2c373ff30b2ef8cb40e35a10e01997567aa486d2ca2e58743ab76e8dc497afe36b190307b3a97d2cc8ace805ad89a23b53393d5f3e74b27211f014889",
-        "size": 960490910,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.7/mythic-war-1.0.7.psg"
+        "sha512": "be33e303eedd080dcf88479b0b1e2b3b4570c5b1799be6ec8dca9fbbb54a51cb5af878e5203a632914e0c6dc43daa4dbbe718c564e11f3d22afef41fc60bc0a5",
+        "size": 1060607902,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.8/mythic-war-1.0.8.psg"
       },
       "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.7/mythic-war-1.0.7.psg.index",
-        "sha512": "4fe6e553a4e1b9b438353d15b63421d83ed8057b1885f0003069695e49d157cb45458069743913d98d7fde0b191c38dd75d3889dffe2f1fbfe3267607bb5080b",
-        "size": 334193
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.8/mythic-war-1.0.8.psg.index",
+        "sha512": "3dd65e4018f844227e1c94392f5b27bebd47f22f090c6b31806d584d8b2df7063d9fb74476441b5a6f67989339f5b860af96e6aec280d70ffaa7d99d0e53fdcb",
+        "size": 361500
       },
-      "sha512": "4918e0ec1d38660034bd5b8d00924eb61aad1afb72bf32a21813f8e8ac7d61b5e54a0d60179f27eda8f1e1e20efabd51f36411bd73532e2d5b1f87abd751c81f",
-      "size": 960432270,
+      "sha512": "a4a2be09176b353e5f18f2c8313f7a90eca9af94c2968bf421a276505895f6917981d396e9545076834263a7ddebe38147a956efe86ef462a8bc6ce1fcec8c75",
+      "size": 1060543150,
       "launch": "Mythic War.exe",
-      "updatedAt": "2026-12-27T16:02:39.671Z"
+      "updatedAt": "2026-12-27T18:50:43.921Z"
     }
   ],
-  "signature": "8GAbFjdKPA4EtKrb7xOrQt0IFilXg1H5CSRheY5f6iaYVl2l5ry_xn106CRGCM8NFrTaaJU_1JQjZdqmTdh7Aw"
+  "signature": "vwAzDDn8TaPqyxZN9qQwRSASDAozE6twXpCjVmNO__UarWvQqJbNf1sY7sXFsgx2SSSv2yf7as6zITT2-MO7Ag"
 }
