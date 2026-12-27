@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-27T03:56:59.245Z",
+  "updatedAt": "2026-12-27T04:49:47.969Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -124,31 +124,31 @@
     {
       "id": "dark-souls-remastered",
       "name": "DARK SOULS™: REMASTERED",
-      "version": "1.0.24",
+      "version": "1.0.25",
       "description": "Modded DARK SOULS™: REMASTERED",
-      "notes": "Dark Souls Remastered with Seamless Co-op, a full map, a minimap, boss rematches and Possession. You need to own the game on Steam. The co-op password is already set.\n\nMap: click the left stick (L3) or press F8. The left stick moves the map and the D-pad jumps between items. Press A on an item for details, and A again to set a waypoint you can see through walls. It goes away when you get there. B closes the map.\n\nMinimap: open System, Options and press X to change its size and place.\n\nBonfires: rest at the bonfire near a boss you have beaten and choose Face to fight it again. In co-op, choose it before your friends join so everyone shares the fight. Boss souls drop again, most one-of-a-kind rewards don't. Spare sends the boss away. Every bonfire can also revive fallen foes, and fallen allies while nobody else is connected (they return after you warp, die or reload).\n\nWarp: every bonfire can take you to any other you have rested at, from the start of the game.\n\nRespec: talk to Oswald in the Bell Tower, or press RB (F7 on a keyboard) on the Level Up screen.\n\nPossession, for two players with controllers: both pick possession_launcher.exe under Start with. One of you uses the Spirit Eye Orb to leave your body, then aims at an enemy and presses A to become it. Outside your own body, tap View (Back) for a menu that lists the spirit's buttons. Hold View to leave the enemy, and hold it again to return to your body. The launcher uses its own save and turns enemy scaling off, then puts your settings back when you quit.\n\nIf no mods load at all, install Microsoft's Visual C++ 2015-2022 x64 runtime and start again.",
-      "changelog": "New: there is now a bonfire outside every boss room. Added at the Gaping Dragon, Bell Gargoyles, Priscilla, Moonlight Butterfly, Sif, Sanctuary Guardian, Artorias, Manus, Pinwheel, Ceaseless Discharge, Demon Firesage, Gwyndolin, and Ornstein and Smough. You can warp to each one after resting there.",
+      "notes": "Dark Souls Remastered with Seamless Co-op, a full map, a minimap, boss rematches and Possession. You need to own the game on Steam. The co-op password is already set.\n\nMap: click the left stick (L3) or press F8. The left stick moves the map and the D-pad jumps between items. Press A on an item for details, and A again to set a waypoint you can see through walls. It goes away when you get there. B closes the map.\n\nMinimap: open System, Options and press X to change its size and place.\n\nBonfires: rest at the bonfire near a boss you have beaten and choose Face to fight it again. In co-op, choose it before your friends join so everyone shares the fight. Boss souls drop again, most one-of-a-kind rewards don't. Spare sends the boss away. Every bonfire can also revive fallen foes, and fallen allies while nobody else is connected (they return after you warp, die or reload).\n\nThere is a bonfire outside every boss room. Enemies can't see or hit you while you sit at one, or for a few seconds after you arrive or stand up, until you walk away.\n\nWarp: every bonfire can take you to any other you have rested at, from the start of the game.\n\nRespec: talk to Oswald in the Bell Tower, or press RB (F7 on a keyboard) on the Level Up screen.\n\nPossession, for two players with controllers: both pick possession_launcher.exe under Start with. One of you uses the Spirit Eye Orb to leave your body, then aims at an enemy and presses A to become it. Outside your own body, tap View (Back) for a menu that lists the spirit's buttons. Hold View to leave the enemy, and hold it again to return to your body. The launcher uses its own save and turns enemy scaling off, then puts your settings back when you quit.\n\nIf no mods load at all, install Microsoft's Visual C++ 2015-2022 x64 runtime and start again.",
+      "changelog": "New: enemies leave you alone at bonfires. While you sit at one they can't see or hit you. The same goes for a few seconds after you arrive or stand up, until you walk away. This makes the Capra Demon's bonfire usable with the dogs around.\nFixed: the bonfire outside Ceaseless Discharge couldn't be rested at.",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "ddfce88576388793cf8e9b2247b6664aab325fd7f65afecac611d1f6facd8c450edd5198eb2e483ca9e6404655bd7caef7645153378b72f12b8cc784b491f691",
-        "size": 126035050,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.24/dark-souls-remastered-1.0.24.psg"
+        "sha512": "e35ed45b700be23b75a6ed8542255dbb42a5d7e2441a8ee237311dae48cfcf4d894a16d5ccdab0d0fb41eaa3011fb99e499b5b7e159153f4c16145961773a58b",
+        "size": 126036205,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.25/dark-souls-remastered-1.0.25.psg"
       },
       "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.24/dark-souls-remastered-1.0.24.psg.index",
-        "sha512": "24e9786b020f9e9eef276c6bdb39bdb5e79f6187f6aa92f76e0e11de6c148d743354b5d8c321d76a740728ddafa4352bac2adb68612ae8dc3396c31ead528b0b",
-        "size": 34147
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.25/dark-souls-remastered-1.0.25.psg.index",
+        "sha512": "2a5643ebe4e571a26dabf515aca8383efb1b65e07b4d31c3c96ad313bb4a932a0939012ec9f807988c335484a3b1ed6966363124b467ac786c51544711fc156b",
+        "size": 34150
       },
-      "sha512": "0e427080998a17d8831706be98edc4dd7b4a96cd53379ff13df0a42c6145e4f369e8b4e0e70d34c0517ceedb8898f0abb83b4023ff4d326e5e64c3fada04ebe1",
-      "size": 126027338,
+      "sha512": "b3e6a4c6b568eb4c5dc17157ac7273a405f4ed7a8d1d0a352efa0351c545aaeecc25f5e8b6650fbe5604df89223aa0ad4646c3ad8fbd37ce0fc2a65963507f32",
+      "size": 126028493,
       "steam": {
         "appId": 570940,
         "buildId": "10943698",
         "launch": "ds1sc_launcher.exe"
       },
-      "updatedAt": "2026-12-27T03:55:23.148Z"
+      "updatedAt": "2026-12-27T04:47:53.849Z"
     }
   ],
-  "signature": "yGhtAVJU_c9hTIZqSnOA3m3b6J_Dw-ku3KFTr_uHMg4i_J5c4HkQC_VZDaT4QxJRE3q9_E5ZiZ58D5dsju_9Cg"
+  "signature": "55Lsqy5spxHWHjMFzgUfLuumF0E9tY7BZSSYv4EEwtUKs5d4AJrcCgDKq7dRaH0qVJ86te3mqlImfDPGyiJvBg"
 }
