@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-27T03:08:55.954Z",
+  "updatedAt": "2026-12-27T03:34:26.470Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -124,31 +124,31 @@
     {
       "id": "dark-souls-remastered",
       "name": "DARK SOULS™: REMASTERED",
-      "version": "1.0.22",
+      "version": "1.0.23",
       "description": "Modded DARK SOULS™: REMASTERED",
-      "notes": "Dark Souls Remastered with Seamless Co-op, a full map, a minimap, boss rematches and Possession. You need to own the game on Steam. The co-op password is already set.\n\nMap: click the left stick (L3) or press F8. The left stick moves the map and the D-pad jumps between items. Press A on an item for details, and A again to set a waypoint you can see through walls. It goes away when you get there. B closes the map.\n\nMinimap: open System, Options and press X to change its size and place.\n\nBonfires: rest at the bonfire near a boss you have beaten and choose Face to fight it again. In co-op, choose it before your friends join so everyone shares the fight. Boss souls drop again, most one-of-a-kind rewards don't. Spare sends the boss away. Every bonfire can also revive fallen foes, and fallen allies while nobody else is connected (they return after you warp, die or reload).\n\nRespec: talk to Oswald in the Bell Tower, or press RB (F7 on a keyboard) on the Level Up screen.\n\nPossession, for two players with controllers: both pick possession_launcher.exe under Start with. One of you uses the Spirit Eye Orb to leave your body, then aims at an enemy and presses A to become it. Outside your own body, tap View (Back) for a menu that lists the spirit's buttons. Hold View to leave the enemy, and hold it again to return to your body. The launcher uses its own save and turns enemy scaling off, then puts your settings back when you quit.\n\nIf no mods load at all, install Microsoft's Visual C++ 2015-2022 x64 runtime and start again.",
-      "changelog": "New: a bonfire right outside the Bed of Chaos fog. A hostile character stands close to it, so deal with her before you sit down. Once killed, she stays gone.",
+      "notes": "Dark Souls Remastered with Seamless Co-op, a full map, a minimap, boss rematches and Possession. You need to own the game on Steam. The co-op password is already set.\n\nMap: click the left stick (L3) or press F8. The left stick moves the map and the D-pad jumps between items. Press A on an item for details, and A again to set a waypoint you can see through walls. It goes away when you get there. B closes the map.\n\nMinimap: open System, Options and press X to change its size and place.\n\nBonfires: rest at the bonfire near a boss you have beaten and choose Face to fight it again. In co-op, choose it before your friends join so everyone shares the fight. Boss souls drop again, most one-of-a-kind rewards don't. Spare sends the boss away. Every bonfire can also revive fallen foes, and fallen allies while nobody else is connected (they return after you warp, die or reload).\n\nWarp: every bonfire can take you to any other you have rested at, from the start of the game.\n\nRespec: talk to Oswald in the Bell Tower, or press RB (F7 on a keyboard) on the Level Up screen.\n\nPossession, for two players with controllers: both pick possession_launcher.exe under Start with. One of you uses the Spirit Eye Orb to leave your body, then aims at an enemy and presses A to become it. Outside your own body, tap View (Back) for a menu that lists the spirit's buttons. Hold View to leave the enemy, and hold it again to return to your body. The launcher uses its own save and turns enemy scaling off, then puts your settings back when you quit.\n\nIf no mods load at all, install Microsoft's Visual C++ 2015-2022 x64 runtime and start again.",
+      "changelog": "New: every bonfire has Warp, even before you get the Lordvessel. You can go to any bonfire you have rested at, including the ones in Undead Burg and Undead Parish that had no Warp before. You still have to escape the Painted World and the Archives prison yourself. In New Game+ the list starts over.",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "920b5bfe678eaf6c70594e97627b1c59cdcedc021cc0874f22fdd99f0144139a6eb226520c47da28c588e503dac024541d095001fafb1e4af1d5a65dafeff160",
-        "size": 126093002,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.22/dark-souls-remastered-1.0.22.psg"
+        "sha512": "27777997dac22cf7f81214960e74ca182b5371c9be1fe55cce96e86e211d2a076bb3fb56bb57c36026141677144217694c6859c04a12f20b5e5a7fba8d0f5b43",
+        "size": 126030153,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.23/dark-souls-remastered-1.0.23.psg"
       },
       "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.22/dark-souls-remastered-1.0.22.psg.index",
-        "sha512": "ffa080709229032e2abb656be48c275049ee5e4f713917355ecf1d3b9e06cafd6665b726a2ba33e014beb327e56174941dbf626dfe7af4942af47550e5a3ee3b",
-        "size": 34089
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-dark-souls-remastered-1.0.23/dark-souls-remastered-1.0.23.psg.index",
+        "sha512": "125bbb9d59dea0590612e1128d83ce82bd1cc2d32427fce4c19e7302d5a5e99e77c9794d92a57d10da538d511d6141263b7342184e4496193cb33458030b3eae",
+        "size": 34169
       },
-      "sha512": "1556604857b2f4c1b16debbe9c9966ca2f5799874d9a4d5c2a100fb8a05b92bd802cd19bd48e3a699ed3e38c80e624d1e3ddcda622b2ade24dd5ecac99bfdb06",
-      "size": 126085290,
+      "sha512": "62a536fbfa2e13cf8f232e9d2ded2d04ddb3cc992f3020e84fba88af4fdd71ea9cdc67b401a5d42e6980558bf83ae47ee490d258c9532b0701616a311bf0b2d8",
+      "size": 126022441,
       "steam": {
         "appId": 570940,
         "buildId": "10943698",
         "launch": "ds1sc_launcher.exe"
       },
-      "updatedAt": "2026-12-27T03:06:57.014Z"
+      "updatedAt": "2026-12-27T03:32:13.856Z"
     }
   ],
-  "signature": "6ubDYjHE5CaUA2cfxvHE0uyD5ecObdaf-hfcL2-jS8eB3zq7HCz9X-eLksO7RzeWAq6CfgbXJ4_u1LZrrC12CQ"
+  "signature": "4ZVXVLOgf6bTszFwjlRyJp8sUapf-PHOItixA3WsLZvODMYUb2hwTJNb8bAJOtvOIciMHXf5yDWNm7Mw_VNmAA"
 }
