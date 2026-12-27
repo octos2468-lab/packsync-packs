@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-27T22:04:27.046Z",
+  "updatedAt": "2026-12-27T23:51:50.771Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -129,26 +129,26 @@
     {
       "id": "mythic-war",
       "name": "Mythic War",
-      "version": "1.0.9",
+      "version": "1.0.10",
       "description": "Test build of a fantasy castle battle game. Train soldiers, cast skills and break the enemy castle.",
-      "changelog": "A new level: Smiths' Rest, with the Anvil Priest. It comes before Kolgrim Gate and has its own place on the war map.\nNew difficulty for all 33 levels.\nYou can now lead the same Red Wyrm and Black Wyrm the orcs have, irons and all.\nEnemy castles no longer shoot. A tower is yours alone, and the armory shows it firing.\nA boss joins you only once his level is won. Killing him in a lost battle is not enough.\nGorrak: a second death roll, from the bottom of the road to the top. His level no longer freezes.\nCinderwing: a tornado of embers with each wing swipe, and fire from above, there and back.\nThe Anointed: his beam reaches farther with each sweep. The wyrm that Hask calls flies in from the sky.\nBetter sounds. In hell and the New Heaven, the portal is the way back to the war map.\nOrders for your troops (the right mouse button) are left out for now.",
+      "changelog": "Mana Boost now goes only as far as your castle level, and mana comes in a quarter slower.\nMarch orders are back: drag a soldier's button onto the field to send his kind there. Right click on the button frees them again.\nArchers, casters and engines no longer stand on one spot: each kind keeps its own distance.\nA new painted loading screen. The game starts in full screen if you have never chosen; F11 or Settings changes it.\nAchievements show a sign when you earn them.\nA notes box after each battle, for what you want to say about it. Notes stay on your computer.\nEvery power's button has a background of its own element.\nNew storm at Smiths' Rest, flowing metal in Slagtown, and \"Overworld\" signs at the portals.\nBattle sounds stop when the battle ends, and Lord Rusk's cry is quieter.\nStill to come: power upgrades and a smoother human turret.",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "78391e7334651a997b52b6f3658a787d0c3db4f7ede9889be9cfd882010ef8995924aec3301f8d626622acc00c795a61830cb8e94e2e713d4802547efee79805",
-        "size": 1074593994,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.9/mythic-war-1.0.9.psg"
+        "sha512": "14e190f8703c6889797ce02442079d322f1363bcf0a2abe0960b6b9c022b67e8a5856243030f7d76366b42b3e6763b4dec415c2d4883fb494f935602a13195a2",
+        "size": 1083392150,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.10/mythic-war-1.0.10.psg"
       },
       "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.9/mythic-war-1.0.9.psg.index",
-        "sha512": "c82d82236247dc81dc345a484eea48d26aa58909cdfe62011df2663294f918f382afd0bdf0e7abd75fd7427de44b21efa6059a45b2430ca308faf2064d696c5f",
-        "size": 367127
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.10/mythic-war-1.0.10.psg.index",
+        "sha512": "253e4e6996a7dc6fd1114fc7b1767a0cbef41f382fb92120511b372e872827830c75b66e2e514a50817280d1e2921ed60c2d894de98d17b7be3e3288037de20d",
+        "size": 371042
       },
-      "sha512": "c1cb3952ac3e394a64013cb5b6e8ca6d140fd54d5a115b6a410420e0922fb38edb0e952aa0691a45b2b0533c527bc7a3aa019ad4ccfc933ba431649ca30af233",
-      "size": 1074528378,
+      "sha512": "74c26172e9d5ad3756f9415891d8c1c1ba5fe6201bd43e43c7387cef3b2adb3ee5c5c6f21653d1df5f616502d5bef3356f2f0debb977da79a705558e44aff2bd",
+      "size": 1083326006,
       "launch": "Mythic War.exe",
-      "updatedAt": "2026-12-27T21:58:53.706Z"
+      "updatedAt": "2026-12-27T23:45:04.133Z"
     }
   ],
-  "signature": "OYKhJLzw3oUTMD94287R_-w_K-dKQHn3SXsjIPL7bRCS23ImGw_yuAxBZsCmAmYNbpzm7dsqEP49eKnJJ8ayBg"
+  "signature": "56XBO5cw-YT259uDovzJ2LNgt9BJfUqz9fTijfZ9axhDaTsGnMVPJ52GRypdwN-nNlfpLC8u2wwz3PNIYo-mAw"
 }
