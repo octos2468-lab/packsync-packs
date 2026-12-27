@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-27T18:56:33.024Z",
+  "updatedAt": "2026-12-27T22:04:27.046Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -129,26 +129,26 @@
     {
       "id": "mythic-war",
       "name": "Mythic War",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "description": "Test build of a fantasy castle battle game. Train soldiers, cast skills and break the enemy castle.",
-      "changelog": "Four save files, 48 achievements and a new title screen. Your progress from before is in Save 1.\nTo start over, choose an empty slot in Saves, or erase one there. \"Start over\" is no longer in Settings.\nA level with a boss is won only when both the castle and the boss have fallen.\nCountess: wing spears in three waves, a great scythe and two blood golems.\nGorrak: a new run and dash, and a death roll across the whole field.\nThe Anointed: a smoother, wider beam. Cinderwing: a new landing at The Roost.\nArrows and other shots hit the middle of the body, however tall the enemy is.\nSigns of stone and iron instead of paper. Bosses you haven't met are dark shapes in the armory.\nStill to come in the next update: new difficulty for the levels, and two new attacks for Cinderwing.",
+      "changelog": "A new level: Smiths' Rest, with the Anvil Priest. It comes before Kolgrim Gate and has its own place on the war map.\nNew difficulty for all 33 levels.\nYou can now lead the same Red Wyrm and Black Wyrm the orcs have, irons and all.\nEnemy castles no longer shoot. A tower is yours alone, and the armory shows it firing.\nA boss joins you only once his level is won. Killing him in a lost battle is not enough.\nGorrak: a second death roll, from the bottom of the road to the top. His level no longer freezes.\nCinderwing: a tornado of embers with each wing swipe, and fire from above, there and back.\nThe Anointed: his beam reaches farther with each sweep. The wyrm that Hask calls flies in from the sky.\nBetter sounds. In hell and the New Heaven, the portal is the way back to the war map.\nOrders for your troops (the right mouse button) are left out for now.",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "be33e303eedd080dcf88479b0b1e2b3b4570c5b1799be6ec8dca9fbbb54a51cb5af878e5203a632914e0c6dc43daa4dbbe718c564e11f3d22afef41fc60bc0a5",
-        "size": 1060607902,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.8/mythic-war-1.0.8.psg"
+        "sha512": "78391e7334651a997b52b6f3658a787d0c3db4f7ede9889be9cfd882010ef8995924aec3301f8d626622acc00c795a61830cb8e94e2e713d4802547efee79805",
+        "size": 1074593994,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.9/mythic-war-1.0.9.psg"
       },
       "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.8/mythic-war-1.0.8.psg.index",
-        "sha512": "3dd65e4018f844227e1c94392f5b27bebd47f22f090c6b31806d584d8b2df7063d9fb74476441b5a6f67989339f5b860af96e6aec280d70ffaa7d99d0e53fdcb",
-        "size": 361500
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.9/mythic-war-1.0.9.psg.index",
+        "sha512": "c82d82236247dc81dc345a484eea48d26aa58909cdfe62011df2663294f918f382afd0bdf0e7abd75fd7427de44b21efa6059a45b2430ca308faf2064d696c5f",
+        "size": 367127
       },
-      "sha512": "a4a2be09176b353e5f18f2c8313f7a90eca9af94c2968bf421a276505895f6917981d396e9545076834263a7ddebe38147a956efe86ef462a8bc6ce1fcec8c75",
-      "size": 1060543150,
+      "sha512": "c1cb3952ac3e394a64013cb5b6e8ca6d140fd54d5a115b6a410420e0922fb38edb0e952aa0691a45b2b0533c527bc7a3aa019ad4ccfc933ba431649ca30af233",
+      "size": 1074528378,
       "launch": "Mythic War.exe",
-      "updatedAt": "2026-12-27T18:50:43.921Z"
+      "updatedAt": "2026-12-27T21:58:53.706Z"
     }
   ],
-  "signature": "vwAzDDn8TaPqyxZN9qQwRSASDAozE6twXpCjVmNO__UarWvQqJbNf1sY7sXFsgx2SSSv2yf7as6zITT2-MO7Ag"
+  "signature": "OYKhJLzw3oUTMD94287R_-w_K-dKQHn3SXsjIPL7bRCS23ImGw_yuAxBZsCmAmYNbpzm7dsqEP49eKnJJ8ayBg"
 }
