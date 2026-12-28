@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-28T01:24:56.835Z",
+  "updatedAt": "2026-12-28T02:20:12.844Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -104,29 +104,6 @@
       "updatedAt": "2026-12-27T05:54:52.624Z"
     },
     {
-      "id": "when-worlds-collide",
-      "name": "When Worlds Collide",
-      "version": "0.1.7",
-      "description": "Storm a castle with swords, guns and magic. Walls, wood and enemies all break apart. Early test version, tell me what feels off.",
-      "changelog": "New: the Sparring Yard (pause menu, Levels), a courtyard full of unarmed men that keep coming, with every kind of blade in your backpack. The debug menu has an Easy parry switch.",
-      "sealed": {
-        "scheme": "psg1",
-        "keyId": "a453227f49887447",
-        "sha512": "b46c3514a3b91cb784aab81ee609ac0e10cd91f810460d04aa5de81243671c745294269449036beb3b76dbed341ec066f9beaf9b165716ccd50bc3b50ce303b3",
-        "size": 433094724,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.7/when-worlds-collide-0.1.7.psg"
-      },
-      "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.7/when-worlds-collide-0.1.7.psg.index",
-        "sha512": "5a2fcdd88325c0e9ec18a597f4d1808be68cc0a76185d7fa740c61292de27cf62d06988f115ff32d34724f1900344d8a3b47e073e31f3145cde69a762a1dbf7f",
-        "size": 228461
-      },
-      "sha512": "97d44ffecd610020ce44819c38a77f4bac881e3b1f332f54203cef032cc407d4ded02da288dabcd9cf585ee0164dd788eedd0d155feec65183a330acf21613d3",
-      "size": 433068260,
-      "launch": "When Worlds Collide.exe",
-      "updatedAt": "2026-12-28T00:57:44.083Z"
-    },
-    {
       "id": "mythic-war",
       "name": "Mythic War",
       "version": "1.0.13",
@@ -148,7 +125,30 @@
       "size": 1088593437,
       "launch": "Mythic War.exe",
       "updatedAt": "2026-12-28T01:19:12.102Z"
+    },
+    {
+      "id": "when-worlds-collide",
+      "name": "When Worlds Collide",
+      "version": "0.1.8",
+      "description": "Storm a castle with swords, guns and magic. Walls, wood and enemies all break apart. Early test version, tell me what feels off.",
+      "changelog": "The debug menu is split into tabs (LB and RB) with troops first, and pressing both sticks opens it. Called-in men spread out.",
+      "sealed": {
+        "scheme": "psg1",
+        "keyId": "a453227f49887447",
+        "sha512": "e5979667dd31e1b2dfe36bdaa63f4ff503c7621f00c98d10b702df45ffbf53808205bdce8c0e126b0aeaba9706f9c6a40427da3798c3f4e16ed30f0488761dd3",
+        "size": 433094739,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.8/when-worlds-collide-0.1.8.psg"
+      },
+      "index": {
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.8/when-worlds-collide-0.1.8.psg.index",
+        "sha512": "2d473cfa870e984fea597c6b0f792e89895fe5b3145a6c7b045a168d286da39490df8f91067c3ef51b3a089870bf0846dd60842ab084773bce57559022f52a6b",
+        "size": 228371
+      },
+      "sha512": "0719ab58148b3ae75a4ce8d2189b7e0e04769762bbb4fb3f77e115bea3afdbb71539ee78e21b28589025a4d487975731d16b052814da3d03482d7de1de5ea80a",
+      "size": 433068275,
+      "launch": "When Worlds Collide.exe",
+      "updatedAt": "2026-12-28T02:17:44.169Z"
     }
   ],
-  "signature": "OOLRTXJ4WrZnvFnO0iyJGAUdbxmYN5LNcQpsM8pDxf86HeZI54--6kGbib08hPwXBe2Btrvp4ay-8rjHtD6VBQ"
+  "signature": "GzNaBIiSeS3YMpE4RAm_GJ5o6jcTP5zFkp8ZUZadZV-GG0yLnr_h_1DHC_5iX5nYtgpEEvFhZSLfUEsbIg6HBQ"
 }
