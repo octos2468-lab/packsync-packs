@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-28T06:20:01.692Z",
+  "updatedAt": "2026-12-28T06:48:52.080Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -104,29 +104,6 @@
       "updatedAt": "2026-12-27T05:54:52.624Z"
     },
     {
-      "id": "when-worlds-collide",
-      "name": "When Worlds Collide",
-      "version": "0.1.11",
-      "description": "Storm a castle with swords, guns and magic. Walls, wood and enemies all break apart. Early test version, tell me what feels off.",
-      "changelog": "Two legendary lasers: the Laser Gatling, and the Sunlance, which charges up and then burns holes through walls and people",
-      "sealed": {
-        "scheme": "psg1",
-        "keyId": "a453227f49887447",
-        "sha512": "4a9e2005731a0016aad38f9e131ab4798c25b937e357f14c6574c1160ff1da6176be2df7826f5930f851f459ac18e46bfc8c8dd21b18a9d698086583d05a4445",
-        "size": 433099652,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.11/when-worlds-collide-0.1.11.psg"
-      },
-      "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.11/when-worlds-collide-0.1.11.psg.index",
-        "sha512": "8bcacf65c62950b2767c266474d9af36d1ce0862f8f139e547c7a7138406e34e778a6a97aa072feeccfd8ab2e75b1c89f9fa3228ed0d78c58855631853f77b6c",
-        "size": 228397
-      },
-      "sha512": "a52a1e8422213a8c70ea4d726cca572632cfd3365e8392bb34247850ec873ea15bcd9d8515e2809aadd8704ee714cf872ceb675cbe24cab33997f1a170832aa0",
-      "size": 433073188,
-      "launch": "When Worlds Collide.exe",
-      "updatedAt": "2026-12-28T06:07:15.342Z"
-    },
-    {
       "id": "mythic-war",
       "name": "Mythic War",
       "version": "1.0.15",
@@ -148,7 +125,30 @@
       "size": 1088595161,
       "launch": "Mythic War.exe",
       "updatedAt": "2026-12-28T06:14:10.618Z"
+    },
+    {
+      "id": "when-worlds-collide",
+      "name": "When Worlds Collide",
+      "version": "0.1.12",
+      "description": "Storm a castle with swords, guns and magic. Walls, wood and enemies all break apart. Early test version, tell me what feels off.",
+      "changelog": "Hold RB for an overhead; flamethrower, energy blade, snapping grimoire, megaphone Galehorn held at the hip; guns tear more flesh and hanging limbs drop; brick-headed Giant Crusher",
+      "sealed": {
+        "scheme": "psg1",
+        "keyId": "a453227f49887447",
+        "sha512": "14aea4c8c55c9b9b51b623c6f65ee9fa0d660e8f54dfee9f01f56bb6a29bc5260ee7a852ac46decbb98b7b62d5b292a7d254d8aaa938fc1fb350927bfe0b1c17",
+        "size": 433102352,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.12/when-worlds-collide-0.1.12.psg"
+      },
+      "index": {
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.12/when-worlds-collide-0.1.12.psg.index",
+        "sha512": "c51731d1e26866ad40ba8c94bb257145d114d68d637a93dcc736f56c2c1169c129c12f8609988a1295c7d68de83495afa9083f6a72ddff4dbd9ff2383e9714ef",
+        "size": 228422
+      },
+      "sha512": "2d155c034cdf5e38cd1607c152077727f50562845a3b706790106b01d0a045cf2122b5cfaa0737080bba3693e17bbbde480dedcf5c254ad33c512391b0d1ff8d",
+      "size": 433075888,
+      "launch": "When Worlds Collide.exe",
+      "updatedAt": "2026-12-28T06:46:08.040Z"
     }
   ],
-  "signature": "Unj3j7JCefuJcPdrMby83f_rDu_CdzFwE1Y4p6tyHnzISJyRwbNuobR8dNC3_flraV06YvN6W-A60F3NMqKhDw"
+  "signature": "SbG4AYYDGai8ujocomQwZ7Q1DcMsrJXRjhgFln9xl8Gi78FuUN51M0m1N9lEditcnIDAMIShSu7RbRrRfor0Aw"
 }
