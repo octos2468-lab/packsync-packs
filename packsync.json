@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-28T06:09:42.886Z",
+  "updatedAt": "2026-12-28T06:20:01.692Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -104,29 +104,6 @@
       "updatedAt": "2026-12-27T05:54:52.624Z"
     },
     {
-      "id": "mythic-war",
-      "name": "Mythic War",
-      "version": "1.0.14",
-      "description": "Test build of a fantasy castle battle game. Train soldiers, cast skills and break the enemy castle.",
-      "changelog": "Difficulty now goes from one to five stars, with faster mana on the lower ones. The Difficulty sign says what each star does.\nAt one to four stars the enemy tires when pressed and rests.\nMana Boost and mana per second are limited by castle level from two stars on.\nThe Wall is easier and early levels open sooner.\nEach level shows a Danger rating.\nHealers stay at the back of the line.\nChanges to Hard Frost, aiming and the elf tower's sound, and a fix for retrying from the title screen.",
-      "sealed": {
-        "scheme": "psg1",
-        "keyId": "a453227f49887447",
-        "sha512": "0c148e871f31e3f52f5c10cc771bc779e6a48a105ff1d4ac5e7ff772f84c1aaadd06c9f20aa794c808709692df84fd6ae9b5ebefbe9e7e7aa93f05485d32aaa4",
-        "size": 1088662361,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.14/mythic-war-1.0.14.psg"
-      },
-      "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.14/mythic-war-1.0.14.psg.index",
-        "sha512": "f2b2d02476d2d8ec014ca231a71720c3f99187f0598c8061f861ad95bdc19090cac2b387bd35bf133e501fff5c7b51ff313d5a6219dbc6a0a19c9e4ce9f3875b",
-        "size": 374286
-      },
-      "sha512": "330b8738951198dc54e63e3e1090eb371635c5c1e81f8c985b301de1826d78f467ced0f0046206bac384996979799fdf6127bafe9494645b79b0c2fb394a7e7e",
-      "size": 1088595897,
-      "launch": "Mythic War.exe",
-      "updatedAt": "2026-12-28T03:19:26.177Z"
-    },
-    {
       "id": "when-worlds-collide",
       "name": "When Worlds Collide",
       "version": "0.1.11",
@@ -148,7 +125,30 @@
       "size": 433073188,
       "launch": "When Worlds Collide.exe",
       "updatedAt": "2026-12-28T06:07:15.342Z"
+    },
+    {
+      "id": "mythic-war",
+      "name": "Mythic War",
+      "version": "1.0.15",
+      "description": "Test build of a fantasy castle battle game. Train soldiers, cast skills and break the enemy castle.",
+      "changelog": "In the campaign your own bosses now have less life the more stars you play: full at one star, then 80, 65, 50 and 35 percent. Their attacks are unchanged.\nFixes for a gold number and for a name on the war map.",
+      "sealed": {
+        "scheme": "psg1",
+        "keyId": "a453227f49887447",
+        "sha512": "9afd0f12e3f539afc1ba1fab5a0d634be06a9ae6dda19175e9d195cb594f00d56567449ace59ae07ffb6bcc3d3b14245d05ddce6c2672bc957b2234c29a602da",
+        "size": 1088661625,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.15/mythic-war-1.0.15.psg"
+      },
+      "index": {
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.15/mythic-war-1.0.15.psg.index",
+        "sha512": "fc5d11fc9660c2bb560ac495115866a5ce40a2553d136ab7dc5fa3b9b5dbde277c53b2636f69236f83c1c071c0f7e9a424e8543649cb228bed74801079060a00",
+        "size": 374262
+      },
+      "sha512": "50ccfb75116a0623d37d588f4d873ae870420583193e6d19396dbb6fd21f0f028cc1767cfe6c554c9fe30a940dd47d8e545bc9c26b0eb15c0273ffbbe85557aa",
+      "size": 1088595161,
+      "launch": "Mythic War.exe",
+      "updatedAt": "2026-12-28T06:14:10.618Z"
     }
   ],
-  "signature": "BmbP684iv1JUymFXZTPBIHQeYWusgOYbVpAD8ijhArt--kPvnxHXRS6kbkSiITlVzCtwj9st03BnHOt7qYdkDA"
+  "signature": "Unj3j7JCefuJcPdrMby83f_rDu_CdzFwE1Y4p6tyHnzISJyRwbNuobR8dNC3_flraV06YvN6W-A60F3NMqKhDw"
 }
