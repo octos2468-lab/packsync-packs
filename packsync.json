@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-28T01:00:27.343Z",
+  "updatedAt": "2026-12-28T01:24:56.835Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -104,29 +104,6 @@
       "updatedAt": "2026-12-27T05:54:52.624Z"
     },
     {
-      "id": "mythic-war",
-      "name": "Mythic War",
-      "version": "1.0.12",
-      "description": "Test build of a fantasy castle battle game. Train soldiers, cast skills and break the enemy castle.",
-      "changelog": "The armory has a new bottom bar.\nThe loading screen now shows all seven peoples.",
-      "sealed": {
-        "scheme": "psg1",
-        "keyId": "a453227f49887447",
-        "sha512": "c90a976ac4aebed529bb964859ab0f9c09a9d40f9335aa19866a1b3336a44768dbd5170f8c89b61d4cba3bbb98bcab8fbde3a5a16767cf9f0524abc4d934d813",
-        "size": 1087497706,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.12/mythic-war-1.0.12.psg"
-      },
-      "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.12/mythic-war-1.0.12.psg.index",
-        "sha512": "54d4b3d48cf1df42473525c665282fae88a93f1c34510dcb67419dc47c2c802e99342a3f5adc7bf1f5e247d4d68281b16b207ad62b0f3779259aed66788fbb20",
-        "size": 374185
-      },
-      "sha512": "3c6d4a09e42f5bb34d5d30d5aa3886c32ed75ce5d724a15398aa42381d328462f8014baef38719ed74026acab5681997ba0a80d73383aaab2e95f23454d23602",
-      "size": 1087431306,
-      "launch": "Mythic War.exe",
-      "updatedAt": "2026-12-28T00:37:56.914Z"
-    },
-    {
       "id": "when-worlds-collide",
       "name": "When Worlds Collide",
       "version": "0.1.7",
@@ -148,7 +125,30 @@
       "size": 433068260,
       "launch": "When Worlds Collide.exe",
       "updatedAt": "2026-12-28T00:57:44.083Z"
+    },
+    {
+      "id": "mythic-war",
+      "name": "Mythic War",
+      "version": "1.0.13",
+      "description": "Test build of a fantasy castle battle game. Train soldiers, cast skills and break the enemy castle.",
+      "changelog": "Only three stars limits Mana Boost by castle level; mana is back at full speed, and a quarter faster at one star. The Difficulty sign now says so.\nPowers can be dragged onto the field.\nA fix for the buried swords.\nNew sounds.",
+      "sealed": {
+        "scheme": "psg1",
+        "keyId": "a453227f49887447",
+        "sha512": "ee84213e72d56dd6bc959e64cefdab2dd4b7d8b75f3c3bd089a2b2015381b221c90e61cb2a6b05ead23a34ea274b10abd622d61fa43f4fc5c0c08667585eee5f",
+        "size": 1088659901,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.13/mythic-war-1.0.13.psg"
+      },
+      "index": {
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.13/mythic-war-1.0.13.psg.index",
+        "sha512": "11c55926789d55adb77df0aef0e3b7db7dcd33d8eb616cea5c33543256b48ee0406fb79400ea8bcb203a72cbe75a8a9741556d14edb5cad6fd40228c2a0b96b0",
+        "size": 374211
+      },
+      "sha512": "f50012f512a0037d92bc6fcb7be756c772ebffa3994eba734dcdcf1d73d78cb36146f617e221392dfa2f5851e3554cb0640c12e9eecefddabbce058f2f20f08c",
+      "size": 1088593437,
+      "launch": "Mythic War.exe",
+      "updatedAt": "2026-12-28T01:19:12.102Z"
     }
   ],
-  "signature": "l3Q5FVLUbJEE5ywudZavxIoKzh9oegsOgjOt8yrUw213kkpi026qi_b3JzZUMG6TBfZawLU2u97AvCq0vttFAg"
+  "signature": "OOLRTXJ4WrZnvFnO0iyJGAUdbxmYN5LNcQpsM8pDxf86HeZI54--6kGbib08hPwXBe2Btrvp4ay-8rjHtD6VBQ"
 }
