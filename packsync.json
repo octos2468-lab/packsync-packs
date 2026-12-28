@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-28T03:32:49.682Z",
+  "updatedAt": "2026-12-28T05:58:24.907Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -104,29 +104,6 @@
       "updatedAt": "2026-12-27T05:54:52.624Z"
     },
     {
-      "id": "when-worlds-collide",
-      "name": "When Worlds Collide",
-      "version": "0.1.8",
-      "description": "Storm a castle with swords, guns and magic. Walls, wood and enemies all break apart. Early test version, tell me what feels off.",
-      "changelog": "The debug menu is split into tabs (LB and RB) with troops first, and pressing both sticks opens it. Called-in men spread out.",
-      "sealed": {
-        "scheme": "psg1",
-        "keyId": "a453227f49887447",
-        "sha512": "e5979667dd31e1b2dfe36bdaa63f4ff503c7621f00c98d10b702df45ffbf53808205bdce8c0e126b0aeaba9706f9c6a40427da3798c3f4e16ed30f0488761dd3",
-        "size": 433094739,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.8/when-worlds-collide-0.1.8.psg"
-      },
-      "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.8/when-worlds-collide-0.1.8.psg.index",
-        "sha512": "2d473cfa870e984fea597c6b0f792e89895fe5b3145a6c7b045a168d286da39490df8f91067c3ef51b3a089870bf0846dd60842ab084773bce57559022f52a6b",
-        "size": 228371
-      },
-      "sha512": "0719ab58148b3ae75a4ce8d2189b7e0e04769762bbb4fb3f77e115bea3afdbb71539ee78e21b28589025a4d487975731d16b052814da3d03482d7de1de5ea80a",
-      "size": 433068275,
-      "launch": "When Worlds Collide.exe",
-      "updatedAt": "2026-12-28T02:17:44.169Z"
-    },
-    {
       "id": "mythic-war",
       "name": "Mythic War",
       "version": "1.0.14",
@@ -148,7 +125,30 @@
       "size": 1088595897,
       "launch": "Mythic War.exe",
       "updatedAt": "2026-12-28T03:19:26.177Z"
+    },
+    {
+      "id": "when-worlds-collide",
+      "name": "When Worlds Collide",
+      "version": "0.1.9",
+      "description": "Storm a castle with swords, guns and magic. Walls, wood and enemies all break apart. Early test version, tell me what feels off.",
+      "changelog": "Quad launcher fires one rocket at a time; new Hand Bombard and Galehorn launchers; swords and axes now cut from the side you press (RT from the right, LT from the left, RB stabs); warhammer, maul, Giant Crusher and an exploding maul; execute enemies from behind",
+      "sealed": {
+        "scheme": "psg1",
+        "keyId": "a453227f49887447",
+        "sha512": "96873cabd3d430bafe8db5190f7bdcea25cdca635fb022fcca9c76d1b8d3a8b6ad092a46f8793f5aae5653dc8e678fad55c4148986febccd6156ed535f312464",
+        "size": 433098249,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.9/when-worlds-collide-0.1.9.psg"
+      },
+      "index": {
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.9/when-worlds-collide-0.1.9.psg.index",
+        "sha512": "dc5d6bade17eb967bce034ebccb1994008536e566fe603aa6e53d0d89ff489d151c0a0af2a8879c4f03ed1a6c013f0b91778ea5370267d092a4404eca4d5ec19",
+        "size": 228436
+      },
+      "sha512": "51c1e155cc4a6a330de7e1cf26db3557c56f2cd32e02af6573e0d20f5f109f4ecfe9cda89c3f0f8b26473780e61bc4eea9c5ca12549ab1f87aa1ce44f364c316",
+      "size": 433071785,
+      "launch": "When Worlds Collide.exe",
+      "updatedAt": "2026-12-28T05:55:47.087Z"
     }
   ],
-  "signature": "nxyT1aoVPNBErCA-x7Ws6E4oPB-QtfamxdpTU9A5dYM_geIS53NqzGLC8qwixbfp85wAoAMDaIh_s5SMeerQCQ"
+  "signature": "WO-lO8szcVyPtXsFEAcDy4k8-ceAaqt10V3hAk5U3AqQ6ByWRrDMiBNvyk3x0BEXWrxeKWkTzjmO-iOpuoHfCA"
 }
