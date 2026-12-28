@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-28T07:09:13.379Z",
+  "updatedAt": "2026-12-28T07:18:31.711Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -129,26 +129,26 @@
     {
       "id": "when-worlds-collide",
       "name": "When Worlds Collide",
-      "version": "0.1.13",
+      "version": "0.1.14",
       "description": "Storm a castle with swords, guns and magic. Walls, wood and enemies all break apart. Early test version, tell me what feels off.",
-      "changelog": "Fly mode in the debug menu; smoother craters; much bigger Giant Crusher held at the foot; energy blade cuts clean with no knockback; Galehorn way down at the hip; miniguns and sprayers barely kick and sit lower",
+      "changelog": "The AK-47, Mosin, .50 cal, RPK, HAMR and LSAT have their own shapes",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "05fe672b2b6dcd81c95e79237bdb2dfef1ff74133e7bd150e99155a1f6eac80a3802757c284505f30ba98892da3882cbc3319d0a328f9a40c4dc421ba80f564b",
-        "size": 433102982,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.13/when-worlds-collide-0.1.13.psg"
+        "sha512": "4393de68aa4df745c6314fdffa386dcab67fb3c630733bf509b10ccaebfb3eed63ffdc5d9c8ab218936cf906714f80668f3f661cb4165176c4c5fea502150b5a",
+        "size": 433103579,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.14/when-worlds-collide-0.1.14.psg"
       },
       "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.13/when-worlds-collide-0.1.13.psg.index",
-        "sha512": "973a72de41df9745f9aaee4e4cf6f827567d7ce60b5b1da443ace1229ab5896a48ad002bc98244232d28a0aa79d419a60605ebc0fb7487d1978db4e5faaa7b84",
-        "size": 228397
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.14/when-worlds-collide-0.1.14.psg.index",
+        "sha512": "42d6478d3a21eece8cf209da691f6eb13036be47722e38c721458194d7c142150ef33c586eb10c238b7a119fcb595033c61b8af5377c297ceff27183cd4b1c13",
+        "size": 228408
       },
-      "sha512": "ed39b65e327983f5239672801803be8bc1410ddb3f12662aa5a7b6923db2ea2b25760b63672d096f5ebabd9020110297be74eca754b714d57dfa6eea28952313",
-      "size": 433076518,
+      "sha512": "2672d8c4b1855771d514b192bef81b2e000f27c9f53e100849a3d904feacad0277d01203876bf2c2034280ddca382fa43f2f030a9ee3cfdd272535227ebf3a1d",
+      "size": 433077115,
       "launch": "When Worlds Collide.exe",
-      "updatedAt": "2026-12-28T07:06:27.805Z"
+      "updatedAt": "2026-12-28T07:16:01.266Z"
     }
   ],
-  "signature": "Z-9JcY1VlZkBlR3x79WvgtkPnjv5G_CztFkrnPjdH3HZUrEm1bFZQA1aJVRY6CZiAaKfSh6x9sqhc7RiynsfBg"
+  "signature": "mQj56b0uNOa52Ev2G1CYgYRyYC8r2qvZ6NzbpWDz6Q48LsgsFK1objq6pznbZMoqjF3w24BIO2JSLvV5kCMSDQ"
 }
