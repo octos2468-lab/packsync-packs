@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-28T08:30:14.601Z",
+  "updatedAt": "2026-12-28T08:33:56.701Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -104,29 +104,6 @@
       "updatedAt": "2026-12-27T05:54:52.624Z"
     },
     {
-      "id": "when-worlds-collide",
-      "name": "When Worlds Collide",
-      "version": "0.1.19",
-      "description": "Storm a castle with swords, guns and magic. Walls, wood and enemies all break apart. Early test version, tell me what feels off.",
-      "changelog": "New legendaries: the Dawn Psalter (column of light), Tidecaller (walls of ice), the Hollow Crown and the Carver's Bell",
-      "sealed": {
-        "scheme": "psg1",
-        "keyId": "a453227f49887447",
-        "sha512": "8ab5abe4c3d4cab4222a6269daaadaa41b1ece7ca241df2926650145d35489e871637a6f2ece9c4bf91f96bf12255aa06cd275af68c56af6a062f241f2a0819a",
-        "size": 433110399,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.19/when-worlds-collide-0.1.19.psg"
-      },
-      "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.19/when-worlds-collide-0.1.19.psg.index",
-        "sha512": "d0c83a53b2c204bd6a1600f18e14c85144193f2c27e7f508398a1798a58c4865ad85a02958819827e5b02db16d0dec0c2269aa6f2af76935a3ae52136f4d7979",
-        "size": 228365
-      },
-      "sha512": "1ed8504842ad64ba66a4d2cfb05903e06793e3ca70f216ddfe5cb3a9c9a9c1bd177c947fd8b0aacaa5f6d9a4c55473772f7cfc967d51982ba97c2e18a47bdb76",
-      "size": 433083935,
-      "launch": "When Worlds Collide.exe",
-      "updatedAt": "2026-12-28T08:14:48.397Z"
-    },
-    {
       "id": "mythic-war",
       "name": "Mythic War",
       "version": "1.0.16",
@@ -148,7 +125,30 @@
       "size": 1088597744,
       "launch": "Mythic War.exe",
       "updatedAt": "2026-12-28T08:20:17.309Z"
+    },
+    {
+      "id": "when-worlds-collide",
+      "name": "When Worlds Collide",
+      "version": "0.1.20",
+      "description": "Storm a castle with swords, guns and magic. Walls, wood and enemies all break apart. Early test version, tell me what feels off.",
+      "changelog": "New legendaries: the Dawn Psalter (column of light), Tidecaller (walls of ice), the Hollow Crown, the Carver's Bell, Spectacles of the Glare (laser eyes), and brass knuckles",
+      "sealed": {
+        "scheme": "psg1",
+        "keyId": "a453227f49887447",
+        "sha512": "e00302b65f5ba50cab0d26f37f976186ca7e4fce788ae4608ca35c5a8b8eed5903169b7f2c40a829347a2bbc64c377320442ee671793543d25932e34f739bc52",
+        "size": 433112085,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.20/when-worlds-collide-0.1.20.psg"
+      },
+      "index": {
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.20/when-worlds-collide-0.1.20.psg.index",
+        "sha512": "966537f0a15fdbba7eb4a336f3612fdc851f31abfa45ab3b2d3edc626fc7ac78d0ac29b5e37b987862962001dda83d96fff10241e6094407744fc26d335e87f7",
+        "size": 228366
+      },
+      "sha512": "0f13854337e22a60c525cb59bb6d3bc2bfc8f19c6eec4455d6a7d3b4ffb4aec78517c6743243d8ec6df073c46047f7aa22ce64db0bf370554e774d8eb056c8c6",
+      "size": 433085621,
+      "launch": "When Worlds Collide.exe",
+      "updatedAt": "2026-12-28T08:30:45.445Z"
     }
   ],
-  "signature": "x8vyniYeku-xmpuGQerGsSwgzFZYCyNcSjPFEe81McfB5BX_iwdDMZTR_FQtjBhuAvKVvqCdRxd96Jo1_tSOAw"
+  "signature": "c3xc4qeeWEoX9b2gYG_STQ0BL_woaeafoIKgslJwSiA2a5wqFJHaCUokZxTlXW5rtP4R3POZJ0EWnchq71TEAw"
 }
