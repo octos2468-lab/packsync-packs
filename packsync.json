@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-28T18:16:06.882Z",
+  "updatedAt": "2026-12-28T19:53:09.599Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -104,29 +104,6 @@
       "updatedAt": "2026-12-27T05:54:52.624Z"
     },
     {
-      "id": "mythic-war",
-      "name": "Mythic War",
-      "version": "1.0.16",
-      "description": "Test build of a fantasy castle battle game. Train soldiers, cast skills and break the enemy castle.",
-      "changelog": "From three stars on, each boss brings a great wave of soldiers with him.\nAt most three of your soldiers stand on one square; the rest queue behind.",
-      "sealed": {
-        "scheme": "psg1",
-        "keyId": "a453227f49887447",
-        "sha512": "5c8332ec856024704105ffef1fdaa8ba582a9caa6cd4780cad5755d0e26400d492ef93f8a9409ace48022c25f027b8732e29c2316b238f7fa1bfcbe64dbd248c",
-        "size": 1088664208,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.16/mythic-war-1.0.16.psg"
-      },
-      "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.16/mythic-war-1.0.16.psg.index",
-        "sha512": "a00bfa69c81342b813d16f472e5c53df4e41bd95c8ad516d96a92d21c3c17f1efc84997088d02fca7eb1e87b8789854d400cf632bc9ef40249f12b6d6c04563a",
-        "size": 374262
-      },
-      "sha512": "e73a41e72def95f3d635831c130a4b831fba650fe3d1c741dd955d498027e68085c93a5e0ce7aeaed3cb41d5b07cc38fae18b1d952fef1808ba4b105540c1431",
-      "size": 1088597744,
-      "launch": "Mythic War.exe",
-      "updatedAt": "2026-12-28T08:20:17.309Z"
-    },
-    {
       "id": "when-worlds-collide",
       "name": "When Worlds Collide",
       "version": "0.1.25",
@@ -148,7 +125,30 @@
       "size": 435618105,
       "launch": "When Worlds Collide.exe",
       "updatedAt": "2026-12-28T18:13:39.724Z"
+    },
+    {
+      "id": "mythic-war",
+      "name": "Mythic War",
+      "version": "1.0.17",
+      "description": "Test build of a fantasy castle battle game. Train soldiers, cast skills and break the enemy castle.",
+      "changelog": "Seven damage types: each is strong against some bodies and weak against others, more so at higher stars.\nNew \"Armory\" button on the pause menu: look up your soldiers and the enemy mid-battle.",
+      "sealed": {
+        "scheme": "psg1",
+        "keyId": "a453227f49887447",
+        "sha512": "626bcfe1f2c1f45ff33004a0debb6c6800e21242b0ee25733e6fa573ffdf52f7130893d2f84850811c9cf9543b193c0aed98064d1220690c9243e73a61a23b02",
+        "size": 1088668373,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.17/mythic-war-1.0.17.psg"
+      },
+      "index": {
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.17/mythic-war-1.0.17.psg.index",
+        "sha512": "ba17965f701c59c9fe0b08ce15da8566fa25028cfdc2a9768efa6e3eafa27e2581a7a663f502bade157e3a770bdda96055bdb97f54d2dbff38fe33f2e756cbae",
+        "size": 374316
+      },
+      "sha512": "af747cf45af2959a901460be7f017fa5bfcced45b84e88b89ef4b34ef3a2354b663c06c796ab98b17e462c2107c288dd26903c0e3c0af6e8709a07495d60cbe5",
+      "size": 1088601909,
+      "launch": "Mythic War.exe",
+      "updatedAt": "2026-12-28T19:47:24.366Z"
     }
   ],
-  "signature": "jJ_hx1YoSCpzJFMnb4nbgQMmc68Lu0BUUrvZg5WxqHqW2YbLzu5328Wp2pVt7qyR2WiWdHvlWRMYP3F_3mDBAA"
+  "signature": "Z39QNuHQPtMr5T2TqbDWMMBZZUNKWfaBAhDNt4_tTEwc86jEBuvjxQeVlzYhREZItwNPutFv5nNKxf681YwZCQ"
 }
