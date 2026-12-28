@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-28T09:31:33.363Z",
+  "updatedAt": "2026-12-28T18:16:06.882Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -129,26 +129,26 @@
     {
       "id": "when-worlds-collide",
       "name": "When Worlds Collide",
-      "version": "0.1.24",
+      "version": "0.1.25",
       "description": "Storm a castle with swords, guns and magic. Walls, wood and enemies all break apart. Early test version, tell me what feels off.",
-      "changelog": "Every weapon family now has its own trick for each element: blows sometimes set off cuts, spikes, fire, ice, lightning, acid, blasts, pulls or pillars of light",
+      "changelog": "New sounds: guns, reloads and gear, melee swings and hits, explosions and collapses, elements and staffs, enemy grunts, pain cries, armour steps and body falls.",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "86b418afa106db3e0999390c3cceb2adc9f039776ab92f7256cbfbfa70ca06c12b2a81ada36d6f1861d962f360ddcd31cae0f5f9cc3663e86f67a48e5dffe154",
-        "size": 433119879,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.24/when-worlds-collide-0.1.24.psg"
+        "sha512": "7010986db46d2b24fe97ff4e5deebf2fb048cdc7303c8c3650046eeab5756c20b03b3dbc6e453072d46c84cb3b27309d27ff08414ee39e799c2d1ae26ca997d4",
+        "size": 435644713,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.25/when-worlds-collide-0.1.25.psg"
       },
       "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.24/when-worlds-collide-0.1.24.psg.index",
-        "sha512": "76594398c73cb217d0988ed9236e01b6fb25a950c3ee39b0b0a94e7c92ce72293265dfe94cf06b01aa560e6a8200f5d6d4b90e6dbe0af715821014c2427a2195",
-        "size": 228406
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.25/when-worlds-collide-0.1.25.psg.index",
+        "sha512": "4344a801f20d3d17533cf073fe67ac5c06a00eeba9d34aeeb23169d05ef8c67f7611432aa754cea66c8577d17f0fca1a31b7c12b093e5fb3dc8ffe6f04fa71cf",
+        "size": 228724
       },
-      "sha512": "4effc18b710f4373647cdf5e5d0dd569722d5b22eebca39c9962cb84857c3584bf8885c2a4b5a52a8b3f2c4a8118e82517e5e1f7b9f31ed8f0ad136ec0aa3cf1",
-      "size": 433093415,
+      "sha512": "ce4d45ffac9d9e6c3272df10eac8bcdf3ad9cc94ba7846eba4a3617fac27ba0f4740c66982ac3b3915075c6208d427102fce6ac5b86c319663948e829269c84a",
+      "size": 435618105,
       "launch": "When Worlds Collide.exe",
-      "updatedAt": "2026-12-28T09:28:42.850Z"
+      "updatedAt": "2026-12-28T18:13:39.724Z"
     }
   ],
-  "signature": "vM27M09YxA00T2Vr3J-vKL26-UqRtknXhpMasHFJKbzl9NEbYDlf9Xj0v84QPdF-O1xPIfS-PsqIq58EHsngAw"
+  "signature": "jJ_hx1YoSCpzJFMnb4nbgQMmc68Lu0BUUrvZg5WxqHqW2YbLzu5328Wp2pVt7qyR2WiWdHvlWRMYP3F_3mDBAA"
 }
