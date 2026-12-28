@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-28T02:20:12.844Z",
+  "updatedAt": "2026-12-28T03:32:49.682Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -104,29 +104,6 @@
       "updatedAt": "2026-12-27T05:54:52.624Z"
     },
     {
-      "id": "mythic-war",
-      "name": "Mythic War",
-      "version": "1.0.13",
-      "description": "Test build of a fantasy castle battle game. Train soldiers, cast skills and break the enemy castle.",
-      "changelog": "Only three stars limits Mana Boost by castle level; mana is back at full speed, and a quarter faster at one star. The Difficulty sign now says so.\nPowers can be dragged onto the field.\nA fix for the buried swords.\nNew sounds.",
-      "sealed": {
-        "scheme": "psg1",
-        "keyId": "a453227f49887447",
-        "sha512": "ee84213e72d56dd6bc959e64cefdab2dd4b7d8b75f3c3bd089a2b2015381b221c90e61cb2a6b05ead23a34ea274b10abd622d61fa43f4fc5c0c08667585eee5f",
-        "size": 1088659901,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.13/mythic-war-1.0.13.psg"
-      },
-      "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.13/mythic-war-1.0.13.psg.index",
-        "sha512": "11c55926789d55adb77df0aef0e3b7db7dcd33d8eb616cea5c33543256b48ee0406fb79400ea8bcb203a72cbe75a8a9741556d14edb5cad6fd40228c2a0b96b0",
-        "size": 374211
-      },
-      "sha512": "f50012f512a0037d92bc6fcb7be756c772ebffa3994eba734dcdcf1d73d78cb36146f617e221392dfa2f5851e3554cb0640c12e9eecefddabbce058f2f20f08c",
-      "size": 1088593437,
-      "launch": "Mythic War.exe",
-      "updatedAt": "2026-12-28T01:19:12.102Z"
-    },
-    {
       "id": "when-worlds-collide",
       "name": "When Worlds Collide",
       "version": "0.1.8",
@@ -148,7 +125,30 @@
       "size": 433068275,
       "launch": "When Worlds Collide.exe",
       "updatedAt": "2026-12-28T02:17:44.169Z"
+    },
+    {
+      "id": "mythic-war",
+      "name": "Mythic War",
+      "version": "1.0.14",
+      "description": "Test build of a fantasy castle battle game. Train soldiers, cast skills and break the enemy castle.",
+      "changelog": "Difficulty now goes from one to five stars, with faster mana on the lower ones. The Difficulty sign says what each star does.\nAt one to four stars the enemy tires when pressed and rests.\nMana Boost and mana per second are limited by castle level from two stars on.\nThe Wall is easier and early levels open sooner.\nEach level shows a Danger rating.\nHealers stay at the back of the line.\nChanges to Hard Frost, aiming and the elf tower's sound, and a fix for retrying from the title screen.",
+      "sealed": {
+        "scheme": "psg1",
+        "keyId": "a453227f49887447",
+        "sha512": "0c148e871f31e3f52f5c10cc771bc779e6a48a105ff1d4ac5e7ff772f84c1aaadd06c9f20aa794c808709692df84fd6ae9b5ebefbe9e7e7aa93f05485d32aaa4",
+        "size": 1088662361,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.14/mythic-war-1.0.14.psg"
+      },
+      "index": {
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.14/mythic-war-1.0.14.psg.index",
+        "sha512": "f2b2d02476d2d8ec014ca231a71720c3f99187f0598c8061f861ad95bdc19090cac2b387bd35bf133e501fff5c7b51ff313d5a6219dbc6a0a19c9e4ce9f3875b",
+        "size": 374286
+      },
+      "sha512": "330b8738951198dc54e63e3e1090eb371635c5c1e81f8c985b301de1826d78f467ced0f0046206bac384996979799fdf6127bafe9494645b79b0c2fb394a7e7e",
+      "size": 1088595897,
+      "launch": "Mythic War.exe",
+      "updatedAt": "2026-12-28T03:19:26.177Z"
     }
   ],
-  "signature": "GzNaBIiSeS3YMpE4RAm_GJ5o6jcTP5zFkp8ZUZadZV-GG0yLnr_h_1DHC_5iX5nYtgpEEvFhZSLfUEsbIg6HBQ"
+  "signature": "nxyT1aoVPNBErCA-x7Ws6E4oPB-QtfamxdpTU9A5dYM_geIS53NqzGLC8qwixbfp85wAoAMDaIh_s5SMeerQCQ"
 }
