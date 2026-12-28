@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-28T06:48:52.080Z",
+  "updatedAt": "2026-12-28T07:09:13.379Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -129,26 +129,26 @@
     {
       "id": "when-worlds-collide",
       "name": "When Worlds Collide",
-      "version": "0.1.12",
+      "version": "0.1.13",
       "description": "Storm a castle with swords, guns and magic. Walls, wood and enemies all break apart. Early test version, tell me what feels off.",
-      "changelog": "Hold RB for an overhead; flamethrower, energy blade, snapping grimoire, megaphone Galehorn held at the hip; guns tear more flesh and hanging limbs drop; brick-headed Giant Crusher",
+      "changelog": "Fly mode in the debug menu; smoother craters; much bigger Giant Crusher held at the foot; energy blade cuts clean with no knockback; Galehorn way down at the hip; miniguns and sprayers barely kick and sit lower",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "14aea4c8c55c9b9b51b623c6f65ee9fa0d660e8f54dfee9f01f56bb6a29bc5260ee7a852ac46decbb98b7b62d5b292a7d254d8aaa938fc1fb350927bfe0b1c17",
-        "size": 433102352,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.12/when-worlds-collide-0.1.12.psg"
+        "sha512": "05fe672b2b6dcd81c95e79237bdb2dfef1ff74133e7bd150e99155a1f6eac80a3802757c284505f30ba98892da3882cbc3319d0a328f9a40c4dc421ba80f564b",
+        "size": 433102982,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.13/when-worlds-collide-0.1.13.psg"
       },
       "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.12/when-worlds-collide-0.1.12.psg.index",
-        "sha512": "c51731d1e26866ad40ba8c94bb257145d114d68d637a93dcc736f56c2c1169c129c12f8609988a1295c7d68de83495afa9083f6a72ddff4dbd9ff2383e9714ef",
-        "size": 228422
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.13/when-worlds-collide-0.1.13.psg.index",
+        "sha512": "973a72de41df9745f9aaee4e4cf6f827567d7ce60b5b1da443ace1229ab5896a48ad002bc98244232d28a0aa79d419a60605ebc0fb7487d1978db4e5faaa7b84",
+        "size": 228397
       },
-      "sha512": "2d155c034cdf5e38cd1607c152077727f50562845a3b706790106b01d0a045cf2122b5cfaa0737080bba3693e17bbbde480dedcf5c254ad33c512391b0d1ff8d",
-      "size": 433075888,
+      "sha512": "ed39b65e327983f5239672801803be8bc1410ddb3f12662aa5a7b6923db2ea2b25760b63672d096f5ebabd9020110297be74eca754b714d57dfa6eea28952313",
+      "size": 433076518,
       "launch": "When Worlds Collide.exe",
-      "updatedAt": "2026-12-28T06:46:08.040Z"
+      "updatedAt": "2026-12-28T07:06:27.805Z"
     }
   ],
-  "signature": "SbG4AYYDGai8ujocomQwZ7Q1DcMsrJXRjhgFln9xl8Gi78FuUN51M0m1N9lEditcnIDAMIShSu7RbRrRfor0Aw"
+  "signature": "Z-9JcY1VlZkBlR3x79WvgtkPnjv5G_CztFkrnPjdH3HZUrEm1bFZQA1aJVRY6CZiAaKfSh6x9sqhc7RiynsfBg"
 }
