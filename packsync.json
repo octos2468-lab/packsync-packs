@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-28T07:18:31.711Z",
+  "updatedAt": "2026-12-28T07:22:56.889Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -129,26 +129,26 @@
     {
       "id": "when-worlds-collide",
       "name": "When Worlds Collide",
-      "version": "0.1.14",
+      "version": "0.1.15",
       "description": "Storm a castle with swords, guns and magic. Walls, wood and enemies all break apart. Early test version, tell me what feels off.",
-      "changelog": "The AK-47, Mosin, .50 cal, RPK, HAMR and LSAT have their own shapes",
+      "changelog": "Explosive weapons and launchers go off in their finishers too",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "4393de68aa4df745c6314fdffa386dcab67fb3c630733bf509b10ccaebfb3eed63ffdc5d9c8ab218936cf906714f80668f3f661cb4165176c4c5fea502150b5a",
-        "size": 433103579,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.14/when-worlds-collide-0.1.14.psg"
+        "sha512": "345dbf3cc31b18ecdb91ce0e02282148bf6761255f2367297c30e10a47a6d9850bc4c21d7cc1d054ff574e740a1408bb57e3c62e9cfb4178556fd119748ae341",
+        "size": 433103693,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.15/when-worlds-collide-0.1.15.psg"
       },
       "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.14/when-worlds-collide-0.1.14.psg.index",
-        "sha512": "42d6478d3a21eece8cf209da691f6eb13036be47722e38c721458194d7c142150ef33c586eb10c238b7a119fcb595033c61b8af5377c297ceff27183cd4b1c13",
-        "size": 228408
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.15/when-worlds-collide-0.1.15.psg.index",
+        "sha512": "c3f5f42ce184da9741f29db731614313b8b06aa609457b3b44fd3183bb751cfaa782fd403a07f2ab03e5a286d24fa2e39a49811f3bdb1f11a2c6e8ec9099e787",
+        "size": 228399
       },
-      "sha512": "2672d8c4b1855771d514b192bef81b2e000f27c9f53e100849a3d904feacad0277d01203876bf2c2034280ddca382fa43f2f030a9ee3cfdd272535227ebf3a1d",
-      "size": 433077115,
+      "sha512": "37de677cd42a32a8e6fd940704212bbd1ca278c5be291f9074e9bfe58964d6f85315e9915a88093194e7e722b50d8c14fe2b7a7addf4088db6ae4ec06e5da934",
+      "size": 433077229,
       "launch": "When Worlds Collide.exe",
-      "updatedAt": "2026-12-28T07:16:01.266Z"
+      "updatedAt": "2026-12-28T07:20:12.088Z"
     }
   ],
-  "signature": "mQj56b0uNOa52Ev2G1CYgYRyYC8r2qvZ6NzbpWDz6Q48LsgsFK1objq6pznbZMoqjF3w24BIO2JSLvV5kCMSDQ"
+  "signature": "--BdVWUl_9VkhwYBYXIL8pGkQaPCYj_XJaZixDberqM0xts2iGgXG_cFPAM1hB7YDqHtdtaJLnwxpGuo-yWAAQ"
 }
