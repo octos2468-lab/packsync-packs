@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-28T09:05:59.569Z",
+  "updatedAt": "2026-12-28T09:31:33.363Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -129,26 +129,26 @@
     {
       "id": "when-worlds-collide",
       "name": "When Worlds Collide",
-      "version": "0.1.23",
+      "version": "0.1.24",
       "description": "Storm a castle with swords, guns and magic. Walls, wood and enemies all break apart. Early test version, tell me what feels off.",
-      "changelog": "New: Javelin, guided missile, harpoon gun, grappling hook, gravity gun, and Mjolnir can be thrown with the special button and flies back",
+      "changelog": "Every weapon family now has its own trick for each element: blows sometimes set off cuts, spikes, fire, ice, lightning, acid, blasts, pulls or pillars of light",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "bb8b8c82ca77e464dcde637793a03e5452222a5d615c722076a973b02fd936438f8df1ad6d097f255e4dec625e6b8dd7c6415a4f9d183fc5b540ae16e8725a01",
-        "size": 433118533,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.23/when-worlds-collide-0.1.23.psg"
+        "sha512": "86b418afa106db3e0999390c3cceb2adc9f039776ab92f7256cbfbfa70ca06c12b2a81ada36d6f1861d962f360ddcd31cae0f5f9cc3663e86f67a48e5dffe154",
+        "size": 433119879,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.24/when-worlds-collide-0.1.24.psg"
       },
       "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.23/when-worlds-collide-0.1.23.psg.index",
-        "sha512": "8eb7abbb2e3f6ea2f302a02881ef8966ba568673ef94790c271f09044e593f30bd2f8fa95bd186429596932b300c90813c3d12d109c17a7bda4a671954e750f7",
-        "size": 228399
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.24/when-worlds-collide-0.1.24.psg.index",
+        "sha512": "76594398c73cb217d0988ed9236e01b6fb25a950c3ee39b0b0a94e7c92ce72293265dfe94cf06b01aa560e6a8200f5d6d4b90e6dbe0af715821014c2427a2195",
+        "size": 228406
       },
-      "sha512": "18bd289065d6dfa9f7ff238ed0d574c742f80aa9ca0c9eef9c3849fb2abdf6ea90ea9f2aeeb8c9265bf0a123a6d542702855bac8d460d88421038321fcada3de",
-      "size": 433092069,
+      "sha512": "4effc18b710f4373647cdf5e5d0dd569722d5b22eebca39c9962cb84857c3584bf8885c2a4b5a52a8b3f2c4a8118e82517e5e1f7b9f31ed8f0ad136ec0aa3cf1",
+      "size": 433093415,
       "launch": "When Worlds Collide.exe",
-      "updatedAt": "2026-12-28T09:03:13.677Z"
+      "updatedAt": "2026-12-28T09:28:42.850Z"
     }
   ],
-  "signature": "dMdfD1sXm4nFLO5G1lkoOsC4FkFs1o3WVDcKq3PivxRGYGUYEQ2TgWcy_d_MMHYroBBNrwZt0pse8t64ZTerDQ"
+  "signature": "vM27M09YxA00T2Vr3J-vKL26-UqRtknXhpMasHFJKbzl9NEbYDlf9Xj0v84QPdF-O1xPIfS-PsqIq58EHsngAw"
 }
