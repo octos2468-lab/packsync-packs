@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-28T08:33:56.701Z",
+  "updatedAt": "2026-12-28T08:36:41.559Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -129,26 +129,26 @@
     {
       "id": "when-worlds-collide",
       "name": "When Worlds Collide",
-      "version": "0.1.20",
+      "version": "0.1.21",
       "description": "Storm a castle with swords, guns and magic. Walls, wood and enemies all break apart. Early test version, tell me what feels off.",
-      "changelog": "New legendaries: the Dawn Psalter (column of light), Tidecaller (walls of ice), the Hollow Crown, the Carver's Bell, Spectacles of the Glare (laser eyes), and brass knuckles",
+      "changelog": "New: the Dawn Psalter, Tidecaller, the Hollow Crown, the Carver's Bell, laser glasses, brass knuckles, ten iconic guns, a grenade launcher, a saw launcher, and a bat, crowbar, sledgehammer and shovel",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "e00302b65f5ba50cab0d26f37f976186ca7e4fce788ae4608ca35c5a8b8eed5903169b7f2c40a829347a2bbc64c377320442ee671793543d25932e34f739bc52",
-        "size": 433112085,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.20/when-worlds-collide-0.1.20.psg"
+        "sha512": "fd38d2688cf72c25051d859c09c7544b4c386100a7895baafe3911d5033f851392308376625bd25e24a523c2076d7a2533fbf7e57c14b1e27d4889e85ffe9aaf",
+        "size": 433114641,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.21/when-worlds-collide-0.1.21.psg"
       },
       "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.20/when-worlds-collide-0.1.20.psg.index",
-        "sha512": "966537f0a15fdbba7eb4a336f3612fdc851f31abfa45ab3b2d3edc626fc7ac78d0ac29b5e37b987862962001dda83d96fff10241e6094407744fc26d335e87f7",
-        "size": 228366
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.21/when-worlds-collide-0.1.21.psg.index",
+        "sha512": "1181787e1000414acd56873396b72fc7be0a1738b81c5ce6b55f35e7f0bd7c01991ac5e94640f63118a16fc0d10c907354b5c8b29214acec5511969d1275045e",
+        "size": 228348
       },
-      "sha512": "0f13854337e22a60c525cb59bb6d3bc2bfc8f19c6eec4455d6a7d3b4ffb4aec78517c6743243d8ec6df073c46047f7aa22ce64db0bf370554e774d8eb056c8c6",
-      "size": 433085621,
+      "sha512": "f78f1bee96a6f2a930b883c281b27eaf2dd8b821a9361f3f778550f5a5720d8b5763ec39f8af741c211cd0ed23e99c9237bca451f51e94342756adbee431ed4d",
+      "size": 433088177,
       "launch": "When Worlds Collide.exe",
-      "updatedAt": "2026-12-28T08:30:45.445Z"
+      "updatedAt": "2026-12-28T08:34:22.426Z"
     }
   ],
-  "signature": "c3xc4qeeWEoX9b2gYG_STQ0BL_woaeafoIKgslJwSiA2a5wqFJHaCUokZxTlXW5rtP4R3POZJ0EWnchq71TEAw"
+  "signature": "CLAuY6K-dQOkku_mx3ieid_wXlBvsODblFoSQu-qLDb3w94aDdoL3INlqvMJADxMyi1SZCI4jBdpIDaGRNN7DQ"
 }
