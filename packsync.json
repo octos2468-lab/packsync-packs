@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-28T00:44:36.595Z",
+  "updatedAt": "2026-12-28T00:54:18.155Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -46,29 +46,6 @@
       "size": 263236353,
       "launch": "LastLoad.exe",
       "updatedAt": "2026-12-24T01:52:22.680Z"
-    },
-    {
-      "id": "when-worlds-collide",
-      "name": "When Worlds Collide",
-      "version": "0.1.5",
-      "description": "Storm a castle with swords, guns and magic. Walls, wood and enemies all break apart. Early test version, tell me what feels off.",
-      "changelog": "Explosions leave real craters: the wall breaks open, dressed stones and rubble pile up below and soot spreads over it. Tents and cloth tear where you shoot them. Earth baskets crumble into heaps of soil. The staffs' special attacks were rebuilt, one of a kind for each element. Shots leave visible holes in mud and grass. Walls keep taking damage even after very heavy wrecking. Enemies are cheaper to draw, which should help the frame rate in big fights.",
-      "sealed": {
-        "scheme": "psg1",
-        "keyId": "a453227f49887447",
-        "sha512": "ea7d49cfd40ad59433c5c43922ea709b5f0ed7088a319af60c08ab177025512277b373b8774ace959bb0b7867df7ebab5c7f30e109cee4a4f51418fa29696b27",
-        "size": 433092202,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.5/when-worlds-collide-0.1.5.psg"
-      },
-      "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.5/when-worlds-collide-0.1.5.psg.index",
-        "sha512": "32ac9bfba5aca5a71fafc7bdc3fc8e4ace8e05e4cd3c05bcd7e238c4a7e14f420ceb92602c017feada3575cfabb7bb39e55e05e0669e997aa0772dc9e066619e",
-        "size": 228452
-      },
-      "sha512": "6cfec848df1c7cb240948798eb539243a0e6cef4291f99a9e8d2a115ad8608a3ac9a6de3c492658954be76a2e526d0738890b566d03a1290717266941596381f",
-      "size": 433065738,
-      "launch": "When Worlds Collide.exe",
-      "updatedAt": "2026-12-24T14:12:33.582Z"
     },
     {
       "id": "dark-souls-iii-seamless-co-op-mods",
@@ -148,7 +125,30 @@
       "size": 1087431306,
       "launch": "Mythic War.exe",
       "updatedAt": "2026-12-28T00:37:56.914Z"
+    },
+    {
+      "id": "when-worlds-collide",
+      "name": "When Worlds Collide",
+      "version": "0.1.6",
+      "description": "Storm a castle with swords, guns and magic. Walls, wood and enemies all break apart. Early test version, tell me what feels off.",
+      "changelog": "New: the Quad Launcher fires four rockets at once, and the legendary Davy Crockett fires a nuclear warhead. Every launcher now shows its own blast radius. Both are in your backpack.",
+      "sealed": {
+        "scheme": "psg1",
+        "keyId": "a453227f49887447",
+        "sha512": "4d88f7337f0ff87482427fe4bc4b16b7d1890e49b1ab81821753edc3c3bde54112883d760914f8b60d4776bc8838611cb6f445d3768532b9fbcb6a5e0a17e4fc",
+        "size": 433093160,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.6/when-worlds-collide-0.1.6.psg"
+      },
+      "index": {
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-when-worlds-collide-0.1.6/when-worlds-collide-0.1.6.psg.index",
+        "sha512": "cc6c7da604026d4096605d4ae6e394b94ce76d511aefa288519c8a9e4d748a4eb77e2746702401230df70813d6d55512334d03e60fa2457c36a2b1621ff5267b",
+        "size": 228394
+      },
+      "sha512": "06ec58fbdc5220ea81c94fa0e5d197067060dd1fca70264c5de056b6834b3efd484e66ec5bee9b895d10b9d1ba6c56c158b482a2147f852f70763d968775ef1b",
+      "size": 433066696,
+      "launch": "When Worlds Collide.exe",
+      "updatedAt": "2026-12-28T00:51:17.124Z"
     }
   ],
-  "signature": "-sCz9qNuvfQqLzHYzO0Fq7ZE_topWoPM_3EbJ0LlAAAsD9KUDJNDHZn-otFWk0W-yImJ9fofEth4_XXR8e5UDQ"
+  "signature": "a0-nw3z_RW6Tc11f80c-Tu9wkKrnqD_S4RbNqNK4-9uqjoFOiDBuKCVRbNy2hDfTyVXUcGHThikILF9Kx68_Ag"
 }
