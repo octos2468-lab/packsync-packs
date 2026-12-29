@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-29T03:39:18.130Z",
+  "updatedAt": "2026-12-29T04:34:05.032Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -129,26 +129,26 @@
     {
       "id": "mythic-war",
       "name": "Mythic War",
-      "version": "1.0.22",
+      "version": "1.0.23",
       "description": "Test build of a fantasy castle battle game. Train soldiers, cast skills and break the enemy castle.",
-      "changelog": "Boss super waves (3 stars and up) are far bigger: at 5 stars they are worth twice the boss's mana price, at least half of it in the people's strong melee troops (Wolf Riders, Tree Guards, Pale Riders and so on). Big waves arrive over about 10 seconds.",
+      "changelog": "After a boss's super wave the enemy no longer calms down to nothing while the boss lives: how hard they push follows the armies and their castle again. Your own bosses now count at their full mana price in that. A fix for Gorrak in the armory.",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "32b5b22035d9945ca9ab919bcd5744d02422ff3c0fe5b377fad6dee64b630c2b8930f75d16356309dfb78eca35f714729c8f26db0011a29630a8100ac96b6be1",
-        "size": 1088668343,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.22/mythic-war-1.0.22.psg"
+        "sha512": "4f4bfc91deb75a5edf90e6a12eec49e57e6f7db0c9ad40ffc7b2263ca5f2c8011023b4b59893e7db8f8522f39d610b45b50e97ccf68b797aa707912eed3bb79d",
+        "size": 1088667753,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.23/mythic-war-1.0.23.psg"
       },
       "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.22/mythic-war-1.0.22.psg.index",
-        "sha512": "f70c64b203c211491cfddf34000219a51193ee96913d967ae39acffa9fe8cb329e3eacec164329833778b563eb2682a87e97eb3a8ed683199515e21b72b6b87f",
-        "size": 374282
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.23/mythic-war-1.0.23.psg.index",
+        "sha512": "87e907a0c90f838b3b21a5ad75ab7f73ac5909f05510983ffa7ce8831f7b1a6097cb16691b1b8daada6b0e51ab31b267c5f887aafd84ee55b4b94fb403a08a64",
+        "size": 374261
       },
-      "sha512": "e24c0d63ef87f22767fcf6460e60d5480a8f8b1f2cbf008414f8062a14b102767ca5dde98543e7ddfd262bf7d58c77560698576e2cef52e8f78cdac7ad78aa70",
-      "size": 1088601879,
+      "sha512": "878639d4a1ecf935ae7e1a17e491d0a815517395e3112cb9cc17e08e8227f1e5d4706a369f8ca8f2640860ada67560a93298cd5e944221830c59dc641f00dbcf",
+      "size": 1088601289,
       "launch": "Mythic War.exe",
-      "updatedAt": "2026-12-29T03:29:32.254Z"
+      "updatedAt": "2026-12-29T04:24:26.383Z"
     }
   ],
-  "signature": "hy81GDczt209TYvtokA-i5VXOhagEnh14r2xUPgpUkAfVv0oID_CZfIxo42Wvv5R85CniJXfs4LpfP4aAo0YAA"
+  "signature": "MnNvnN3EuPmsAYEqFlLo7INZh2eHn5wA72p4xy1XSUz2uaIepaX5JOP1F6CGcEdnqQh85AJ-xzPWAD-CxbPmBA"
 }
