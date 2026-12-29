@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-29T05:12:16.175Z",
+  "updatedAt": "2026-12-29T05:41:19.503Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -129,26 +129,26 @@
     {
       "id": "mythic-war",
       "name": "Mythic War",
-      "version": "1.0.24",
+      "version": "1.0.25",
       "description": "Test build of a fantasy castle battle game. Train soldiers, cast skills and break the enemy castle.",
-      "changelog": "After a boss's super wave there is a short breather before the enemy can push hard again (8 seconds at 5 stars, 12 at 4, 16 at 3). Bosses wait until their castle has been hit. Ice and lightning aim at the lane under the pointer. A dark patch on ready power buttons is gone. Below 5 stars you can field several of the same hero. The Hunger's dead devils stay unlit.",
+      "changelog": "The Hunger now breaks free of his chains at 3:30 on every star, half a minute later than before.",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "e31dd0b8be986cf13cec28b5e4f0ed3629924b2e45224c76bf41e0bf7002625393b16fee6cd29f563e6fe2c617eb22c39b8bf3199442a0bf3a0de8ac7552603c",
-        "size": 1088667418,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.24/mythic-war-1.0.24.psg"
+        "sha512": "f1ce73a28f10e8e46ae0f7f6a336b7e86eb484dec5b1bdaec8f1ff7b5696ddc2a85f0203b815138cab6097abf9818740d85ba8a2be044f2dfb62656e9ddc2e71",
+        "size": 1088667420,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.25/mythic-war-1.0.25.psg"
       },
       "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.24/mythic-war-1.0.24.psg.index",
-        "sha512": "08808f442eb0d669b179ece9731c6f93b6064764cd939c83f8093444023cdce83fe356f79d75090b24c38c85ce97b64ac106325d29dac27a8c894be5f8d364e8",
-        "size": 374236
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.25/mythic-war-1.0.25.psg.index",
+        "sha512": "5c8ed87f807750d0a6cd92cce2c99930fb1b823ba9dc3619159c095dff7fe139979f9bbaaf91f90d59a86c853f3677f55bbed24ea4f5fcdcf5d8a5a6427a0f73",
+        "size": 374238
       },
-      "sha512": "ad7780437e66b68eb5381979ef0c256267f26e6745ba6d7089814044cfa3423b695c8ce1b05a5f138278c3c479904dd87001698519134e11f20ca4a91c34596b",
-      "size": 1088600954,
+      "sha512": "b60faff5865fdfe8e8497fe427c600d8508a819de732380cee3f41cd3a774b0311045534bc8fb20e1785d646f9f2b30dcd3a5398151632d50659abd43539396a",
+      "size": 1088600956,
       "launch": "Mythic War.exe",
-      "updatedAt": "2026-12-29T05:04:12.117Z"
+      "updatedAt": "2026-12-29T05:34:55.415Z"
     }
   ],
-  "signature": "DzNKexX8IcecVlgukty86v3LQ_lQ36qLDjpyTbSmd9bYjb4CxBdq434CGpYjm9mhgfKYsLCdnrrbitzOmFlyDw"
+  "signature": "tLnkf3QVW_1Y_oX9Bf0wWTKpz5ZkYY9jcKRq89UF-vX-aO5GYrFCN_F5RMJE-RXpxW3cikpAJuUKIP6cw_KUBQ"
 }
