@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-29T05:41:19.503Z",
+  "updatedAt": "2026-12-31T16:55:00.638Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -129,26 +129,26 @@
     {
       "id": "mythic-war",
       "name": "Mythic War",
-      "version": "1.0.25",
+      "version": "1.0.26",
       "description": "Test build of a fantasy castle battle game. Train soldiers, cast skills and break the enemy castle.",
-      "changelog": "The Hunger now breaks free of his chains at 3:30 on every star, half a minute later than before.",
+      "changelog": "No boss arrives before the enemy castle is down to half health. The Hunger and bosses who come out of a fallen castle are unchanged.",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "f1ce73a28f10e8e46ae0f7f6a336b7e86eb484dec5b1bdaec8f1ff7b5696ddc2a85f0203b815138cab6097abf9818740d85ba8a2be044f2dfb62656e9ddc2e71",
-        "size": 1088667420,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.25/mythic-war-1.0.25.psg"
+        "sha512": "8234d9c61d7bcc217bf71e392205ddbccfd745cd4aeea2a699d579732a5d26d7643d933256ccf1dd157c0495cdd3f03af351094e6b9985ee3b7aa50fdbe02bd8",
+        "size": 1088667418,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.26/mythic-war-1.0.26.psg"
       },
       "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.25/mythic-war-1.0.25.psg.index",
-        "sha512": "5c8ed87f807750d0a6cd92cce2c99930fb1b823ba9dc3619159c095dff7fe139979f9bbaaf91f90d59a86c853f3677f55bbed24ea4f5fcdcf5d8a5a6427a0f73",
-        "size": 374238
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.26/mythic-war-1.0.26.psg.index",
+        "sha512": "2af128c714befa313df1a0fb6e38bde6dd6f9bd2009c4d0d70bc00687f5c0c35e01d28d2a9b1c984ff0c83318b8cd3c51d86a6ad9f4140d6fe659def03e491a2",
+        "size": 374232
       },
-      "sha512": "b60faff5865fdfe8e8497fe427c600d8508a819de732380cee3f41cd3a774b0311045534bc8fb20e1785d646f9f2b30dcd3a5398151632d50659abd43539396a",
-      "size": 1088600956,
+      "sha512": "2cd8d9a4ef1287519f1cdd43ee5f58a2f1b0e74acf8986cd35e35154c77f66b8ae44a9b2acc938bdc7fecf2155f1e86ae9dbf130182b67768f2dde1e7389d9d4",
+      "size": 1088600954,
       "launch": "Mythic War.exe",
-      "updatedAt": "2026-12-29T05:34:55.415Z"
+      "updatedAt": "2026-12-31T16:45:59.116Z"
     }
   ],
-  "signature": "tLnkf3QVW_1Y_oX9Bf0wWTKpz5ZkYY9jcKRq89UF-vX-aO5GYrFCN_F5RMJE-RXpxW3cikpAJuUKIP6cw_KUBQ"
+  "signature": "rrQTlSyKrx7jefOLDcr4_PBFtXbuFGu8Iey_5wpsf_ljtuhX42Z-axrtpPPVfQtaOPFepOGbmYbZgQAFo2yOCg"
 }
