@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2026-12-31T16:55:00.638Z",
+  "updatedAt": "2027-01-01T00:37:03.355Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -129,26 +129,26 @@
     {
       "id": "mythic-war",
       "name": "Mythic War",
-      "version": "1.0.26",
+      "version": "1.0.27",
       "description": "Test build of a fantasy castle battle game. Train soldiers, cast skills and break the enemy castle.",
-      "changelog": "No boss arrives before the enemy castle is down to half health. The Hunger and bosses who come out of a fallen castle are unchanged.",
+      "changelog": "Fixes soldiers not spreading across all the lanes, and throws that could not be seen.\nClick to target, and a 1x to 10x switch for buying soldiers.\nPowers recharge slower (the Academy speeds them up); Q, W and E now train at the same prices as F, G and S.",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "8234d9c61d7bcc217bf71e392205ddbccfd745cd4aeea2a699d579732a5d26d7643d933256ccf1dd157c0495cdd3f03af351094e6b9985ee3b7aa50fdbe02bd8",
-        "size": 1088667418,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.26/mythic-war-1.0.26.psg"
+        "sha512": "8a19bd95c81a0ab1ac6386ec27baf149071e171c35e32035552c5cfa7ea3ce09f78d6fa9497f6221b835a80d21560b2f1a66beae2e29731f275a68733b91aacd",
+        "size": 1088668613,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.27/mythic-war-1.0.27.psg"
       },
       "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.26/mythic-war-1.0.26.psg.index",
-        "sha512": "2af128c714befa313df1a0fb6e38bde6dd6f9bd2009c4d0d70bc00687f5c0c35e01d28d2a9b1c984ff0c83318b8cd3c51d86a6ad9f4140d6fe659def03e491a2",
-        "size": 374232
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.27/mythic-war-1.0.27.psg.index",
+        "sha512": "49e5e3e380aca387449668be7757645cd42a18629b8ad466ddaf1c619db4f86e82351216d57a605f2a1797d1fe8e7572cd3433b4929ba5ebfd089482dda11a89",
+        "size": 374204
       },
-      "sha512": "2cd8d9a4ef1287519f1cdd43ee5f58a2f1b0e74acf8986cd35e35154c77f66b8ae44a9b2acc938bdc7fecf2155f1e86ae9dbf130182b67768f2dde1e7389d9d4",
-      "size": 1088600954,
+      "sha512": "4726e68bfec253620e0b062a95ad38e25452c130148de41277d6eed21bcb384bcc98d340d42f479a0bf446ab619580b5ba1c340f40b7adf5aab641f151c6eb72",
+      "size": 1088602149,
       "launch": "Mythic War.exe",
-      "updatedAt": "2026-12-31T16:45:59.116Z"
+      "updatedAt": "2027-01-01T00:27:36.497Z"
     }
   ],
-  "signature": "rrQTlSyKrx7jefOLDcr4_PBFtXbuFGu8Iey_5wpsf_ljtuhX42Z-axrtpPPVfQtaOPFepOGbmYbZgQAFo2yOCg"
+  "signature": "KMHUxS9OcukuAMZVJL9729OGKd81JoS8cqdCLWBHXuqUdHx2nVak780cgUQO32cxsRBmve6dshdmKpfCiD4OAw"
 }
