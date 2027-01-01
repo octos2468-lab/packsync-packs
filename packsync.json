@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2027-01-01T06:35:59.919Z",
+  "updatedAt": "2027-01-01T06:57:56.022Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -129,26 +129,26 @@
     {
       "id": "mythic-war",
       "name": "Mythic War",
-      "version": "1.0.30",
+      "version": "1.0.31",
       "description": "Test build of a fantasy castle battle game. Train soldiers, cast skills and break the enemy castle.",
-      "changelog": "Aim help is much more generous: powers reach further and favor bigger groups of enemies.",
+      "changelog": "The portal is gone from the Pit Lord level.",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "1ae9df332a288044396754cafd8e5b07dd88c9d918b5e65e3783b0da8c9f7365655d04b8cce32d520b20ccd3c20cb0b9c0abab58481984d495d9279aa6baf9af",
-        "size": 1088670956,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.30/mythic-war-1.0.30.psg"
+        "sha512": "4a4654878bfb32af6efa811f137d05bfd10efc8910250507693f2bbdb3127c61531f495ba8d82a6f2a77b93dc43bec31b9cd32a05bd282941ea72dd39b0c4737",
+        "size": 1088671080,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.31/mythic-war-1.0.31.psg"
       },
       "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.30/mythic-war-1.0.30.psg.index",
-        "sha512": "e26e503f0089e1754f3c90102a6b79d2968949aca644534717037a0717737094ba820a29c9a9e06aef1a071539f3147090980f035aeb0e189a469e14d2a2370c",
-        "size": 374211
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.31/mythic-war-1.0.31.psg.index",
+        "sha512": "eace3f70f4cc552173ee26dfed8f8bdd95a47a4b2de4149f6efa6e81d95a28be8570120df1cdd7ff30b432e9eab5bdac066fdc586dfee72c15784de3a9eb723a",
+        "size": 374350
       },
-      "sha512": "e236fc68edcd9bc2b0b83452b63e24311b70513e7c56822a1c26e7fcda28a5416824bff664d028ff496a73ee1c828391ca988b185ad24790ff7bdc641e925f8e",
-      "size": 1088604492,
+      "sha512": "9853220111876664a5f643b53742a1165acbc8171fec7ec1d032d6e038e30af07785edae6f16136196fe2c07cf1ba17097a7abe5fa8f128dcc6973b178be2ffa",
+      "size": 1088604616,
       "launch": "Mythic War.exe",
-      "updatedAt": "2027-01-01T06:29:12.516Z"
+      "updatedAt": "2027-01-01T06:47:45.383Z"
     }
   ],
-  "signature": "c5R8vbuJcwIjtXOa-RJSXVLmb2eXLXWJLbGiMSZNtoxFjJUJ-9K_-e06iLGlWSGC41YdTwdcEpnDFkItKVYwBg"
+  "signature": "R2R9WroQmjUPQtKXeZNPGXa8sdofE-GUP5q4192YAWBB5JwpGPgEQU56fGRF8rLHvxSqgNaHtc26rrl3alKzBA"
 }
