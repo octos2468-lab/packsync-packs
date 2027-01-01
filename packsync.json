@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2027-01-01T00:37:03.355Z",
+  "updatedAt": "2027-01-01T05:23:21.762Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -129,26 +129,26 @@
     {
       "id": "mythic-war",
       "name": "Mythic War",
-      "version": "1.0.27",
+      "version": "1.0.28",
       "description": "Test build of a fantasy castle battle game. Train soldiers, cast skills and break the enemy castle.",
-      "changelog": "Fixes soldiers not spreading across all the lanes, and throws that could not be seen.\nClick to target, and a 1x to 10x switch for buying soldiers.\nPowers recharge slower (the Academy speeds them up); Q, W and E now train at the same prices as F, G and S.",
+      "changelog": "Retreat, March and Advance now command your whole army, including troops you train later. Click March and pick a spot, or drag a troop icon to send just that type. Release March clears the order. Army controls stay left of mana and 1x, 2x, 5x and 10x stay right across screen sizes. Time your second click or drag release for Thunderclap, Hard Frost and Falling Stars. Green gives 10% extra damage, yellow gives normal damage and red deals 10% less.",
       "sealed": {
         "scheme": "psg1",
         "keyId": "a453227f49887447",
-        "sha512": "8a19bd95c81a0ab1ac6386ec27baf149071e171c35e32035552c5cfa7ea3ce09f78d6fa9497f6221b835a80d21560b2f1a66beae2e29731f275a68733b91aacd",
-        "size": 1088668613,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.27/mythic-war-1.0.27.psg"
+        "sha512": "37a24b905d5e90880b5e7c9cc1445735bda65f2e4458d9095810e3f5fb740ab49fe1df4f88533d0e1a846962ebdb8977f68dfdf4dd353dbaa4eceb1ddb1cf488",
+        "size": 1088671982,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.28/mythic-war-1.0.28.psg"
       },
       "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.27/mythic-war-1.0.27.psg.index",
-        "sha512": "49e5e3e380aca387449668be7757645cd42a18629b8ad466ddaf1c619db4f86e82351216d57a605f2a1797d1fe8e7572cd3433b4929ba5ebfd089482dda11a89",
-        "size": 374204
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.28/mythic-war-1.0.28.psg.index",
+        "sha512": "6f452c590e09834bb490749b94e4cb1400b2f877e869bd881827b5c29e1db466773c945658f4a74796cdb1865cef3f486c8855339b5e898fbdd82128edcfef51",
+        "size": 374251
       },
-      "sha512": "4726e68bfec253620e0b062a95ad38e25452c130148de41277d6eed21bcb384bcc98d340d42f479a0bf446ab619580b5ba1c340f40b7adf5aab641f151c6eb72",
-      "size": 1088602149,
+      "sha512": "7614ec49710843fccebae225872c841d679b8901544e6229e00fa1e88df96a1023fce778eb3e13099b4b37dbdbb3f62da24540bd4044936ac894ea10dca7187a",
+      "size": 1088605518,
       "launch": "Mythic War.exe",
-      "updatedAt": "2027-01-01T00:27:36.497Z"
+      "updatedAt": "2027-01-01T05:17:18.671Z"
     }
   ],
-  "signature": "KMHUxS9OcukuAMZVJL9729OGKd81JoS8cqdCLWBHXuqUdHx2nVak780cgUQO32cxsRBmve6dshdmKpfCiD4OAw"
+  "signature": "2ZKIw2sPx2JsRUJyiUyf3khZgt6f5Mf5D2-OBdiQ7c33bYHv1ygLU89QM4Fm0EGamwSRgzSTcCksLIbQw1_-DQ"
 }
