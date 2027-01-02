@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Ottof",
-  "updatedAt": "2027-01-01T21:58:41.198Z",
+  "updatedAt": "2027-01-02T06:22:39.438Z",
   "packs": [
     {
       "id": "skyfactory-expansion",
@@ -99,28 +99,6 @@
       "updatedAt": "2026-12-28T18:13:39.724Z"
     },
     {
-      "id": "mythic-war",
-      "name": "Mythic War",
-      "version": "1.0.34",
-      "description": "Test build of a fantasy castle battle game. Train soldiers, cast skills and break the enemy castle.",
-      "sealed": {
-        "scheme": "psg1",
-        "keyId": "a453227f49887447",
-        "sha512": "3624f10f4c46b5ab621758b1e6f966f914ea88944864170bf24a9a33dacb98890006349ce88c6a3650c8380624ecdea33c3893b7138b4ed3342833172ba4524d",
-        "size": 1088670145,
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.34/mythic-war-1.0.34.psg"
-      },
-      "index": {
-        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.34/mythic-war-1.0.34.psg.index",
-        "sha512": "63ec19a3e9a2275a2bc2973fc64c6232bc97ad426ed32639fd9e56f9a6bd351ef614de830c2c90b2315f90ed7f8929afdb5b63a77d42b7cb68280ec2936b0a59",
-        "size": 374209
-      },
-      "sha512": "6d9728aa2d929c4431e1cd30a3cd44b48ba93672d3dddeeac22134990cad2580c9514d856b5f2d17bf857b93bc96878874d228078cfdb910cc7463502cc7d2c3",
-      "size": 1088603681,
-      "launch": "Mythic War.exe",
-      "updatedAt": "2027-01-01T20:20:10.602Z"
-    },
-    {
       "id": "dark-souls-remastered",
       "name": "DARK SOULS™: REMASTERED",
       "version": "1.0.27",
@@ -147,7 +125,30 @@
         "launch": "ds1sc_launcher.exe"
       },
       "updatedAt": "2027-01-01T21:57:44.206Z"
+    },
+    {
+      "id": "mythic-war",
+      "name": "Mythic War",
+      "version": "1.0.35",
+      "description": "Test build of a fantasy castle battle game. Train soldiers, cast skills and break the enemy castle.",
+      "changelog": "Spells now have distinct sounds for aiming, casting, perfect hits and recharging. Listen for rolling thunder, cracking ice and falling rock, plus new sounds for castle powers. The meter disappears the instant you cast, and the level popup is gone. Perfect casts still grant a temporary extra level, including level 6 on maxed spells.",
+      "sealed": {
+        "scheme": "psg1",
+        "keyId": "a453227f49887447",
+        "sha512": "a969269b75c5f67691dad531be5efb4925ca1cb9b7da5c85f4a5695225d45ef4cbaa8eb1ba918d7e48c916825df4056adaea3926bb174f6e1b3ce9613dc466c8",
+        "size": 1090330037,
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.35/mythic-war-1.0.35.psg"
+      },
+      "index": {
+        "url": "https://github.com/octos2468-lab/packsync-packs/releases/download/game-mythic-war-1.0.35/mythic-war-1.0.35.psg.index",
+        "sha512": "76c086c7576d6aead3e214412e6069dab25a22689da98f855f99448f6efc75c3610783f7fa491671208ac928ccc31e3335dcc5aa2c7e9b49a14ac35d7ffc669e",
+        "size": 374553
+      },
+      "sha512": "2aee60165976a372192cb4a12f58bc2d2cafd136ecfe60f4881dd663c5fc58b03e535d2759b6a3917400d669961c3e7f87d2253fe0d5f5373b5b02a6e95f99be",
+      "size": 1090263461,
+      "launch": "Mythic War.exe",
+      "updatedAt": "2027-01-02T06:14:26.091Z"
     }
   ],
-  "signature": "EPZjy_WQMIXYAP4cxJftwECPt-wqcDm2WWcLbRQqjt8-FgcbXZWINCxDFrTfzqIUMj-S7XjscjDeCbU2VghgDQ"
+  "signature": "deuxmd4PV3aS90XXOQ1vk6xCVmG2HnQHG8N59AwhROdBHJILolOG297fpyr27BSiYYKIu3XoSBtAVUl_s29HDA"
 }
